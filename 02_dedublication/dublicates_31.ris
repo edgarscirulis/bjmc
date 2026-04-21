@@ -1,0 +1,1000 @@
+TY  - JOUR
+TI  - Classifying Crowdsourced Citizen Complaints through Data Mining: Accuracy Testing of k-Nearest Neighbors, Random Forest, Support Vector Machine, and AdaBoost
+AU  - Madyatmadja, E.D.
+AU  - Sianipar, C.P.M.
+AU  - Wijaya, C.
+AU  - Sembiring, D.J.M.
+T2  - Informatics
+AB  - Crowdsourcing has gradually become an effective e-government process to gather citizen complaints over the implementation of various public services. In practice, the collected complaints form a massive dataset, making it difficult for government officers to analyze the big data effectively. It is consequently vital to use data mining algorithms to classify the citizen complaint data for efficient follow-up actions. However, different classification algorithms produce varied classification accuracies. Thus, this study aimed to compare the accuracy of several classification algorithms on crowdsourced citizen complaint data. Taking the case of the LAKSA app in Tangerang City, Indonesia, this study included k-Nearest Neighbors, Random Forest, Support Vector Machine, and AdaBoost for the accuracy assessment. The data were taken from crowdsourced citizen complaints submitted to the LAKSA app, including those aggregated from official social media channels, from May 2021 to April 2022. The results showed SVM with a linear kernel as the most accurate among the assessed algorithms (89.2%). In contrast, AdaBoost (base learner: Decision Trees) produced the lowest accuracy. Still, the accuracy levels of all algorithms varied in parallel to the amount of training data available for the actual classification categories. Overall, the assessments on all algorithms indicated that their accuracies were insignificantly different, with an overall variation of 4.3%. The AdaBoost-based classification, in particular, showed its large dependence on the choice of base learners. Looking at the method and results, this study contributes to e-government, data mining, and big data discourses. This research recommends that governments continuously conduct supervised training of classification algorithms over their crowdsourced citizen complaints to seek the highest accuracy possible, paving the way for smart and sustainable governance. © 2023 by the authors.
+DA  - 2023///
+PY  - 2023
+DO  - 10.3390/informatics10040084
+VL  - 10
+IS  - 4
+J2  - Informatics
+LA  - English
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+SN  - 22279709 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85180679038?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 9; Correspondence Address: E.D. Madyatmadja; Information Systems Department, Bina Nusantara University, Jakarta, 11530, Indonesia; email: emadyatmadja@binus.edu; C.P.M. Sianipar; Department of Global Ecology, Kyoto University, Kyoto, 606-8501, Japan; email: iam@cpmsianipar.com</p>
+KW  - citizen science
+KW  - crowdsourcing
+KW  - generative AI
+KW  - knowledge extraction
+KW  - large language model
+KW  - machine learning
+KW  - public complaint
+KW  - smart city
+KW  - sustainable city
+KW  - text mining
+ER  - 
+
+TY  - JOUR
+TI  - An integrated artificial intelligence framework for public management
+AU  - Wirtz, B.W.
+AU  - Müller, W.M.
+T2  - Public Management Review
+AB  - Artificial intelligence (AI) extends the limits of current performance in data processing and analysis many times over. Since this states a great improvement in managing public data, this conceptual study discusses the use of AI in public management structures in connection with their risks and side effects. The exercise of state power and public influence through intelligent machines make ethical and political guidelines essential for their operation, constituting the cornerstones of the AI framework model developed here. The organizational structure and technical specification are additional aspects of the AI that determine design and functionality of the framework model in practical application. © 2018, © 2018 Informa UK Limited, trading as Taylor & Francis Group.
+DA  - 2019///
+PY  - 2019
+DO  - 10.1080/14719037.2018.1549268
+VL  - 21
+IS  - 7
+SP  - 1076
+EP  - 1100
+J2  - Public Manage. Rev.
+LA  - English
+PB  - Taylor and Francis Ltd.
+SN  - 14719037 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85058102381?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 213; Correspondence Address: B.W. Wirtz; Chair for Information and Communication Management, German University of Administrative Sciences Speyer, Speyer, Germany; email: ls-wirtz@uni-speyer.de</p>
+KW  - Artificial intelligence
+KW  - conceptual study
+KW  - framework
+KW  - public administration
+KW  - public business model
+ER  - 
+
+TY  - JOUR
+TI  - A Framework for Leveraging Digital Technologies in Reverse Logistics Actions: A Systematic Literature Review
+AU  - Rodrigues, S.P.
+AU  - Gomes, L.D.C.
+AU  - Peres, F.A.P.
+AU  - Correa, R.G.D.F.
+AU  - Baierle, I.C.
+T2  - Logistics
+AB  - Background: The global climate crisis has intensified the demand for sustainable solutions, positioning Reverse Logistics (RL) as a critical strategy for minimizing environmental impacts. Simultaneously, Industry 4.0 technologies are transforming RL operations by enhancing their collection, transportation, storage, sorting, remanufacturing, recycling, and disposal processes. Understanding the roles of these technologies is essential for improving efficiency and sustainability. Methods: This study employs a systematic literature review, following the PRISMA methodology, to identify key Industry 4.0 technologies applicable to RL. Publications from Scopus and Web of Science were analyzed, leading to the development of a theoretical framework linking these technologies to RL activities. Results: The findings highlight the fact that technologies like the Internet of Things (IoT), Artificial Intelligence (AI), Big Data Analytics, Cloud Computing, and Blockchain enhance RL by improving traceability, automation, and sustainability. Their application optimizes execution time, reduces operational costs, and mitigates environmental impacts. Conclusions: For the transportation and manufacturing sectors, integrating Industry 4.0 technologies into RL can streamline supply chains, enhance decision-making, and improve resource utilization. Smart tracking, predictive maintenance, and automated sorting systems reduce waste and improve operational resilience, reinforcing the transition toward a circular economy. By adopting these innovations, stakeholders can achieve economic and environmental benefits while ensuring regulatory compliance and long-term competitiveness. © 2025 by the authors.
+DA  - 2025///
+PY  - 2025
+DO  - 10.3390/logistics9020054
+VL  - 9
+IS  - 2
+J2  - Logist.
+LA  - English
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+SN  - 23056290 (ISSN)
+UR  - https://www.scopus.com/pages/publications/105008889547?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 14; Correspondence Address: I.C. Baierle; School of Engineering, Federal University of Rio Grande, Rio Grande, 96203-900, Brazil; email: ismaelbaierle@hotmail.com</p>
+KW  - circular economy
+KW  - decision support systems
+KW  - lifecycle assesment
+KW  - smart logistics
+KW  - sustainable operations
+KW  - sustainable supply chain
+KW  - waste management
+ER  - 
+
+TY  - JOUR
+TI  - Knowledge mining and social dangerousness assessment in criminal justice: metaheuristic integration of machine learning and graph-based inference
+AU  - Lettieri, N.
+AU  - Guarino, A.
+AU  - Malandrino, D.
+AU  - Zaccagnino, R.
+T2  - Artificial Intelligence and Law
+AB  - One of the main challenges for computational legal research is drawing up innovative heuristics to derive actionable knowledge from legal documents. While a large part of the research has been so far devoted to the extraction of purely legal information, less attention has been paid to seeking out in the texts the clues of more complex entities: legally relevant facts whose detection requires to link and interpret, as a unified whole, legal information and results of empirical analyses. This paper presents an ongoing research that points in this direction, trying to devise new ways to support public prosecutors in assessing the dangerousness of individuals and groups under investigation, an activity that precisely relies on the cross-sectional evaluation of legal and empirical data. A knowledge mining strategy will be outlined that lines up, into a single metaheuristic model, information extraction, network-based inference, machine learning and visual analytics. We will focus, in particular, on the integration of graph-based inference and machine learning methods used both to support classification tasks and to explore new forms of man-machine cooperation. Experiments made involving public prosecutors from the Italian Anti-Mafia Investigation Directorate and using data from real investigations have not only shown the potentialities of our approach but also offered an opportunity to reflect on the role we could assign to AI when thinking about the future of legal science and practice. © 2022, The Author(s), under exclusive licence to Springer Nature B.V.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1007/s10506-022-09334-7
+VL  - 31
+IS  - 4
+SP  - 653
+EP  - 702
+J2  - Artif Intell Law
+LA  - English
+PB  - Institute for Ionics
+SN  - 09248463 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85140304815?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 13; Correspondence Address: N. Lettieri; National Institute for Public Policy Analysis (INAPP), Rome, Italy; email: n.lettieri@inapp.org; CODEN: AINLE</p>
+KW  - Complex entities
+KW  - Criminal justice
+KW  - Data mining
+KW  - Graph-based
+KW  - Graphic methods
+KW  - Knowledge mining
+KW  - Large parts
+KW  - Legal documents
+KW  - Legal information
+KW  - Legal research
+KW  - Machine learning
+KW  - Machine-learning
+KW  - Metaheuristic
+ER  - 
+
+TY  - CONF
+TI  - Integrating AI-Driven IoT Solutions for Enhanced Predictive Analytics in Healthcare a Comprehensive Study on Chronic Disease Management
+AU  - Sreenivasu, S.V.N.
+AU  - Katta, S.K.
+AU  - Auguskani, J.P.L.
+AU  - Priya, D.V.
+AU  - Jagadish, V.
+AU  - Raghunath, V.
+T2  - Intelligent Computing and Emerging Communication Technologies, ICEC 2024
+A2  - Mishra S.K.
+A2  - Dash J.K.
+A2  - Enduri M.K.
+A2  - Manikandan V.M.
+AB  - The high incidence of chronic non-communicable diseases (NCDs) places a significant financial strain on public health systems. Brazil is projected to see a rise in mortality rates caused by non-communicable diseases (NCDs) by 2030. These include cancer, cardiovascular disease, respiratory illness, and diabetes. The unique challenge of managing chronic and integrated care for NCDs is well-documented. This study presents an AI-based framework for managing chronic diseases and providing digital health services globally. The suggested platform is constructed and supported by healthcare 4.0 technologies, which enable the implementation of a smart healthcare system. Among these innovations are AI-enabled cloud solutions, the internet of medical things, and wearable technology. Also included in the publication is a case study of diabetes prediction that demonstrates the platform's viability. An initial dataset was created for the research case with many attributes, including bio-impedance, skin impedance, skin temperature, pulse rate, and oxygen concentration. In this study, we investigate how the IoT and Artificial Intelligence (AI) are changing the face of illness detection in connected healthcare systems. AI has quickly become an indispensable tool in the healthcare industry, providing advanced algorithms for evaluating medical data and facilitating forecasting and decision-making. The internet of things (IoT) improves upon this by allowing web-enabled devices, such as implanted sensors and wearables, to continuously gather data. By integrating AI and IoT, smart healthcare systems improve medical procedures, patient experiences, and operational operations. Rapid and reliable disease diagnosis is made possible by combining AI-driven procedures with IoT data streams. This paper aims to overcome the limitations of traditional methods, which are typically influenced by human biases.  © 2024 IEEE.
+C3  - Intell. Comput. Emerg. Commun. Technol., ICEC
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ICEC59683.2024.10837020
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-833150843-2 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85218011118?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0; Correspondence Address: S.V.N. Sreenivasu; Narasaraopeta Engineering College, Dept of Computer Science and Engineering, Narasaraopet, India; email: drsvnsrinivasu@gmail.com; Conference name: 2024 IEEE International Conference on Intelligent Computing and Emerging Communication Technologies, ICEC 2024; Conference date: 23 November 2024 through 25 November 2024; Conference code: 206162</p>
+KW  - Artificial intelligence
+KW  - Artificial Intelligence (AI)
+KW  - Cardiovascular disease
+KW  - Chronic disease management
+KW  - Chronic non-communicable disease
+KW  - chronic non-communicable diseases (NCDs)
+KW  - Diagnosis
+KW  - Electronic health record
+KW  - High incidence
+KW  - IoT
+KW  - Mortality rate
+KW  - Non-communicable disease
+KW  - Public health systems
+KW  - Pulmonary diseases
+KW  - Respiratory illness
+KW  - Smart healthcare systems
+KW  - Wearable technology
+ER  - 
+
+TY  - JOUR
+TI  - Stand-alone or run together: artificial intelligence as an enabler for other technologies
+AU  - Kulkov, I.
+AU  - Kulkova, J.
+AU  - Leone, D.
+AU  - Rohrbeck, R.
+AU  - Menvielle, L.
+T2  - International Journal of Entrepreneurial Behaviour and Research
+AB  - Purpose: The purpose of this study is to examine the role of artificial intelligence (AI) in transforming the healthcare sector, with a focus on how AI contributes to entrepreneurship and value creation. This study also aims to explore the potential of combining AI with other technologies, such as cloud computing, blockchain, IoMT, additive manufacturing and 5G, in the healthcare industry. Design/methodology/approach: Exploratory qualitative methodology was chosen to analyze 22 case studies from the USA, EU, Asia and South America. The data source was public and specialized podcast platforms. Findings: The findings show that combining technologies can create a competitive advantage for technology entrepreneurs and bring about transitions from simple consumer devices to actionable healthcare applications. The results of this research identified three main entrepreneurship areas: 1. Analytics, including staff reduction, patient prediction and decision support; 2. Security, including protection against cyberattacks and detection of atypical cases; 3. Performance optimization, which, in addition to reducing the time and costs of medical procedures, includes staff training, reducing capital costs and working with new markets. Originality/value: This study demonstrates how AI can be used with other technologies to cocreate value in the healthcare industry. This study provides a conceptual framework, “AI facilitators – AI achievers,” based on the findings and offer several theoretical contributions to academic literature in technology entrepreneurship and technology management and industry recommendations for practical implication. © 2023, Ignat Kulkov, Julia Kulkova, Daniele Leone, René Rohrbeck and Loick Menvielle.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1108/IJEBR-02-2023-0169
+VL  - 30
+IS  - 8
+SP  - 2082
+EP  - 2105
+J2  - Int. J. Entrep. Behav. Res.
+LA  - English
+PB  - Emerald Publishing
+SN  - 13552554 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85178230612?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 25; Correspondence Address: I. Kulkov; Digital and Circular Industrial Services (DigiCircle) Research Group, Innovation and Product Realisation Research Environment, Mälardalen University, Eskilstuna, Sweden; email: ignat.kulkov@mdu.se</p>
+KW  - Analytics
+KW  - Artificial intelligence
+KW  - Conceptual framework
+KW  - Health care
+KW  - Performance optimization
+KW  - Security
+ER  - 
+
+TY  - JOUR
+TI  - Explaining Predictive Model Performance: An Experimental Study of Data Preparation and Model Choice
+AU  - Ahady Dolatsara, H.
+AU  - Chen, Y.-J.
+AU  - Leonard, R.D.
+AU  - Megahed, F.M.
+AU  - Jones-Farmer, L.A.
+T2  - Big data
+AB  - Although confirmatory modeling has dominated much of applied research in medical, business, and behavioral sciences, modeling large data sets with the goal of accurate prediction has become more widely accepted. The current practice for fitting predictive models is guided by heuristic-based modeling frameworks that lead researchers to make a series of often isolated decisions regarding data preparation and cleaning that may result in substandard predictive performance. In this article, we use an experimental design to evaluate the impact of six factors related to data preparation and model selection (techniques for numerical imputation, categorical imputation, encoding, subsampling for unbalanced data, feature selection, and machine learning algorithm) and their interactions on the predictive accuracy of models applied to a large, publicly available heart transplantation database. Our factorial experiment includes 10,800 models evaluated on 5 independent test partitions of the data. Results confirm that some decisions made early in the modeling process interact with later decisions to affect predictive performance; therefore, the current practice of making these decisions independently can negatively affect predictive outcomes. A key result of this case study is to highlight the need for improved rigor in applied predictive research. By using the scientific method to inform predictive modeling, we can work toward a framework for applied predictive modeling and a standard for reproducibility in predictive research.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1089/big.2021.0067
+VL  - 11
+IS  - 3
+SP  - 199
+EP  - 214
+J2  - Big Data
+LA  - English
+PB  - NLM (Medline)
+SN  - 2167647X (ISSN)
+UR  - https://www.scopus.com/pages/publications/85135968430?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 8</p>
+KW  - algorithm
+KW  - Algorithms
+KW  - artificial intelligence
+KW  - data mining
+KW  - data science
+KW  - Databases, Factual
+KW  - design of experiments
+KW  - factual database
+KW  - machine learning
+KW  - Machine Learning
+KW  - reproducibility
+KW  - Reproducibility of Results
+KW  - scientific method
+KW  - United Network for Organ Sharing (UNOS)
+ER  - 
+
+TY  - JOUR
+TI  - Conversational and generative artificial intelligence and human–chatbot interaction in education and research
+AU  - Akpan, I.J.
+AU  - Kobara, Y.M.
+AU  - Owolabi, J.
+AU  - Akpan, A.A.
+AU  - Offodile, O.F.
+T2  - International Transactions in Operational Research
+AB  - Artificial intelligence (AI) as a disruptive technology is not new. However, its recent evolution, engineered by technological transformation, big data analytics, and quantum computing, produces conversational and generative AI (CGAI/GenAI) and human-like chatbots that disrupt conventional operations and methods in different fields. This study investigates the scientific landscape of CGAI and human–chatbot interaction/collaboration and evaluates use cases, benefits, challenges, and policy implications for multidisciplinary education and allied industry operations. The publications trend showed that just 4% (n = 75) occurred during 2006–2018, while 2019–2023 experienced astronomical growth (n = 1763 or 96%). The prominent use cases of CGAI (e.g., ChatGPT) for teaching, learning, and research activities occurred in computer science (multidisciplinary and AI; 32%), medical/healthcare (17%), engineering (7%), and business fields (6%). The intellectual structure shows strong collaboration among eminent multidisciplinary sources in business, information systems, and other areas. The thematic structure highlights prominent CGAI use cases, including improved user experience in human–computer interaction, computer programs/code generation, and systems creation. Widespread CGAI usefulness for teachers, researchers, and learners includes syllabi/course content generation, testing aids, and academic writing. The concerns about abuse and misuse (plagiarism, academic integrity, privacy violations) and issues about misinformation, danger of self-diagnoses, and patient privacy in medical/healthcare applications are prominent. Formulating strategies and policies to address potential CGAI challenges in teaching/learning and practice are priorities. Developing discipline-based automatic detection of GenAI contents to check abuse is proposed. In operational/operations research areas, proper CGAI/GenAI integration with modeling and decision support systems requires further studies. © 2024 The Author(s). International Transactions in Operational Research published by John Wiley & Sons Ltd on behalf of International Federation of Operational Research Societies.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1111/itor.13522
+VL  - 32
+IS  - 3
+SP  - 1251
+EP  - 1281
+J2  - Int. Trans. Oper. Res.
+LA  - English
+PB  - John Wiley and Sons Inc
+SN  - 09696016 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85200045149?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 88; Correspondence Address: I.J. Akpan; Department of Information Systems and Business Analytics, Kent State University, Kent, United States; email: iakpan@kent.edu</p>
+KW  - Big data
+KW  - Big data analytic
+KW  - big data analytics
+KW  - Chatbots
+KW  - ChatGPT
+KW  - conversational chatbot
+KW  - Conversational chatbot
+KW  - Data analytics
+KW  - Data Analytics
+KW  - Decision support systems
+KW  - Diagnosis
+KW  - disruptive technology
+KW  - Disruptive technology
+KW  - Engineering education
+KW  - Ferromagnetism
+KW  - generative artificial intelligence
+KW  - Generative artificial intelligence
+KW  - Human robot interaction
+KW  - human–robot interaction
+KW  - Humans-robot interactions
+KW  - Metadata
+KW  - Quantum computers
+KW  - quantum computing
+KW  - Quantum Computing
+KW  - technological transformation
+KW  - Technological transformation
+ER  - 
+
+TY  - CONF
+TI  - Augmented learning and data filtering: Knowledge management and discovery
+AU  - Nourani, C.F.
+AU  - Mercier-Laurent, E.
+T2  - IFIP Advances in Information and Communication Technology
+A2  - Mercier-Laurent E.
+AB  - Ever since the authors’ publications on frontiers of decision trees, forecasting, and business ecosystems, over a decade the techniques for enterprise business systems planning and design with predictive models have become an attention focus. Heuristics on predictive analytics are developed with novel applications to decision trees. Augmented world and priority-based decision trees are new applications for machine learning and big data filtering. The areas addressed include designing predictive modeling with strategic decision systems with applications to analytics, enterprise modeling, and cognitive social media business interfaces. The areas further explored range from plan goal decision tree satisfiability with competitive business models to predictive analytics models that accomplish goals on 3-tier glimpse to business systems. Example decision support application for AI KM with applications is presented. Augmented learning decisions is how AI enhances the decision-making process with more comprehensive cognitive views to business models and infrastructures. © IFIP International Federation for Information Processing 2020.
+C3  - IFIP Advances in Information and Communication Technology
+DA  - 2020///
+PY  - 2020
+DO  - 10.1007/978-3-030-52903-1_8
+VL  - 588 IFIP
+SP  - 91
+EP  - 106
+LA  - English
+PB  - Springer
+SN  - 18684238 (ISSN); 978-303052902-4 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85088744110?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 2; Correspondence Address: C.F. Nourani; ARDFMTS & Acdmkrd TU Berlin DAI, Berlin, Germany; email: Acdmkrd@gmail.com; Conference name: 6th IFIP WG 12.6 International Workshop on Artificial Intelligence for Knowledge Management, AI4KM 2018; Conference date: 15 July 2018 through 15 July 2018; Conference code: 242279</p>
+KW  - Artificial intelligence
+KW  - Augmented model learning
+KW  - Cognitive spanning
+KW  - Cognitive systems
+KW  - Competitive business
+KW  - Data analytics
+KW  - Decision making
+KW  - Decision making process
+KW  - Decision support applications
+KW  - Decision support systems
+KW  - Decision trees
+KW  - Enterprise business systems
+KW  - Enterprise modeling
+KW  - Knowledge management
+KW  - Learning systems
+KW  - Planning and design
+KW  - Predictive analytics
+KW  - Predictive modeling
+KW  - Strategic decisions
+KW  - Trees (mathematics)
+ER  - 
+
+TY  - JOUR
+TI  - Predicting Employee Attrition: XAI-Powered Models for Managerial Decision-Making
+AU  - Baydili, İ.T.
+AU  - Tasci, B.
+T2  - Systems
+AB  - Background: Employee turnover poses a multi-faceted challenge to organizations by undermining productivity, morale, and financial stability while rendering recruitment, onboarding, and training investments wasteful. Traditional machine learning approaches often struggle with class imbalance and lack transparency, limiting actionable insights. This study introduces an Explainable AI (XAI) framework to achieve both high predictive accuracy and interpretability in turnover forecasting. Methods: Two publicly available HR datasets (IBM HR Analytics, Kaggle HR Analytics) were preprocessed with label encoding and MinMax scaling. Class imbalance was addressed via GAN-based synthetic data generation. A three-layer Transformer encoder performed binary classification, and SHapley Additive exPlanations (SHAP) analysis provided both global and local feature attributions. Model performance was evaluated using accuracy, precision, recall, F1 score, and ROC AUC metrics. Results: On the IBM dataset, the Generative Adversarial Network (GAN) Transformer model achieved 92.00% accuracy, 96.67% precision, 87.00% recall, 91.58% F1, and 96.32% ROC AUC. On the Kaggle dataset, it reached 96.95% accuracy, 97.28% precision, 96.60% recall, 96.94% F1, and 99.15% ROC AUC, substantially outperforming classical resampling methods (ROS, SMOTE, ADASYN) and recent literature benchmarks. SHAP explanations highlighted JobSatisfaction, Age, and YearsWithCurrManager as top predictors in IBM and number project, satisfaction level, and time spend company in Kaggle. Conclusion: The proposed GAN Transformer SHAP pipeline delivers state-of-the-art turnover prediction while furnishing transparent, actionable insights for HR decision-makers. Future work should validate generalizability across diverse industries and develop lightweight, real-time implementations. © 2025 by the authors.
+DA  - 2025///
+PY  - 2025
+DO  - 10.3390/systems13070583
+VL  - 13
+IS  - 7
+J2  - Systems
+LA  - English
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+SN  - 20798954 (ISSN)
+UR  - https://www.scopus.com/pages/publications/105011666675?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 13; Correspondence Address: ; B. Tasci; Vocational School of Technical Sciences, Firat University, Elazig, 23119, Turkey; email: btasci@firat.edu.tr</p>
+KW  - Adversarial networks
+KW  - Decision making
+KW  - Economics
+KW  - Employee turnover
+KW  - employee turnover prediction
+KW  - Employee turnover prediction
+KW  - explainable AI
+KW  - Explainable AI
+KW  - Forecasting
+KW  - Gallium nitride
+KW  - GAN oversampling
+KW  - Generative adversarial network oversampling
+KW  - HR analytic
+KW  - HR analytics
+KW  - Investments
+KW  - Job satisfaction
+KW  - Learning systems
+KW  - Over sampling
+KW  - Personnel selection
+KW  - SHAP analysis
+KW  - Shapley
+KW  - Shapley additive explanation analyze
+KW  - Signal encoding
+KW  - transformer encoder
+KW  - Transformer encoder
+ER  - 
+
+TY  - JOUR
+TI  - The potential of Wi-Fi data to estimate bus passenger mobility
+AU  - Fabre, L.
+AU  - Bayart, C.
+AU  - Bonnel, P.
+AU  - Mony, N.
+T2  - Technological Forecasting and Social Change
+AB  - Last decades have been marked by deep socio-economic transformations, an uneven evolution of transport demand in main urban areas and the emergence of new and more sustainable modes of transportation (carpooling, self-services bicycles). These changes have strongly impacted the interaction between service supply and demand in the transport industry. In this context, passive data as Wi-Fi and Bluetooth become a key source of information to understand individual mobility behaviors and ensure the sustainable development of transport infrastructures. In this paper, we present a framework that uses disruptive technology to collect passive data in buses, continuously and at a lower cost than traditional mobility surveys. Previous research, conducted over a more limited spatial and temporal framework, uses filtering methods, which do not allow the results to be replicated. This study uses artificial intelligence to sort transmitted signals, get transit ridership and build Origin–Destination matrices. Its originality consists in providing a concrete, automatic and replicable method to transport operators. The comparison of the results with other data sources confirms the relevance of the presented algorithms in demand forecasting. Therefore, our findings provide interesting insights for data-driven decision making and service quality management in urban public transport. © 2023 Elsevier Inc.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.techfore.2023.122509
+VL  - 192
+J2  - Technol. Forecast. Soc. Change
+LA  - English
+PB  - Elsevier Inc.
+SN  - 00401625 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85151240400?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 11; Correspondence Address: L. Fabre; Laboratoire Aménagement Economie Transports, Université Lumière Lyon 2, Vaulx-en-Velin, 3 rue Maurice Audin, 69120, France; email: lea.fabre@entpe.fr</p>
+KW  - algorithm
+KW  - bus transport
+KW  - cluster analysis
+KW  - Clustering algorithm
+KW  - Clustering algorithms
+KW  - Data analytics
+KW  - Data Analytics
+KW  - decadal variation
+KW  - Decision making
+KW  - Economics
+KW  - Matrix algebra
+KW  - mobility
+KW  - Origin destination matrices
+KW  - Origin–Destination matrices
+KW  - Passive data analytic
+KW  - Passive data analytics
+KW  - public transport
+KW  - Public transport
+KW  - Public transport demand
+KW  - Socio-economic transformations
+KW  - Transport demand
+KW  - transportation development
+KW  - Travel behavior
+KW  - Travel behaviour
+KW  - travel demand
+KW  - Urban areas
+KW  - Urban transportation
+KW  - Wi-fi sensor
+KW  - Wi-Fi sensors
+KW  - Wireless local area networks (WLAN)
+ER  - 
+
+TY  - JOUR
+TI  - Using artificial intelligence to detect crisis related to events: Decision making in B2B by artificial intelligence
+AU  - Farrokhi, A
+AU  - Shirazi, F
+AU  - Hajli, N
+AU  - Tajvidi, M
+T2  - INDUSTRIAL MARKETING MANAGEMENT
+AB  - Artificial Intelligence (AI) could be an important foundation of competitive advantage in the market for firms. As such, firms use AI to achieve deep market engagement when the firm's data are employed to make informed decisions. This study examines the role of computer-mediated AI agents in detecting crises related to events in a firm. A crisis threatens organizational performance; therefore, a data-driven strategy will result in an efficient and timely reflection, which increases the success of crisis management. The study extends the situational crisis communication theory (SCCT) and Attribution theory frameworks built on big data and machine learning capabilities for early detection of crises in the market. This research proposes a structural model composed of a statistical and sentimental big data analytics approach. The findings of our empirical research suggest that knowledge extracted from day-to-day data communications such as email communications of a firm can lead to the sensing of critical events related to business activities. To test our model, we use a publicly available dataset containing 517,401 items belonging to 150 users, mostly senior managers of Enron during 1999 through the 2001 crisis. The findings suggest that the model is plausible in the early detection of Enron's critical events, which can support decision making in the market.
+DA  - 2020/11//undefined
+PY  - 2020
+DO  - 10.1016/j.indmarman.2020.09.015
+VL  - 91
+SP  - 257
+EP  - 273
+LA  - English
+SN  - 0019-8501
+AN  - WOS:000598667500024
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;72<br/>Total Times Cited:&nbsp;&nbsp;87<br/>Cited Reference Count:&nbsp;&nbsp;86</p>
+KW  - Artificial intelligence
+KW  - ATTRIBUTION THEORY
+KW  - Big data
+KW  - BIG-DATA
+KW  - COMMUNICATION
+KW  - Data mining
+KW  - INTERACTIVITY
+KW  - KNOWLEDGE
+KW  - Machine learning
+KW  - MANAGEMENT
+KW  - PERFORMANCE
+KW  - PREDICTIVE ANALYTICS
+KW  - REPUTATIONS
+KW  - Sentiment analytics
+KW  - SOCIAL MEDIA
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and algorithmic decisions in fraud detection: An interpretive structural model
+AU  - Tan, E
+AU  - Jean, MP
+AU  - Simonofski, A
+AU  - Tombal, T
+AU  - Kleizen, B
+AU  - Sabbe, M
+AU  - Bechoux, L
+AU  - Willem, P
+T2  - DATA & POLICY
+AB  - The use of artificial intelligence and algorithmic decision-making in public policy processes is influenced by a range of diverse drivers. This article provides a comprehensive view of 13 drivers and their interrelationships, identified through empirical findings from the taxation and social security domains in Belgium. These drivers are organized into five hierarchical layers that policy designers need to focus on when introducing advanced analytics in fraud detection: (a) trust layer, (b) interoperability layer, (c) perceived benefits layer, (d) data governance layer, and (e) digital governance layer. The layered approach enables a holistic view of assessing adoption challenges concerning new digital technologies. The research uses thematic analysis and interpretive structural modeling.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1017/dap.2023.22
+VL  - 5
+LA  - English
+SN  - 2632-3249
+AN  - WOS:001044848800001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;5<br/>Total Times Cited:&nbsp;&nbsp;8<br/>Cited Reference Count:&nbsp;&nbsp;68</p>
+KW  - advanced analytics
+KW  - artificial intelligence
+KW  - data governance
+KW  - digital governance
+KW  - fraud detection
+KW  - INFORMATION-TECHNOLOGY
+KW  - TRANSPARENCY
+KW  - USER ACCEPTANCE
+ER  - 
+
+TY  - JOUR
+TI  - Transformative AI in human resource management: enhancing workforce planning with topic modeling
+AU  - Venugopal, M
+AU  - Madhavan, V
+AU  - Prasad, R
+AU  - Raman, R
+T2  - COGENT BUSINESS & MANAGEMENT
+AB  - This study explores the transformative role of artificial intelligence (AI) in human resource management (HRM), focusing on key functions such as recruitment, retention, and performance management. A comprehensive review was carried out PRISMA framework and BERTopic model on AI and HRM-related keywords. The resulting publications were analyzed to extract meaningful topics. AI-driven tools streamline candidate screening and interview analysis, significantly enhancing hiring efficiency and decision-making accuracy. Concerns about algorithmic bias highlight the need for robust governance frameworks to ensure transparency and fairness in AI-driven processes. The study emphasizes the importance of aligning AI adoption with Organizational Development principles to foster inclusivity and organizational justice. The integration of AI in performance management facilitates real-time, objective performance assessments, although overreliance on such technologies can affect employee trust and engagement. Despite these advances, the study highlights ethical concerns surrounding data privacy and the potential for algorithmic bias. Addressing these challenges requires the implementation of comprehensive ethical frameworks to promote fairness and inclusivity in AI-HRM applications. Strategically, AI transforms HR from a reactive function to a proactive, data-driven partner aligned with long-term organizational goals. Successful AI integration depends on governance mechanisms that uphold ethical standards, foster employee trust, and ensure transparency, enabling organizations to fully leverage AI's potential in enhancing workforce management.
+DA  - 2024/12/31/
+PY  - 2024
+DO  - 10.1080/23311975.2024.2432550
+VL  - 11
+IS  - 1
+LA  - English
+SN  - 2331-1975
+AN  - WOS:001364395400001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;20<br/>Total Times Cited:&nbsp;&nbsp;29<br/>Cited Reference Count:&nbsp;&nbsp;111</p>
+KW  - Artificial intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - EDUCATION
+KW  - ethical governance
+KW  - Human Resource Development
+KW  - human resource management
+KW  - Human Resource Management
+KW  - machine learning
+KW  - organizational development
+KW  - Personnel Selection, Assessment, and Human Resource Management
+KW  - predictive analytics
+KW  - recruitment efficiency
+ER  - 
+
+TY  - JOUR
+TI  - Public attitudes and sentiments toward ChatGPT in China: A text mining analysis based on social media
+AU  - Lian, Y
+AU  - Tang, HT
+AU  - Xiang, MT
+AU  - Dong, XF
+T2  - TECHNOLOGY IN SOCIETY
+AB  - ChatGPT, an innovative artificial intelligence language model, is attracted significant attention around the world, sparking both enthusiasm and controversy, but identifying its societal impact and addressing its potential concerns necessitate an understanding of the prevailing public's attitudes toward the tool. In this study, we leverage text mining techniques to analyze the sentiments and themes prevalent among Chinese social media discussions of ChatGPT. In total, 96,435 comment data and 55,186 repost data were used, and the results show that public discussions mainly focused on ChatGPT's technical support, AI-related effectiveness, impact on human work, and effects on education and technology. Concerns were related to disinformation risks, technological unemployment, and the human-computer relationship. In addition, we found that social media played a prominent role in information dissemination, while official media and government units demonstrated a limited influence. The insights obtained through this study can inform policymakers, industry stakeholders, and the public of the public's prevailing attitude toward AI technologies, and they can facilitate informed decision-making.
+DA  - 2024/03//undefined
+PY  - 2024
+DO  - 10.1016/j.techsoc.2023.102442
+VL  - 76
+LA  - English
+SN  - 0160-791X
+AN  - WOS:001138722100001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;74<br/>Total Times Cited:&nbsp;&nbsp;83<br/>Cited Reference Count:&nbsp;&nbsp;60</p>
+KW  - Artificial intelligence
+KW  - ChatGPT
+KW  - Online public opinion
+KW  - Public perception
+KW  - Social media
+KW  - Text mining
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence for Financial Accountability and Governance in the Public Sector: Strategic Opportunities and Challenges
+AU  - Aldemir, C
+AU  - Uysal, TU
+T2  - ADMINISTRATIVE SCIENCES
+AB  - This study investigates the transformative capacity of artificial intelligence (AI) in improving financial accountability and governance in the public sector. The study aims to explore the strategic potential and constraints of AI integration, especially as fiscal systems become more complex and public expectations for transparency increase. This study employs a qualitative case study methodology to analyze three countries, which are Estonia, Singapore, and Finland. These countries are renowned for their innovative use of AI in public administration. The data collection tools included an extensive review of the literature, governmental publications, case studies, and public feedback. The study reveals that AI-driven solutions such as predictive analytics, fraud detection systems, and automated reporting significantly improve operational efficiency, transparency, and decision making. However, challenges such as algorithmic bias, data privacy issues, and the need for strong ethical guidelines still exist, and these could hinder the equitable use of AI. The study emphasizes the importance of aligning technological progress with democratic values and ethical governance by addressing these problems. The study also enhances the dialog around AI's role in public administration. It provides practical recommendations for policymakers who seek to use AI wisely to promote public trust, improve efficiency, and ensure accountability in governance. Future research should focus on enhancing ethical frameworks and investigating scalable solutions to overcome the social and technical challenges of AI integration.
+DA  - 2025/02//undefined
+PY  - 2025
+DO  - 10.3390/admsci15020058
+VL  - 15
+IS  - 2
+LA  - English
+SN  - 2076-3387
+AN  - WOS:001429856500001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;7<br/>Total Times Cited:&nbsp;&nbsp;11<br/>Cited Reference Count:&nbsp;&nbsp;75</p>
+KW  - artificial intelligence
+KW  - financial accountability
+KW  - governance
+KW  - public sector
+ER  - 
+
+TY  - CONF
+TI  - A Framework for Promoting Digital Transformation and the Adoption of Enterprise Architecture in South Africa's Public Sector
+AU  - Tshuma, G
+AU  - Kritzinger, E
+AU  - Singh, S
+T2  - IMPLICATIONS OF INFORMATION AND DIGITAL TECHNOLOGIES FOR DEVELOPMENT, PT II, ICT4D 2024
+A2  - Chigona, W
+A2  - Kabanda, S
+A2  - Seymour, LF
+AB  - The digital transformation of the public sector, which has become a critical aspect of modern public administration, involves using modern technologies, like cloud computing, data analytics, the internet of things (IoT), artificial intelligence (AI) and social media platforms to improve governmental efficiency, transparency and effectiveness [1]. Enterprise architecture (EA), which has emerged as a valuable tool for planning and deploying DT complexities, is widely used in the private sector, with its application in the public sector being, as yet, relatively limited [2, 3]. The current researchers performed a systematic literature review to identify barriers to EA implementation in the public sector, and to suggest effective best practice frameworks that can promote its acceptance and accelerate digitalization. The barriers identified in this study include the lack of support from higher-level management, the limited organizational capacity, the insufficient shared understanding of EA and the required policies, and the lack of skills. The present study presents a framework for overcoming such constraints and for accelerating both DT and EA adoption within the public sector. The framework contains seven key elements: leadership and political commitment; organizational capability; EA governance; a national digital coordination center; regulation and policy; technical skills; implementation guidelines; and maturity framework.
+C3  - University of South Africa
+DA  - 2024///
+PY  - 2024
+DO  - 10.1007/978-3-031-66986-6_2
+VL  - 709
+SP  - 16
+EP  - 30
+LA  - English
+SN  - 1868-4238
+AN  - WOS:001307346700002
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;45</p>
+KW  - Digital Government
+KW  - Digital Transformation
+KW  - Enterprise Architecture
+KW  - Government Wide Enterprise Architecture (GWEA)
+KW  - MANAGEMENT
+ER  - 
+
+TY  - JOUR
+TI  - Social impacts of algorithmic decision-making: A research agenda for the social sciences
+AU  - Gerdon, F
+AU  - Bach, RL
+AU  - Kern, C
+AU  - Kreuter, F
+T2  - BIG DATA & SOCIETY
+AB  - Academic and public debates are increasingly concerned with the question whether and how algorithmic decision-making (ADM) may reinforce social inequality. Most previous research on this topic originates from computer science. The social sciences, however, have huge potentials to contribute to research on social consequences of ADM. Based on a process model of ADM systems, we demonstrate how social sciences may advance the literature on the impacts of ADM on social inequality by uncovering and mitigating biases in training data, by understanding data processing and analysis, as well as by studying social contexts of algorithms in practice. Furthermore, we show that fairness notions need to be evaluated with respect to specific outcomes of ADM systems and with respect to concrete social contexts. Social sciences may evaluate how individuals handle algorithmic decisions in practice and how single decisions aggregate to macro social outcomes. In this overview, we highlight how social sciences can apply their knowledge on social stratification and on substantive domains of ADM applications to advance the understanding of social impacts of ADM.
+DA  - 2022/01//undefined
+PY  - 2022
+DO  - 10.1177/20539517221089305
+VL  - 9
+IS  - 1
+LA  - English
+SN  - 2053-9517
+AN  - WOS:000806245600001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;28<br/>Total Times Cited:&nbsp;&nbsp;41<br/>Cited Reference Count:&nbsp;&nbsp;112</p>
+KW  - algorithmic decision-making
+KW  - Algorithms
+KW  - artificial intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - AUTOMATION
+KW  - BIAS
+KW  - COMPLACENCY
+KW  - fair machine learning
+KW  - INEQUALITIES
+KW  - social impacts of AI
+KW  - social inequality
+KW  - SOCIOLOGY
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and the fifth phase of political risk management: An application to regulatory expropriation
+AU  - Hemphill, TA
+AU  - Kelley, KJ
+T2  - THUNDERBIRD INTERNATIONAL BUSINESS REVIEW
+AB  - Using the context of regulatory expropriation, this article extends political risk management theories, forecasting methodologies (employing artificial intelligence, machine learning, and data analytics), and human intelligence evaluation tools useful for multinational enterprise executives in their planning and decision-making responsibilities. The article identifies three key areas where artificial intelligence will specifically assist managers in analyzing and mitigating risks: (a) earlier identification of risks, (b) precision in risk assessment, and (c) identification of unknown unknown risk correlations. These three categories also represent how artificial intelligence and its application to political risk assessment will evolve in the fifth phase of political risk management, and why it is of particular relevance to risks such as regulatory expropriation. Using the example of an oil exploration joint venture between Russian TNK and BP, and reflecting political and public policy indicators of regulatory expropriation, this political risk management framework and its hypothetical development are illustrated.
+DA  - 2021/09//undefined
+PY  - 2021
+DO  - 10.1002/tie.22222
+VL  - 63
+IS  - 5
+SP  - 585
+EP  - 595
+LA  - English
+SN  - 1096-4762
+AN  - WOS:000657517600001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;6<br/>Total Times Cited:&nbsp;&nbsp;6<br/>Cited Reference Count:&nbsp;&nbsp;47</p>
+KW  - artificial intelligence
+KW  - foreign direct investment
+KW  - human intelligence
+KW  - political risk management
+KW  - regulatory expropriation
+KW  - SECTOR
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence in Innovation: How to Spot Emerging Trends and Technologies
+AU  - Muhlroth, C
+AU  - Grottke, M
+T2  - IEEE TRANSACTIONS ON ENGINEERING MANAGEMENT
+AB  - Firms apply strategic foresight in technology and innovation management to detect discontinuous changes early, to assess their expected consequences, and to develop a future course of action enabling superior company performance. For this purpose, an ever-increasing amount of data has to be collected, analyzed, and interpreted. Still, a major part of these activities is performed manually, which requires high investments in various resources. To support these processes more efficiently, this article presents an artificial-intelligence-based data mining model that helps firms spot emerging topics and trends at a higher level of automation than before. Its modular structure consists of components for query generation, data collection, data preprocessing, topic modeling, topic analysis, and visualization, combined in such a way that only a minimum amount of manual effort is required during its initial set up. The approach also incorporates self-adaptive capabilities, allowing the model to automatically update itself once new data has become available. The model parameterization is based on latest research in this area, and its threshold parameter is learnt during supervised training using a training data set. We have applied our model to an independent test data set to verify its effectiveness as an early warning system. By means of a retrospective analysis, we show in three case studies that our model is able to identify emerging technologies prior to their first publication in the Gartner Hype Cycle for Emerging Technologies. Based on our findings, we derive both theoretical and practical implications for the technology and innovation management of firms, and we suggest future research opportunities to further advance this field.
+DA  - 2022/04//undefined
+PY  - 2022
+DO  - 10.1109/TEM.2020.2989214
+VL  - 69
+IS  - 2
+SP  - 493
+EP  - 510
+LA  - English
+SN  - 0018-9391
+AN  - WOS:000742727300021
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;99<br/>Total Times Cited:&nbsp;&nbsp;122<br/>Cited Reference Count:&nbsp;&nbsp;82</p>
+KW  - Artificial intelligence
+KW  - Artificial intelligence (AI)
+KW  - computer-aided foresight
+KW  - CONVERGENCE
+KW  - corporate foresight
+KW  - Data mining
+KW  - Data models
+KW  - EVOLUTION
+KW  - FORESIGHT
+KW  - IDENTIFICATION
+KW  - INFORMATION-RETRIEVAL
+KW  - innovation management
+KW  - Innovation management
+KW  - machine learning
+KW  - Market research
+KW  - Patents
+KW  - strategic decision making
+KW  - strategic foresight
+KW  - SYSTEM
+KW  - Technological innovation
+KW  - technology management
+KW  - TOPICS
+KW  - trend detection
+ER  - 
+
+TY  - JOUR
+TI  - Predictive and prescriptive analytics for ESG performance evaluation: A case of Fortune 500 companies
+AU  - Sariyer, G
+AU  - Mangla, SK
+AU  - Chowdhury, S
+AU  - Sozen, ME
+AU  - Kazancoglu, Y
+T2  - JOURNAL OF BUSINESS RESEARCH
+AB  - Given the growing importance of organizations' environmental, social, and governance (ESG) performance, studies employing AI-based techniques to generate insights from ESG data for investors and managers are limited. To bridge this gap, this study proposes an AI-based multi-stage ESG performance prediction system consolidating clustering for identifying patterns within ESG data, association rule mining for uncovering meaningful relationships, deep learning for predictive accuracy, and prescriptive analytics for actionable insights. This study is grounded in the big data analytics capability view that has emerged from the dynamic capabilities theory. The model is validated using an ESG dataset of 470 Fortune listed 500 companies obtained from the Refinitiv database. The model offers practical guidance for decision-makers to maintain or enhance their ESG scores, crucial in a business landscape where ESG metrics significantly affect investor choices and public image.
+DA  - 2024/08//undefined
+PY  - 2024
+DO  - 10.1016/j.jbusres.2024.114742
+VL  - 181
+LA  - English
+SN  - 0148-2963
+AN  - WOS:001258259100001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;22<br/>Total Times Cited:&nbsp;&nbsp;24<br/>Cited Reference Count:&nbsp;&nbsp;60</p>
+KW  - BIG DATA ANALYTICS
+KW  - BUSINESS
+KW  - CSR
+KW  - Decision-making
+KW  - Deep learning
+KW  - DYNAMIC CAPABILITIES
+KW  - ENVIRONMENT
+KW  - ESG performance
+KW  - Predictive analytics
+KW  - Prescriptive analytics
+KW  - SOCIAL-RESPONSIBILITY
+KW  - Sustainability
+KW  - SUSTAINABILITY
+ER  - 
+
+TY  - JOUR
+TI  - A paradigm shift in crisis management: The nexus of AGI-driven intelligence fusion networks and blockchain trustworthiness
+AU  - Yue, Y
+AU  - Shyu, JZ
+T2  - JOURNAL OF CONTINGENCIES AND CRISIS MANAGEMENT
+AB  - In an era characterized by vast data streams and complex socioeconomic dynamics, the fusion and precise analysis of multi-sourced intelligence has emerged as a pivotal challenge. To address this, the study constructs a sophisticated intelligence fusion network (IFN) architecture leveraging the potential of Artificial General Intelligence (AGI) and the security tenets of blockchain technology. Drawing from diverse fields including informatics, computer science, data analytics, and network security, the research adopts an integrative methodology comprising both a comprehensive literature review and systems analysis. Key findings highlight the prowess of AGI-driven IFNs in enhancing governmental early warning systems for crisis management. These networks underscore a paradigm shift from reactive postevent measures to proactive pre-event forecasting, thus bolstering the efficacy of governmental responses. Moreover, the decentralized nature of blockchain technology ensures data integrity, fostering trust in interdepartmental data sharing-an essential for efficient crisis management in hierarchical administrative structures. This study accentuates the need for redefining crisis management strategies, emphasizing data-driven decision-making and seamless intelligence sharing to ensure optimal outcomes.
+DA  - 2024/12//undefined
+PY  - 2024
+DO  - 10.1111/1468-5973.12541
+VL  - 32
+IS  - 1
+LA  - English
+SN  - 0966-0879
+AN  - WOS:001154104900001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;8<br/>Total Times Cited:&nbsp;&nbsp;8<br/>Cited Reference Count:&nbsp;&nbsp;61</p>
+KW  - Ai
+KW  - artificial general intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - big data management
+KW  - blockchain
+KW  - CENTERS
+KW  - crisis management
+KW  - data sharing
+KW  - fusion center
+KW  - hierarchical structures
+KW  - INFORMATION FUSION
+KW  - intelligence fusion
+KW  - SITUATION AWARENESS
+ER  - 
+
+TY  - JOUR
+TI  - The Emotional Landscape of Technological Innovation: A Data-Driven Case Study of ChatGPT's Launch
+AU  - Williams, L
+AU  - Burnap, P
+T2  - INFORMATICS-BASEL
+AB  - The rapid development and deployment of artificial intelligence (AI) technologies have sparked intense public interest and debate. While these innovations promise to revolutionise various aspects of human life, it is crucial to understand the complex emotional responses they elicit from potential adopters and users. Such findings can offer crucial guidance for stakeholders involved in the development, implementation, and governance of AI technologies like OpenAI's ChatGPT, a large language model (LLM) that garnered significant attention upon its release, enabling more informed decision-making regarding potential challenges and opportunities. While previous studies have employed data-driven approaches towards investigating public reactions to emerging technologies, they often relied on sentiment polarity analysis, which categorises responses as positive or negative. However, this binary approach fails to capture the nuanced emotional landscape surrounding technological adoption. This paper overcomes this limitation by presenting a comprehensive analysis for investigating the emotional landscape surrounding technology adoption by using the launch of ChatGPT as a case study. In particular, a large corpus of social media texts containing references to ChatGPT was compiled. Text mining techniques were applied to extract emotions, capturing a more nuanced and multifaceted representation of public reactions. This approach allows the identification of specific emotions such as excitement, fear, surprise, and frustration, providing deeper insights into user acceptance, integration, and potential adoption of the technology. By analysing this emotional landscape, we aim to provide a more comprehensive understanding of the factors influencing ChatGPT's reception and potential long-term impact. Furthermore, we employ topic modelling to identify and extract the common themes discussed across the dataset. This additional layer of analysis allows us to understand the specific aspects of ChatGPT driving different emotional responses. By linking emotions to particular topics, we gain a more contextual understanding of public reaction, which can inform decision-making processes in the development, deployment, and regulation of AI technologies.
+DA  - 2025/06/22/
+PY  - 2025
+DO  - 10.3390/informatics12030058
+VL  - 12
+IS  - 3
+LA  - English
+SN  - 2227-9709
+AN  - WOS:001580050400001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;48</p>
+KW  - ADOPTION
+KW  - chatgpt
+KW  - emerging technologies
+KW  - emotive language analysis
+KW  - technology adoption
+KW  - technology barriers
+KW  - topic modelling
+KW  - USER ACCEPTANCE
+ER  - 
+
+TY  - JOUR
+TI  - Bringing advanced technology to strategic decision-making: The Decision Intelligence/Data Science (DI/DS) Integration framework
+AU  - Pratt, L
+AU  - Bisson, C
+AU  - Warin, T
+T2  - FUTURES
+AB  - There is a widespread stated desire amongst both public and private organizations worldwide to engage in more significant "evidence-based reasoning" and to be more "data-driven." We argue that these two goals are proxies for the often-unstated goal of improving the exploration of possible futures as foresights that could lead to better strategic decisions and improved business outcomes. From this perspective, data and analytics hold great promise and are necessary-but not sufficient-for improving strategic decision-making. Something more is needed to realize this potential. We specify how to fill this gap using an integration framework between technology and decision-makers, which is especially appropriate in complex and/or volatile environments. Our solution-which comprises a methodology as well as a software architecture-therefore unifies not only human decision makers to technology but each other and also integrates several disciplines that have been hitherto unnecessarily separated. Thereby, it could help organizations to address increasing challenges better as well as improve the exploration of possible futures.
+DA  - 2023/09//undefined
+PY  - 2023
+DO  - 10.1016/j.futures.2023.103217
+VL  - 152
+LA  - English
+SN  - 0016-3287
+AN  - WOS:001049348500001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;10<br/>Total Times Cited:&nbsp;&nbsp;12<br/>Cited Reference Count:&nbsp;&nbsp;71</p>
+KW  - Artificial intelligence
+KW  - Complexity
+KW  - Corporate foresight
+KW  - Decision intelligence
+KW  - FUTURES
+KW  - INNOVATION
+KW  - Kahneman's systems thinking
+KW  - Strategic decision making
+ER  - 
+
+TY  - JOUR
+TI  - Learning to Be Fair: A Consequentialist Approach to Equitable Decision Making
+AU  - Chohlas-Wood, A
+AU  - Coots, M
+AU  - Zhu, H
+AU  - Brunskill, E
+AU  - Goel, S
+T2  - MANAGEMENT SCIENCE
+AB  - In an attempt to make algorithms fair, the machine learning literature has largely focused on equalizing decisions, outcomes, or error rates across race or gender groups. To illustrate, consider a hypothetical government rideshare program that provides transportation assistance to low-income people with upcoming court dates. Following this literature, one might allocate rides to those with the highest estimated treatment effect per dollar while constraining spending to be equal across race groups. That approach, however, ignores the downstream consequences of such constraints and, as a result, can induce unexpected harm. For instance, if one demographic group lives farther from court, enforcing equal spending would necessarily mean fewer total rides provided and potentially more people penalized for missing court. Here we present an alternative framework for designing equitable algorithms that foregrounds the consequences of decisions. In our approach, one first elicits stakeholder preferences over the space of possible decisions and the resulting outcomes-such as preferences for balancing spending parity against court appearance rates. We then optimize over the space of decision policies, making trade-offs in a way that maximizes the elicited utility. To do so, we develop an algorithm for efficiently learning these optimal policies from data for a large family of expressive utility functions. In particular, we use a contextual bandit algorithm to explore the space of policies while solving a convex optimization problem at each step to estimate the best policy based on the available information. This consequentialist paradigm facilitates a more holistic approach to equitable decision making.
+DA  - 2026/01//undefined
+PY  - 2026
+DO  - 10.1287/mnsc.2022.00345
+VL  - 72
+IS  - 1
+LA  - English
+SN  - 0025-1909
+AN  - WOS:001514178200001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;5<br/>Total Times Cited:&nbsp;&nbsp;6<br/>Cited Reference Count:&nbsp;&nbsp;96</p>
+KW  - and data mining technologies)
+KW  - artificial intelligence
+KW  - decision analysis: multiple criteria
+KW  - information systems: enabling technologies (includes AI
+KW  - machine learning
+KW  - simulation: statistical analysis
+ER  - 
+
+TY  - JOUR
+TI  - ESG Tendencies From News Investigated by AI Trained by Human Intelligence
+AU  - Li, C
+AU  - Keeley, AR
+AU  - Takeda, S
+AU  - Seki, D
+AU  - Managi, S
+T2  - BUSINESS STRATEGY AND THE ENVIRONMENT
+AB  - We create a large language model with high accuracy to investigate the relatedness between 12 environmental, social, and governance (ESG) topics and more than 2 million news reports. The text match pre-trained transformer (TMPT) with 138,843,049 parameters is built to probe whether and how much a news record is connected to a specific topic of interest. The TMPT, based on the transformer structure and a pre-trained model, is an artificial intelligence model trained by more than 200,000 academic papers. The cross-validation result reveals that the TMPT's accuracy is 85.73%, which is excellent in zero-shot learning tasks. In addition, combined with sentiment analysis, our research monitors news attitudes and tones toward specific ESG topics daily from September 2021 to September 2023. The results indicate that the media is increasing discussion on social topics, while the news regarding environmental issues is reduced. Moreover, toward almost all topics, the attitudes are gradually becoming positive. Our research highlights the temporal shifts in public perception regarding 12 key ESG issues:ESG has been incrementally accepted by the public. These insights are invaluable for policymakers, corporate leaders, and communities as they navigate sustainable decision-making.
+DA  - 2025/02//undefined
+PY  - 2025
+DO  - 10.1002/bse.4089
+VL  - 34
+IS  - 2
+SP  - 1880
+EP  - 1895
+LA  - English
+SN  - 0964-4733
+AN  - WOS:001374081800001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;6<br/>Total Times Cited:&nbsp;&nbsp;6<br/>Cited Reference Count:&nbsp;&nbsp;59</p>
+KW  - BAD
+KW  - data mining
+KW  - ESG
+KW  - EVENTS
+KW  - machine learning
+KW  - natural language processing
+KW  - news
+KW  - pre-trained transformer
+ER  - 
+
+TY  - JOUR
+TI  - Predicting cost overrun in construction projects using machine learning algorithms: the case of Jordan
+AU  - Hamdan, MM
+AU  - Thneibat, M
+AU  - Hyari, K
+T2  - ENGINEERING CONSTRUCTION AND ARCHITECTURAL MANAGEMENT
+AB  - PurposeConstruction projects are significantly impacted by uncertainties, leading to time and cost overruns. Cost overruns pose a significant threat to the construction industry's profitability. The potential benefits of recent advancements in machine learning (ML) models have not yet been fully utilized against such chronic threats. This research aims to lay the groundwork for the potential application of advanced ML techniques in predicting cost overruns by employing a broad set of ML algorithms.Design/methodology/approachThe features used to predict the cost overrun ratio in construction projects were extracted from relevant studies and available field data, resulting in 12 key features. The principle of "let the data speak for itself" was applied to this study, which employed atypical tools, specifically ML methodologies, to a dataset of 836 public projects. The prediction models were developed using 15 ML regression algorithms and then further evaluated and cross-validated.FindingsThe CatBoost model demonstrated superior predictive accuracy on the test set (R2 = 0.883), followed closely by Stacking Regressor (R2 = 0.881). Other models with high accuracy included Voting Regressor (R2 = 0.867), XGBoost Regressor (R2 = 0.844), Gradient Boosting Regressor (R2 = 0.833), LGBM Regressor (R2 = 0.813) and Random Forest Regressor (R2 = 0.802). The predictive model identified three key factors in forecasting cost overruns: variation orders, which had the highest feature importance at 41.16%, followed by excessive quantities at 21.86% and budgeted costs at 20.96%.Research limitations/implicationsThe findings hold substantial implications for research, practice and society. The study validates the effectiveness of machine learning algorithms in forecasting cost overruns in construction projects through a comparative analysis of various ML algorithms. The investigation underscores the efficacy of the CatBoost algorithm and advocates for additional inquiry into machine learning applications within this domain. The CatBoost model, recognized as a top-performing machine learning model, serves as an effective and dependable tool for practitioners and project planners to predict cost overruns in construction projects. This promotes the advancement of data-informed cost estimation and management approaches, resulting in enhanced decision-making and minimized project risks. From a societal perspective, the capacity for accurate overrun predictions will guarantee the achievement of the desired project baseline. Consequently, the implementation of the research findings will lead to a reduction in overruns in construction projects, particularly within the government sector, thereby refining construction project management practices. This leads to enhanced infrastructure development and may result in reduced project costs for consumers. Furthermore, employing machine learning models for cost prediction can enhance transparency in construction projects.Originality/valueThe application of advanced predictive methodologies, such as the CatBoost algorithm, in the construction sector offers actionable insights since industry practitioners will be able to use the developed models to improve business practices. This research presents an innovative method for forecasting construction cost overruns by thoroughly evaluating 15 ML models. To the best of the authors' knowledge, this study uniquely examines CatBoost for cost overrun prediction in construction projects while utilizing a more extensive set of data from 836 public construction projects.
+DA  - 2025/04/23/
+PY  - 2025
+DO  - 10.1108/ECAM-09-2024-1209
+LA  - English
+SN  - 0969-9988
+AN  - WOS:001471776200001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;3<br/>Total Times Cited:&nbsp;&nbsp;3<br/>Cited Reference Count:&nbsp;&nbsp;166</p>
+KW  - Artificial intelligence
+KW  - CatBoost
+KW  - CLASSIFICATION
+KW  - Construction management
+KW  - Cost overruns
+KW  - DELAY
+KW  - FRAMEWORK
+KW  - LARGE-INFRASTRUCTURE PROJECTS
+KW  - Machine learning (ML)
+KW  - MODEL
+KW  - POLICY
+KW  - Predictive analytics
+KW  - Project management
+KW  - SELECTION
+KW  - TIME
+ER  - 
+
+TY  - JOUR
+TI  - DECIMER-Segmentation: Automated extraction of chemical structure depictions from scientific literature
+AU  - Rajan, K
+AU  - Brinkhaus, HO
+AU  - Sorokina, M
+AU  - Zielesny, A
+AU  - Steinbeck, C
+T2  - JOURNAL OF CHEMINFORMATICS
+AB  - Chemistry looks back at many decades of publications on chemical compounds, their structures and properties, in scientific articles. Liberating this knowledge (semi-)automatically and making it available to the world in open-access databases is a current challenge. Apart from mining textual information, Optical Chemical Structure Recognition (OCSR), the translation of an image of a chemical structure into a machine-readable representation, is part of this workflow. As the OCSR process requires an image containing a chemical structure, there is a need for a publicly available tool that automatically recognizes and segments chemical structure depictions from scientific publications. This is especially important for older documents which are only available as scanned pages. Here, we present DECIMER (Deep lEaming for Chemical IMagE Recognition) Segmentation, the first open-source, deep learning-based tool for automated recognition and segmentation of chemical structures from the scientific literature. The workflow is divided into two main stages. During the detection step, a deep learning model recognizes chemical structure depictions and creates masks which define their positions on the input page. Subsequently, potentially incomplete masks are expanded in a post-processing workflow. The performance of DECIMER Segmentation has been manually evaluated on three sets of publications from different publishers. The approach operates on bitmap images of journal pages to be applicable also to older articles before the introduction of vector images in PDFs. By making the source code and the trained model publicly available, we hope to contribute to the development of comprehensive chemical data extraction workflows. In order to facilitate access to DECIMER Segmentation, we also developed a web application. The web application, available at https://decimer.ai , lets the user upload a pdf file and retrieve the segmented structure depictions.
+DA  - 2021/03/08/
+PY  - 2021
+DO  - 10.1186/s13321-021-00496-1
+VL  - 13
+IS  - 1
+LA  - English
+SN  - 1758-2946
+AN  - WOS:000627252400002
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;17<br/>Total Times Cited:&nbsp;&nbsp;22<br/>Cited Reference Count:&nbsp;&nbsp;14</p>
+KW  - Chemical data extraction
+KW  - Deep learning
+KW  - Image Segmentation
+KW  - Neural Networks
+KW  - Optical Chemical Structure Recognition
+ER  - 
+
+TY  - JOUR
+TI  - Open innovation in a smart city context: the case of Sejong smart city initiative
+AU  - Han, JH
+T2  - EUROPEAN JOURNAL OF INNOVATION MANAGEMENT
+AB  - PurposeQuite often than not, a new industry can be created, thanks to the countless entrepreneurs and innovative activities across the globe. Smart city (SC) is one such industry and a living lab using the key roles of the digital platform that enable a seamless flow of information and knowledge for innovation within the SC. The purpose of this paper is to illustrate how SC can be a new regional industry engine through an "open collective innovation system" as its new concept. In particular, SC provides efficient transaction costs and knowledge flows. Eventually, SC can be an innovation hub for entrepreneurship through openness.Design/methodology/approachTo frame the research goals, the authors used qualitative research methodologies based on grounded theory. In particular, the author used inductive reasoning to generate arguments and conclusions about the future of an SC as a new growth engine in the era of the fourth industrial revolution. Numerous documents and prior literature were used for the preliminary conceptualization of an SC. Interview data were then coded for reasoning in an open collective innovation system based on "openness".FindingsSC maximizes efficiency in practicing innovation. In the perspective of innovation costs, SC can minimize transaction costs, specifically the information processing costs, through data openness. In this context, transaction costs can be considered an economic equivalent of friction in a physical system. So, as the friction is low, some movements of an object on the surface are likely to be easy. SC is optimized for innovation activities through an "open collective innovation system". In terms of innovation networks, an SC results in an innovation efficiency derived from both the network and the spatial agglomerations in physical and cyberspace. The efficiency-based SC itself overlaps knowledge creation, dissemination and absorption, providing an open innovation (OI) ecosystem.Research limitations/implicationsThis paper remarkably extends that SC can be an "open collective innovation system model" and a new conceptualization. Eventually, SC will play a crucial role in developing regional industries as a new growth engine. To operate as a new growth engine fully-fledged, the SC is needed to accumulate innovative assets such as the critical mass of residents, numerous firms, etc. However, this study has some limitations. First, difficulties in any analytic approach to SC resulted from their many interdependent facets, such as social, economic, infrastructural and spatial complex systems, which exist in similar but changing forms over a huge range of scales. Also, this research is at a quite an early stage. Thus, its theoretical stability is weak. So, this paper used the qualitative methodology with a grounded theory. Another limitation is in the research methodology. The limitation of using grounded theory adapted by this work is that the results of this study may not be generalizable beyond the context of this study. This non-generalizability occurs because ours is an inductive approach to research, meaning that the findings are based on data collected and analyzed. As such, the results of this study may not be applicable to other contexts or situations. In addition, the analysis of data in the grounded theory is based on researcher's subjective interpretations. This means that the researcher's own biases, preferences and assumptions may influence the results of the study. The quality of the data collected is another potential limitation.
+If the data is incomplete or of poor quality, it can cause researcher's own subjective interpretations.Practical implicationsFindings of this study have some practical implications for enterprises, practitioners and governors. First, firms should use value networks instead of value chains. Notably, the firms that pursue new products or services or startups that try to find a new venture business should take full advantage of SC. This taking advantage is possible because SC not only adapts state-of-the-art information technology (e.g. sensor devices, open data analytics, IoT and fiber optic networks) but also facilitates knowledge flow (e.g. between universities, research centers, knowledge-based partner firms and public agencies). More importantly, with globalized market competition in recent years, sustainability for firms is a challenging issue. In this respect, managers can take the benefits of SC into consideration for strategic decisions for sustainability. Specifically, industrial practitioners who engage in innovation activities have capabilities of network-related technologies (e.g. data analysis, AI, IoT and sensor networks). By using these technologies in an SC, enterprises can keep existing customers as well as attract potential customers. Lastly, the findings of this study contribute to policy implementation in many aspects. At first, for SC to become a growth engine at regional or natural levels, strong policy implementation is crucial because SC is widely regarded as a means of entrepreneurship and an innovation plaza (Kraus et al., 2015). To facilitate entrepreneurship, maker spaces used for making the prototypes to support entrepreneurial process were setup within universities. The reason for establishing maker spaces in universities is to expand networking between entrepreneurs and experts and lead to innovation through a value network. One of the policy instruments that can be adapted is the "Data Basic Income Scheme" suggested by this research to boost the usage of data, providing content and information for doing business. Also, a governor in SC as an intermediator for the process of the knowledge flow should initiate soft configuration for SC.Social implicationsThis work makes two theoretical contributions to OI aspects: (1) it explores dynamic model archetypes; and (2) it articulates and highlights how SC with digital technology (i.e. in the AI, IoT and big data context) can be used to create collective knowledge flow efficiently. First, the findings of this study shed light on the OI dynamic model. It reveals important archetypes of new sub-clustering creation, namely, a system that underpins the holistic process of innovation by categorization in amongst the participating value network (Aguilar-Gallegos et al., 2015). In innovation studies, scholars have particularly paid attention to a cluster's evolution model. In the process of innovation, the "open innovation dynamic model" suggested by this study illustrates sub-clustering that happens in value networks by taking the benefits of SC. Eventually, the evolution or development of sub-clusters can bring in a new system, namely, an OI system. Second, the findings of this study contribute to the understanding of the role of digital technologies in promoting knowledge flow. The usage and deployment of digital technologies in SC may enormously and positively influence innovative activities for participants. Furthermore, the rising of digital economy, in the so-called platform business, may occur depending on advanced technologies and OI.
+In doing so, the findings can further tow innovation research through juxtaposition between SC and innovation research (Mehra et al., 2021).Originality/valueThis paper shows that the function of an SC not only improves the quality of life but also acts as an engine of new industry through an open collective innovation setting using dynamic and ecological models.
+DA  - 2025/04/22/
+PY  - 2025
+DO  - 10.1108/EJIM-07-2023-0600
+VL  - 28
+IS  - 4
+SP  - 1740
+EP  - 1762
+LA  - English
+SN  - 1460-1060
+AN  - WOS:001156856700001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;16<br/>Total Times Cited:&nbsp;&nbsp;17<br/>Cited Reference Count:&nbsp;&nbsp;67</p>
+KW  - CITIES
+KW  - COLLABORATIVE INNOVATION
+KW  - Digital platform
+KW  - EXPLOITATION
+KW  - EXPLORATION
+KW  - FUTURE
+KW  - LIFE
+KW  - Open collective innovation
+KW  - Open innovation
+KW  - SHIFT
+KW  - Smart city
+KW  - SSC (Sejong smart city)
+KW  - TECHNOLOGIES
+ER  - 
+
+TY  - JOUR
+TI  - The BI technology market in Russia: Analysis of the transition to domestic solutions in the context of import substitution
+AU  - Gudz, SS
+AU  - Tsukanova, OA
+T2  - BIZNES INFORMATIKA-BUSINESS INFORMATICS
+AB  - The Russian Business Intelligence (BI) technology market has undergone significant transformations under the influence of import substitution policies and geopolitical shifts. The departure of major foreign vendors such as Microsoft Power BI, Tableau, and Qlik has reshaped the landscape, increasing the demand for domestic BI solutions. This study examines the current state of the Russian BI market, analyzing the challenges and opportunities associated with transitioning to local platforms. While global trends emphasize cloud adoption, self-service BI, and AI-driven analytics, the Russian market faces specific barriers, including regulatory constraints on cloud services, a shortage of skilled specialists and the limited functionality of domestic solutions compared to their international counterparts. The research employs a comparative analysis of global and domestic BI platforms, assessing their advantages and constraints in the context of import substitution. Key Russian BI solutions such as Foresight Analytical Platform, Visiology and Yandex DataLens have demonstrated potential in filling the gap left by foreign vendors, offering functionalities tailored to local business needs. However, challenges remain in areas such as usability, scalability and integration with enterprise IT infrastructure. The study also explores the role of government initiatives and corporate investments in accelerating the development of competitive domestic BI technologies. Findings indicate that despite the difficulties of adaptation, the Russian BI market is evolving through increased digitalization, growing enterprise demand for data-driven decision-making and the necessity of developing independent analytics ecosystems. Addressing issues such as improving user training, expanding platform capabilities and fostering collaboration between IT developers and businesses will be crucial for the successful advancement of BI technologies in Russia. This study contributes to the ongoing discourse on the evolution of the Russian BI market, emphasizing its role in supporting business competitiveness and economic resilience in a rapidly changing technological and regulatory environment.
+DA  - 2025///
+PY  - 2025
+DO  - 10.17323/2587-814X.2025.3.85.100
+VL  - 19
+IS  - 3
+LA  - English
+SN  - 1998-0663
+AN  - WOS:001620521400005
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;26</p>
+KW  - BI technology market
+KW  - business intelligence
+KW  - data visualization
+KW  - import substitution
+KW  - self-service BI
+ER  - 
+
+TY  - JOUR
+TI  - Strategic knowledge management framework for helicopter operations (SKMF-HO) to enhance safety and performance
+AU  - Parihar, Y
+AU  - Sidharth, S
+T2  - JOURNAL OF ADVANCES IN MANAGEMENT RESEARCH
+AB  - PurposeThis study develops a Strategic Knowledge Management (KM) Framework for Helicopter Operations (SKMF-HO) to address the challenges of tacit expertise, frequent crew rotations, and complex maintenance, which are unique to helicopter operations. The framework aims to convert tacit operational knowledge into digital intelligence and strengthen aviation safety and performance. Additionally, the study introduces two helicopter-specific knowledge dynamics - Tacit Knowledge Velocity (TKV) and Tacit Knowledge Fragility (TKF) - to explain how knowledge transfer speed and vulnerability influence safety outcomes in rotary-wing environments.Design/methodology/approachA triangulated mixed-method strategy integrates a literature review, case studies, and a survey of 42 professionals from the civil and military helicopter sectors. Validation is strengthened through triangulation with safety-repository data and practitioner assessments. The study operationalizes Tacit Knowledge Velocity (TKV) and Tacit Knowledge Fragility (TKF) using survey indicators and case evidence, enabling an integrated assessment of knowledge flow efficiency and vulnerability.FindingsSystemic barriers were identified, including cultural resistance to reporting, overreliance on tacit knowledge, and the underutilisation of Health and Usage Monitoring Systems (HUMS). Case evidence suggests that digital Knowledge Management (KM) tools, predictive maintenance, and AI-driven analytics are associated with improvements such as approximately 20-30% fewer safety occurrences and 10-15% higher fleet availability, although these remain context-dependent. The framework is structured around five pillars: Leadership and Culture, Knowledge Infrastructure, Knowledge Processes and Governance, Learning and Continuous Improvement, and Safety Integration. Tacit Knowledge Velocity (TKV) and Tacit Knowledge Fragility (TKF) offer a theoretical basis for analysing how knowledge-flow speed and fragility shape operational risk.Research limitations/implicationsThis study was based on a pilot survey and selected case studies, which may limit its generalizability. Wider cross-operator validation and longitudinal studies are recommended to strengthen its applicability. Tacit Knowledge Velocity (TKV) and Tacit Knowledge Fragility (TKF) also provide measurable constructs for future KM maturity assessment across rotorcraft operators.Practical implicationsSKMF-HO offers helicopter operators a structured, practice-oriented roadmap to institutionalize learning, reduce operational risks, and align with the ICAO, FAA, and IATA safety standards. Tacit Knowledge Velocity (TKV) and Tacit Knowledge Fragility (TKF) further enable diagnostic assessment of knowledge-flow gaps and high-risk knowledge dependencies.Social implicationsStrengthening KM practices through SKMF-HO enhances societal safety by reducing incident likelihood, improving mission reliability, and ensuring safer helicopter operations across civil, defence, and EMS sectors. By institutionalising tacit knowledge and addressing fragile knowledge dependencies, the framework minimises repeat errors and reduces safety vulnerabilities linked to crew turnover and operational complexity. Communities benefit directly through more reliable medical evacuation, disaster response, and search-and-rescue missions. A stronger reporting culture and faster knowledge transfer reinforce transparency, accountability, and public trust in aviation systems.
+Collectively, these improvements support broader societal expectations for safe, resilient, and knowledge-driven helicopter services.Originality/valueThis framework advances existing KM and SMS research by providing a helicopter-specific integration of tacit expertise, structured KM processes, and digital enablers for rotary-wing aviation. The introduction of Tacit Knowledge Velocity (TKV) and Tacit Knowledge Fragility (TKF) represents a novel theoretical contribution that enriches KM scholarship by capturing the dynamic and fragile nature of knowledge flows in helicopter operations - an area largely overlooked in existing aviation KM studies.
+DA  - 2025/12/23/
+PY  - 2025
+DO  - 10.1108/JAMR-09-2025-0461
+LA  - English
+SN  - 0972-7981
+AN  - WOS:001643979500001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;91</p>
+KW  - Digital aviation systems
+KW  - Health and usage monitoring systems
+KW  - Helicopter operations
+KW  - Knowledge flow dynamics
+KW  - Knowledge management
+KW  - Rotary-wing aviation
+KW  - Safety
+KW  - Tacit knowledge
+KW  - Tacit knowledge fragility
+KW  - Tacit knowledge velocity
+ER  - 
+

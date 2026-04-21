@@ -1,0 +1,198 @@
+TY  - CONF
+TI  - Strengthening AI Critical Infrastructure Security with the MIT AI Risk Repository and MITRE ATLAS Frameworks
+AU  - Carroll, J.
+T2  - European Conference on Information Warfare and Security, ECCWS
+A2  - Lipps, C.
+A2  - Han, B.
+AB  - Artificial Intelligence (AI) plays a pivotal role in critical infrastructure sectors such as energy, finance, healthcare, defense, and transportation. These sectors benefit from AI’s advanced capabilities, including predictive analytics, automation, and enhanced decision-making. However, AI integration also introduces significant security risks, such as adversarial attacks, data poisoning, and vulnerabilities within supply chains, potentially leading to system compromise and operational failures. Addressing these challenges requires a structured and proactive risk assessment approach. This study proposes a comprehensive AI security framework leveraging the MIT AI Risk Repository, which consolidates 43 frameworks, 2 taxonomies, and 777 identified risks, and MITRE ATLAS, which documents over 1500 attack vectors against AI systems. A systematic review of AI security research from 2020-2024 was conducted to assess common attack vectors, including deepfake technology, AI system poisoning, and supply chain threats. By mapping AI vulnerabilities to adversarial tactics, this research provides a structured methodology for identifying and mitigating risks. The findings contribute to establishing robust cybersecurity practices, enhancing AI resilience, and guiding policy development for critical infrastructure protection. This study highlights the importance of adopting AI-specific security frameworks to mitigate emerging threats and safeguard AI-driven systems across industries. © 2025 Curran Associates Inc.. All rights reserved.
+C3  - European Conf. Inf. Warfare Security, ECCWS
+DA  - 2025///
+PY  - 2025
+DO  - 10.34190/eccws.24.1.3713
+SP  - 71
+EP  - 79
+LA  - English
+PB  - Curran Associates Inc.
+SN  - 20488602 (ISSN); 9781912764617 (ISBN); 9781914587405 (ISBN); 9781627489089 (ISBN); 9781910810286 (ISBN); 9781912764280 (ISBN); 9781914587702 (ISBN); 9781910309247 (ISBN); 9781911218852 (ISBN); 9781910810934 (ISBN); 9781911218432 (ISBN)
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105014909673&doi=10.34190%2Feccws.24.1.3713&partnerID=40&md5=5a44bb0f1d6728e00748043dc6c2d601
+DB  - Scopus
+L1  - https://papers.academic-conferences.org/index.php/eccws/article/download/3713/3265
+N1  - <p>Export Date: 11 February 2026; Cited By: 0; Correspondence Address: J. Carroll; Harvard University, Somerset, United States; email: jcarroll@prisidian.com; Conference name: 24th European Conference on CyberWarfare and Security, ECCWS 2025; Conference location: Kaiserslautern; Conference date: 2025-06-26 through 2025-06-27</p>
+KW  - -el_exclude-technical
+KW  - -include
+KW  - AI security
+KW  - Artificial intelligence
+KW  - Artificial intelligence security
+KW  - Artificial intelligence systems
+KW  - Attack vector
+KW  - Critical infrastructure
+KW  - Critical infrastructures
+KW  - Cyber security
+KW  - Cybersecurity
+KW  - Cybersecurity practice
+KW  - Cybersecurity practices
+KW  - Decision making
+KW  - MIT AI risk repository
+KW  - MIT artificial intelligence risk repository
+KW  - MITRE ATLAS
+KW  - Network security
+KW  - Predictive analytics
+KW  - Public works
+KW  - Risk assessment
+KW  - Risk mitigation
+KW  - Security frameworks
+KW  - Supply chains
+KW  - Vulnerability assessment
+KW  - Vulnerability assessments
+ER  - 
+
+TY  - CONF
+TI  - Big data for public transportation: A DSS framework
+AU  - Guido, G.
+AU  - Rogano, D.
+AU  - Vitale, A.
+AU  - Astarita, V.
+AU  - Carmine, D.
+T2  - 5th IEEE International Conference on Models and Technologies for Intelligent Transportation Systems, MT-ITS 2017 - Proceedings
+AB  - Big Data are having a great impact on the cities morphology and urban planning; actually, big data are used, for example, to predict the needs of the public transport system, by targeting investment and mobility policies within the main metropolis. Based on this assumption, this paper presents a Decision Support System (DSS) framework aimed at proposing travel strategies alternative to car use by elaborating a large amount of transportation systems data coming from different devices. The paper focalizes on the use of Big Data in public transportation and introduces a methodological framework for collecting, integrating, aggregating, fusing, managing and disseminating data coming from different sources. Data mining approaches are applied to allow the analysis of both open Big Data, that conforms to established standards such as SIRI and GTFS, and unstructured freely available Big Data. Experimental data was collected from both a sample of smartphones and AVL systems in a case study area. The application of the proposed DSS allowed analyzing spatial and temporal coverage of the public transport services, and suggesting policies to improve the modal split. © 2017 IEEE.
+C3  - IEEE Int. Conf. Model. Technol. Intell. Transp. Syst., MT-ITS - Proc.
+DA  - 2017///
+PY  - 2017
+DO  - 10.1109/MTITS.2017.8005635
+SP  - 872
+EP  - 877
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 9781509064847 (ISBN)
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85030233282&doi=10.1109%2FMTITS.2017.8005635&partnerID=40&md5=ae226526315b71084ca30b363369c9b0
+DB  - Scopus
+N1  - <p>Export Date: 11 February 2026; Cited By: 18; Conference name: 5th IEEE International Conference on Models and Technologies for Intelligent Transportation Systems, MT-ITS 2017; Conference location: Naples; Conference date: 2017-06-26 through 2017-06-28; Conference sponsors: ASPISEK; Porto di Napoli; PTV AG; Rete Ferroviaria Italiana (RFI); Transport Simulation Systems (TSS); UIRNet S.p.A.</p>
+KW  - -el_exclude-case_study
+KW  - -include
+KW  - Artificial intelligence
+KW  - Big data
+KW  - Big Data
+KW  - Data mining
+KW  - Data Mining
+KW  - Decision Support System
+KW  - Decision support system (dss)
+KW  - Decision support systems
+KW  - Intelligent systems
+KW  - Intelligent vehicle highway systems
+KW  - Investments
+KW  - Mass transportation
+KW  - Methodological frameworks
+KW  - Public transport
+KW  - Public Transport
+KW  - Public transport service
+KW  - Public transport systems
+KW  - Public transportation
+KW  - Sustainable mobility
+KW  - Sustainable Mobility
+KW  - Transportation
+KW  - Transportation system
+KW  - Urban planning
+KW  - Urban transportation
+ER  - 
+
+TY  - JOUR
+TI  - The arcanum of artificial intelligence in enterprise applications: Toward a unified framework
+AU  - Herrmann, H
+T2  - JOURNAL OF ENGINEERING AND TECHNOLOGY MANAGEMENT
+AB  - Disagreement and confusion about artificial intelligence (AI) terminology impede researchers, innovators, and practitioners when developing and implementing enterprise applications. The prevailing ambiguities and use of buzzwords are exacerbated by media and vendor marketing hype. This study identifies several ambiguities within and across AI fields and subfields. Combining a systematic review with a sequential mixed-models design, a total of 26,143 publications were reviewed and mapped, making this the largest conceptual study in the AI field. A unified framework is proposed as an Euler diagram to bring about clarity through a "common language" for AI researchers, innovators, and practitioners.
+DA  - 2022/10//undefined
+PY  - 2022
+DO  - 10.1016/j.jengtecman.2022.101716
+VL  - 66
+LA  - English
+SN  - 0923-4748
+AN  - WOS:000861210700003
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;13<br/>Total Times Cited:&nbsp;&nbsp;14<br/>Cited Reference Count:&nbsp;&nbsp;179</p>
+KW  - -el_exclude-not_framework
+KW  - -include
+KW  - ANALYTICS
+KW  - Artificial intelligence
+KW  - BIBLIOMETRIC ANALYSIS
+KW  - BIG DATA
+KW  - BUSINESS INTELLIGENCE
+KW  - EVOLUTIONARY ALGORITHMS
+KW  - KNOWLEDGE
+KW  - METAHEURISTICS
+KW  - OPTIMIZATION
+KW  - PERFORMANCE
+KW  - SCIENCE
+KW  - Science mapping
+KW  - Systematic review
+KW  - Systematic science mapping
+KW  - Unified framework
+ER  - 
+
+TY  - JOUR
+TI  - AgriMine: A Deep Learning integrated Spatio-temporal analytics framework for diagnosing nationwide agricultural issues using farmers' helpline data
+AU  - Godara, S
+AU  - Toshniwal, D
+AU  - Parsad, R
+AU  - Bana, RS
+AU  - Singh, D
+AU  - Bedi, J
+AU  - Jhajhria, A
+AU  - Dabas, JPS
+AU  - Marwaha, S
+T2  - COMPUTERS AND ELECTRONICS IN AGRICULTURE
+AB  - In the current scenario, exploring new means to gain accurate information regarding agriculture-related problems is the need of the hour. In this direction, we propose a multi-stage framework to perform spatial mapping and time series analysis on more than 26 million farmers' helpline call-log records, made available by the Ministry of Agriculture & Farmers' Welfare, Government of India. The proposed spatial analysis framework delivers hidden patterns regarding the crop-wise density of farmers calling for help from various regions of the country. Furthermore, the proposed step-plot concept gives insights into the time span of the problems in the agriculture sector. Additionally, the proposed framework explores the potential of high-end forecasting models, including five Deep Learning-based models to predict the topic-wise demand for help (number of query calls) by the producers of the target regions. To elaborate on the utility of the presented work, the article outlines two case studies corresponding to policy recommendations regarding agriculture extension and other related domains using AgriMine.
+DA  - 2022/10//undefined
+PY  - 2022
+DO  - 10.1016/j.compag.2022.107308
+VL  - 201
+LA  - English
+SN  - 0168-1699
+AN  - WOS:000858930300002
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;7<br/>Total Times Cited:&nbsp;&nbsp;10<br/>Cited Reference Count:&nbsp;&nbsp;47</p>
+KW  - -el_exclude-technical
+KW  - -include
+KW  - Artificial intelligence in agriculture
+KW  - Big Data
+KW  - BIG DATA
+KW  - Data analytics in agriculture
+KW  - Decision making
+KW  - Deep Learning
+KW  - Helpline center data
+KW  - IOT
+KW  - Spatio-temporal analysis
+ER  - 
+
+TY  - CONF
+TI  - BiTSA: Leveraging Time Series Foundation Model for Building Energy Analytics
+AU  - Lin, XC
+AU  - Prabowo, A
+AU  - Razzak, I
+AU  - Xue, H
+AU  - Amos, M
+AU  - Behrens, S
+AU  - Salim, FD
+T2  - 2024 IEEE INTERNATIONAL CONFERENCE ON DATA MINING WORKSHOPS, ICDMW
+A2  - He, Y
+A2  - Hamidouche, W
+A2  - Razzak, I
+A2  - Hacid, H
+A2  - Panov, M
+AB  - Incorporating AI technologies into digital infrastructure offers transformative potential for energy management, particularly in enhancing energy efficiency and supporting net-zero objectives. However, the complexity of IoT-generated datasets often poses a significant challenge, hindering the translation of research insights into practical, real-world applications. This paper presents the design of an interactive visualization tool, BiTSA. The tool enables building managers to interpret complex energy data quickly and take immediate, data-driven actions based on real-time insights. By integrating advanced forecasting models with an intuitive visual interface, our solution facilitates proactive decision-making, optimizes energy consumption, and promotes sustainable building management practices. BiTSA will empower building managers to optimize energy consumption, control demand-side energy usage, and achieve sustainability goals. The demo video(1) is made publicly available.
+C3  - University of New South Wales Sydney
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ICDMW65004.2024.00122
+SP  - 891
+EP  - 894
+LA  - English
+SN  - 2375-9232
+AN  - WOS:001461762600117
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;10</p>
+KW  - -el_exclude-technical
+KW  - -include
+KW  - Building Management System
+KW  - foundation models
+KW  - interactive visualization
+KW  - Internet-of-Things
+KW  - User Interface
+ER  - 
+

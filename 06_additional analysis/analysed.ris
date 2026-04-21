@@ -1,0 +1,2795 @@
+TY  - JOUR
+TI  - Governance of artificial intelligence: A risk and guideline-based integrative framework
+AU  - Wirtz, Bernd W.
+AU  - Weyerer, Jan C.
+AU  - Kehl, Ines
+T2  - GOVERNMENT INFORMATION QUARTERLY
+AB  - This study addresses the growing challenge of governing artificial intelligence (AI) arising from the risks that it increasingly poses to the public sector and society. Based on an in-depth literature analysis, we first identify AI risks and guidelines and classify them into six categories, including technological, data, and analytical risks and guidelines, informational and communicational risks and guidelines, economic risks and guidelines, social risks and guidelines, ethical risks and guidelines, as well as legal and regulatory risks and guidelines. These risks and guidelines are then elaborated and transferred into a four-layered conceptual framework for AI governance. The framework interrelates AI risks and AI guidelines by means of a risk management and guidance process, resulting in an AI governance layer depicting the process for implementation of customised risk mitigation guidelines. The framework constitutes a comprehensive reference point for developing and implementing AI governance strategies and measures in the public sector.
+DA  - 2022/10//undefined
+PY  - 2022
+DO  - 10.1016/j.giq.2022.101685
+VL  - 39
+IS  - 4
+SN  - 0740-624X
+AN  - WOS:000888846500008
+Y2  - 2022/12/22/
+N1  - <p>Export Date: 18 April 2026; Cited By: 140</p>
+N1  - <p>Export Date: 18 April 2026; Cited By: 140; Correspondence Address: B.W. Wirtz; German University of Administrative Sciences Speyer, Chair for Information and Communication Management, Speyer, Freiherr-vom-Stein-Str. 2, 67346, Germany; email: ls-wirtz@uni-speyer.de; CODEN: GIQUE</p>
+KW  - Artificial intelligence
+KW  - Framework
+KW  - Governance
+KW  - Guidelines
+KW  - Regulation
+KW  - Risks
+ER  - 
+
+TY  - JOUR
+TI  - Big data and predictive analytics in healthcare in Bangladesh: regulatory challenges
+AU  - Hassan, Shafiqul
+AU  - Dhali, Mohsin
+AU  - Zaman, Fazluz
+AU  - Tanveer, Muhammad
+T2  - HELIYON
+AB  - Big data analytics and artificial intelligence are revolutionizing the global healthcare industry. As the world accumulates unfathomable volumes of data and health technology grows more and more critical to the advancement of medicine, policymakers and regulators are faced with tough challenges around data security and data privacy. This paper reviews existing regulatory frameworks for artificial intelligence-based medical devices and health data privacy in Bangladesh. The study is legal research employing a comparative approach where data is collected from primary and secondary legal materials and filtered based on policies relating to medical data privacy and medical device regulation of Bangladesh. Such policies are then compared with benchmark policies of the European Union and the USA to test the adequacy of the present regulatory framework of Bangladesh and identify the gaps in the current regulation. The study highlights the gaps in policy and regulation in Bangladesh that are hampering the widespread adoption of big data analytics and artificial intelligence in the industry. Despite the vast benefits that big data would bring to Bangladesh's healthcare industry, it lacks the proper data governance and legal framework necessary to gain consumer trust and move forward. Policymakers and regulators must work collaboratively with clinicians, patients and industry to adopt a new regulatory framework that harnesses the potential of big data but ensures adequate privacy and security of personal data. The article opens valuable insight to regulators, academicians, researchers and legal practitioners regarding the present regulatory loopholes in Bangladesh involving exploiting the promise of big data in the medical field. The study concludes with the recommendation for future research into the area of privacy as it relates to artificial intelligence-based medical devices should consult the patients' perspective by employing quantitative analysis research methodology.
+DA  - 2021/06//undefined
+PY  - 2021
+DO  - 10.1016/j.heliyon.2021.e07179
+VL  - 7
+IS  - 6
+SN  - 2405-8440
+AN  - WOS:000674482300039
+Y2  - 2021/07/29/
+ER  - 
+
+TY  - JOUR
+TI  - Data governance: Organizing data for trustworthy Artificial Intelligence
+AU  - Janssen, Marijn
+AU  - Brous, Paul
+AU  - Estevez, Elsa
+AU  - Barbosa, Luis S.
+AU  - Janowski, Tomasz
+T2  - GOVERNMENT INFORMATION QUARTERLY
+AB  - The rise of Big, Open and Linked Data (BOLD) enables Big Data Algorithmic Systems (BDAS) which are often based on machine learning, neural networks and other forms of Artificial Intelligence (AI). As such systems are increasingly requested to make decisions that are consequential to individuals, communities and society at large, their failures cannot be tolerated, and they are subject to stringent regulatory and ethical requirements. However, they all rely on data which is not only big, open and linked but varied, dynamic and streamed at high speeds in real-time. Managing such data is challenging. To overcome such challenges and utilize opportunities for BDAS, organizations are increasingly developing advanced data governance capabilities. This paper reviews challenges and approaches to data governance for such systems, and proposes a framework for data governance for trustworthy BDAS. The framework promotes the stewardship of data, processes and algorithms, the controlled opening of data and algorithms to enable external scrutiny, trusted information sharing within and between organizations, risk-based governance, system-level controls, and data control through shared ownership and self-sovereign identities. The framework is based on 13 design principles and is proposed incrementally, for a single organization and multiple networked organizations.
+DA  - 2020/07//undefined
+PY  - 2020
+DO  - 10.1016/j.giq.2020.101493
+VL  - 37
+IS  - 3
+SN  - 0740-624X
+AN  - WOS:000563543200002
+Y2  - 2020/07/01/
+N1  - <p>Export Date: 18 April 2026; Cited By: 544; Correspondence Address: M. Janssen; Faculty of Technology, Policy and Management, Delft University of Technology, Netherlands; email: m.f.w.h.a.janssen@tudelft.nl; CODEN: GIQUE</p>
+KW  - AI
+KW  - Algorithmic governance
+KW  - Artificial Intelligence
+KW  - Big data
+KW  - Data governance
+KW  - Information sharing
+KW  - Trusted frameworks
+ER  - 
+
+TY  - JOUR
+TI  - Ensuring trustworthy use of artificial intelligence and big data analytics in health insurance
+AU  - Ho, Calvin W. L.
+AU  - Ali, Joseph
+AU  - Caals, Karel
+T2  - BULLETIN OF THE WORLD HEALTH ORGANIZATION
+AB  - Technological advances in big data (large amounts of highly varied data from many different sources that may be processed rapidly), data sciences and artificial intelligence can improve health-system functions and promote personalized care and public good. However, these technologies will not replace the fundamental components of the health system, such as ethical leadership and governance, or avoid the need for a robust ethical and regulatory environment. In this paper, we discuss what a robust ethical and regulatory environment might look like for big data analytics in health insurance, and describe examples of safeguards and participatory mechanisms that should be established. First, a clear and effective data governance framework is critical. Legal standards need to be enacted and insurers should be encouraged and given incentives to adopt a human-centred approach in the design and use of big data analytics and artificial intelligence. Second, a clear and accountable process is necessary to explain what information can be used and how it can be used. Third, people whose data may be used should be empowered through their active involvement in determining how their personal data may be managed and governed. Fourth, insurers and governance bodies, including regulators and policy-makers, need to work together to ensure that the big data analytics based on artificial intelligence that are developed are transparent and accurate. Unless an enabling ethical environment is in place, the use of such analytics will likely contribute to the proliferation of unconnected data systems, worsen existing inequalities, and erode trustworthiness and trust.
+DA  - 2020/04//undefined
+PY  - 2020
+DO  - 10.2471/BLT.19.234732
+VL  - 98
+IS  - 4
+SP  - 263
+EP  - 269
+SN  - 0042-9686
+AN  - WOS:000523183600020
+Y2  - 2020/04/14/
+ER  - 
+
+TY  - JOUR
+TI  - Mapping the challenges of Artificial Intelligence in the public sector: Evidence from public healthcare
+AU  - Sun, Tara Qian
+AU  - Medaglia, Rony
+T2  - GOVERNMENT INFORMATION QUARTERLY
+AB  - The nascent adoption of Artificial Intelligence (AI) in the public sector is being assessed in contradictory ways. But while there is increasing speculation about both its dangers and its benefits, there is very little empirical research to substantiate them. This study aims at mapping the challenges in the adoption of AI in the public sector as perceived by key stakeholders. Drawing on the theoretical lens of framing, we analyse a case of adoption of the AI system IBM Watson in public healthcare in China, to map how three groups of stakeholders (government policy-makers, hospital managers/doctors, and Information Technology (IT) firm managers) perceive the challenges of AI adoption in the public sector. Findings show that different stakeholders have diverse, and sometimes contradictory, framings of the challenges. We contribute to research by providing an empirical basis to claims of AI challenges in the public sector, and to practice by providing four sets of guidelines for the governance of AI adoption in the public sector.
+DA  - 2019/04//undefined
+PY  - 2019
+DO  - 10.1016/j.giq.2018.09.008
+VL  - 36
+IS  - 2
+SP  - 368
+EP  - 383
+SN  - 0740-624X
+AN  - WOS:000467194300017
+Y2  - 2019/05/27/
+N1  - <p>Export Date: 18 April 2026; Cited By: 690; Correspondence Address: R. Medaglia; Department of Digitalization, Copenhagen Business School, Frederiksberg, Howitzvej 60, 2000, Denmark; email: rony@cbs.dk; CODEN: GIQUE</p>
+KW  - Artificial Intelligence
+KW  - Challenges
+KW  - China
+KW  - Framing
+KW  - Healthcare
+KW  - Public sector
+ER  - 
+
+TY  - JOUR
+TI  - The brain of the future and the viability of democratic governance: The role of artificial intelligence, cognitive machines, and viable systems
+AU  - Casares, Alexandre Perez
+T2  - FUTURES
+AB  - At a time when smartphones, smart-homes, smart-cities, wearables, factories, etc., are becoming increasingly omnipresent, shall we also expect technological progress in artificial intelligence (AI) to result in the emergence of smart-governments and nations? The field of AI, and more broadly the development of artificial cognitive machines, is making breathtaking advances. A significant increase in computing power is enabling the rapid adoption of a new paradigm of AI, whereby cognitive machines are no longer programmed line by line, instruction by instruction, but instead are now capable of learning autonomously, thereby continuously developing themselves. The new paradigm is unleashing extraordinary progress in a wide range of applications, from healthcare to transportation and even the justice system; at the same time, these new forms of intelligence are making decisions in complex ways that escape the limits of human comprehension.The technological transformation driven by artificial cognitive machines is already beginning to have far reaching consequences, some unintended, at a scale and pace which exceeds even that of the first and second industrial revolutions. This paper aims to discuss these implications, both with an ontological and epistemological perspective, to assess the potential challenges for the systemic viability of democratic societies: a fundamental change in the nature of economic wealth creation, which could raise significant social tensions, combined with the paradoxical reduction in the effectiveness of human communication. It then explores the potential role of artificial cognitive machines to address its own challenges, introducing the idea of a future brain for public governance, understanding brain as an emergent property resulting from the interaction of human agents and AI systems created to address the priorities of social organizations.
+DA  - 2018/10//undefined
+PY  - 2018
+DO  - 10.1016/j.futures.2018.05.002
+VL  - 103
+SP  - 5
+EP  - 16
+SN  - 0016-3287
+AN  - WOS:000447481900002
+Y2  - 2018/12/28/
+N1  - <p>Export Date: 18 April 2026; Cited By: 42</p>
+KW  - artificial intelligence
+KW  - Artificial intelligence
+KW  - cognition
+KW  - communication
+KW  - Communication systems
+KW  - Complexity
+KW  - democracy
+KW  - Democratic governance
+KW  - future prospect
+KW  - governance approach
+KW  - government
+KW  - income
+KW  - Income inequality
+KW  - technological development
+KW  - Technological disruption
+KW  - Viable systems
+ER  - 
+
+TY  - JOUR
+TI  - The ICO and artificial intelligence: The role of fairness in the GDPR framework
+AU  - Butterworth, Michael
+T2  - COMPUTER LAW & SECURITY REVIEW
+AB  - The year 2017 has seen many EU and UK legislative initiatives and proposals to consider and address the impact of artificial intelligence on society, covering questions of liability, legal personality and other ethical and legal issues, including in the context of data processing, In March 2017, the Information Commissioner's Office (UK) updated its big data guidance to address the development of artificial intelligence and machine learning, and to provide (GDPR), which will apply from 25 May 2018.This paper situates the ICO's guidance in the context of wider legal and ethical considerations and provides a critique of the position adopted by the ICO. On the ICO's analysis, the key challenge for artificial intelligence processing personal data is in establishing that such processing is fair. This shift reflects the potential for artificial intelligence to have negative social consequences (whether intended or unintended) that are not otherwise addressed by the GDPR. The question of 'fairness' is an important one, to address the imbalance between big data organisations and individual data subjects, with a number of ethical and social impacts that need to be evaluated. (C) 2018 Michael Butterworth. Published by Elsevier Ltd. All rights reserved.
+DA  - 2018/04//undefined
+PY  - 2018
+DO  - 10.1016/j.clsr.2018.01.004
+VL  - 34
+IS  - 2
+SP  - 257
+EP  - 268
+SN  - 2212-473X
+AN  - WOS:000430903700007
+Y2  - 2018/12/28/
+N1  - <p>Export Date: 18 April 2026; Cited By: 89; Correspondence Address: M. Butterworth; Fieldfisher LLP, London, Riverbank House, 2 Swan Lane, EC4R 3TT, United Kingdom; email: michael.butterworth@fieldfisher.com; CODEN: CLSRE</p>
+KW  - Artificial intelligence
+KW  - Artificial intelligence (AI)
+KW  - Big data
+KW  - Big data analytics
+KW  - Big Data Analytics
+KW  - Collective rights
+KW  - Data ethics
+KW  - Data handling
+KW  - Data privacy
+KW  - Economic and social effects
+KW  - Fairness
+KW  - General Data Protection Regulation (GDPR)
+KW  - General data protection regulations
+KW  - Laws and legislation
+KW  - Learning systems
+KW  - Philosophical aspects
+KW  - Regulations
+ER  - 
+
+TY  - JOUR
+TI  - Is it possible to grant legal personality to artificial intelligence software systems?
+AU  - Cerka, Paulius
+AU  - Grigiene, Jurgita
+AU  - Sirbikyte, Gintare
+T2  - COMPUTER LAW & SECURITY REVIEW
+AB  - The purpose of this paper is to determine whether Systems of Artificial Intelligence (SAI) can be deemed subjects of law. This aim is formulated according to the technical capabilities integrated in SAI and the SAT's ability to interact independently with other legal subjects. SAI features, such as direct connection with intellectual skills, the ability to understand, learn and make autonomous decisions may cause situations where autonomous systems based on Al will make decisions which will be in the best interests of individuals, even though conflicting with the user's own will.To consider the possibility of SAI being recognized as possessing legal personality, we analyse the concept and features of SAI and define its operating principles. We give hypothetical examples to demonstrate the necessity of SAls being recognized as such. The paper undertakes legal personality analysis of SAI performed: (i) using the philosophical and legal concepts of a subject (person); (ii) discussing artificial (unnatural subjects of law) as an alternative to the recognition of legal personality of SAI; (iii) using elements of legal personality set for natural and legal persons.The analysis leads to the conclusion that the scope of SAI rights and obligations will not necessarily be the same as the scope of rights and obligations of other subjects of law. Thus, SAI could only have rights and obligations that are strictly defined by legislators. This conclusion suggests that the result of this paper may be its use in further research defining the scope of SAI rights and obligations. (C) 2017 Paulius Cerka, Jurgita Grigiene, & Gintare Sirbikyte. Published by Elsevier Ltd. All rights reserved.
+DA  - 2017/10//undefined
+PY  - 2017
+DO  - 10.1016/j.clsr.2017.03.022
+VL  - 33
+IS  - 5
+SP  - 685
+EP  - 699
+SN  - 2212-473X
+AN  - WOS:000413175800010
+Y2  - 2017/11/19/
+N1  - <p>Export Date: 18 April 2026; Cited By: 86; Correspondence Address: J. Grigienė; Department of Private Law (Lithuania), Faculty of Law, Vytautas Magnus University, Kaunas, Ožeskienės 18, LT-44246, Lithuania; email: jurgita.grigiene@cerka.lt; CODEN: CLSRE</p>
+KW  - Artificial intelligence
+KW  - Autonomous decision
+KW  - Autonomous systems
+KW  - Intellectual skills
+KW  - Intelligence software
+KW  - Legal person
+KW  - Operating principles
+KW  - Philosophical aspects
+KW  - Subject of law
+KW  - System of artificial intelligence
+KW  - Technical capabilities
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence Technology and Engineering Applications
+AU  - Li, Xiuquan
+AU  - Jiang, Hongling
+T2  - APPLIED COMPUTATIONAL ELECTROMAGNETICS SOCIETY JOURNAL
+AB  - There has been sixty-year development of the artificial intelligence (Al) and the maturation of Al techniques is now leading to extensive applications and industrialization. In this paper, authors review the connotation and evolution of Al techniques and engineering applications. A four-layer framework of the Al technology system is summarized in this paper to help readers understand Al family. Engineering applications of Al techniques have made remarkable progress in the recent years, for instance, applications in fault diagnosis, medical engineering, petroleum industry and aerospace industry. By introducing the state-of-the-art of Al technologies, it can help the researchers in both engineering and science fields get ideas on how to apply Al techniques to solve application-related problems in their own research areas.
+DA  - 2017/05//undefined
+PY  - 2017
+VL  - 32
+IS  - 5
+SP  - 381
+EP  - 388
+SN  - 1054-4887
+AN  - WOS:000401737000002
+Y2  - 2017/05/01/
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence and Public Policy
+AU  - Thierer, Adam D.
+AU  - Castillo, Andrea
+AU  - Russell, Raymond
+T2  - SSRN Electronic Journal
+DA  - 2017///
+PY  - 2017
+DO  - 10.2139/ssrn.3021135
+SN  - 1556-5068
+AN  - RC:139326923_S24
+Y2  - 2025/07/10/
+ER  - 
+
+TY  - JOUR
+TI  - The impact of AI technology application on street-level bureaucratic decision-making: A moderated mediation experimental analysis
+AU  - Kuang, YL
+AU  - Cheng, XY
+AU  - Cai, YX
+T2  - TECHNOLOGY IN SOCIETY
+AB  - The integration of Artificial Intelligence (AI) into public administration reshapes the decision-making environment for street-level bureaucrats. Against this backdrop, this study investigates how their trust of AI-assisted decisions is influenced by cognitive state, algorithmic interpretability, and organizational culture. Furthermore, it examines the mediating role of risk perception and the moderating effect of AI literacy as key influencing conditions. Through a scenario-based survey experiment with 664 street-level bureaucrats, this study finds that cognitive, algorithmic, and organizational factors all significantly influence perceived trust in AI decisions. Specifically, the influence of cognitive conflict and algorithmic interpretability on decision adoption is mediated by risk perception; however, this mediating path does not hold for organizational culture. Additionally, a bureaucrat's AI literacy mitigates the perceived risk associated with low-interpretability algorithms, though it does not alter the effect of their cognitive state. By exploring the complex mechanisms of AI acceptance in public service, this study offers significant implications for designing human-centric AI and fostering effective human-AI collaboration.
+DA  - 2026/06//undefined
+PY  - 2026
+DO  - 10.1016/j.techsoc.2026.103300
+VL  - 86
+LA  - English
+SN  - 0160-791X
+AN  - WOS:001729618900001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;66</p>
+KW  - AGENCY
+KW  - AI literacy
+KW  - Algorithmic interpretability
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - DISCRETION
+KW  - Human-AI collaboration
+KW  - INFORMATION
+KW  - Perceived trust in AI
+KW  - Risk perception
+KW  - Street-level bureaucrats
+ER  - 
+
+TY  - JOUR
+TI  - AI adoption in bureaucracies
+AU  - Pieroni, L
+AU  - Roig, MR
+T2  - JOURNAL OF INSTITUTIONAL ECONOMICS
+AB  - This paper examines relationships between AI occupational exposure and workforce patterns in U.S. federal agencies from 2019-2024. Using administrative employment data, we document systematic associations between agencies' concentrations of AI-exposed occupations and employment dynamics. Agencies with higher AI exposure exhibit declining routine employment shares, expanding expert roles, and wage compression effects. We develop a theoretical framework incorporating institutional constraints distinguishing public organisations: employment protections, standardised compensation systems, and political oversight. The model features strategic interactions between budget-maximising directors and electoral-sensitive overseers, predicting workforce evolution under institutional constraints. Our identification exploits fixed occupational exposure scores, so observed changes in agency-level exposure reflect workforce composition shifts rather than measurement artefacts. Patterns suggest agencies with greater AI-susceptible occupations experience reallocation rather than displacement, providing insights for understanding technological change in institutionally constrained environments and informing governance frameworks balancing modernisation with democratic accountability.
+DA  - 2026/04/07/
+PY  - 2026
+DO  - 10.1017/S1744137426100496
+VL  - 22
+LA  - English
+SN  - 1744-1374
+AN  - WOS:001733399300001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;43</p>
+KW  - AI exposure
+KW  - bureaucracy
+KW  - ECONOMICS
+KW  - ETHICS
+KW  - institutional constraints
+KW  - workforce composition
+ER  - 
+
+TY  - JOUR
+TI  - Smiley bots, satisfied citizens? The impact of AI humanization on citizen experience in public services
+AU  - Wu, JJ
+AU  - Chen, YF
+T2  - PUBLIC MANAGEMENT REVIEW
+AB  - This study examines how AI humanization influences citizen experience in public service delivery by integrating the Stereotype Content Model (SCM) and Emotion as Social Information (EASI) theory. Focusing on AI chatbots as a research context, we explore how humanized responses shape perceived warmth and competence and whether effects differ between programmed and non-programmed services through a survey experiment with four vignette-based scenarios. Findings underscore the importance of context-sensitive and carefully calibrated AI design and functioning choices. By linking SCM's content dimensions with EASI's affective and inferential mechanisms, the study provides a social-psychological lens to understand citizen-government interactions in AI-driven public administration and provides practical guidance for designing AI-enabled services that remain citizen-friendly while safeguarding core public values.
+DA  - 2026/04/05/
+PY  - 2026
+DO  - 10.1080/14719037.2026.2653083
+LA  - English
+SN  - 1471-9037
+AN  - WOS:001731824800001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;49</p>
+KW  - AI humanization
+KW  - Chatbot
+KW  - citizen experience
+KW  - COMPETENCE
+KW  - EMOTIONS
+KW  - ENGAGEMENT
+KW  - MODEL
+KW  - public service
+KW  - STEREOTYPE CONTENT
+KW  - survey experiment
+KW  - WARMTH
+ER  - 
+
+TY  - JOUR
+TI  - Understanding Accountability in AI Use Within the Public Sector: Insights From State Governments in the United States
+AU  - Chen, TH
+AU  - Gasco-Hernandez, M
+AU  - Gil-Garcia, JR
+T2  - PUBLIC ADMINISTRATION
+AB  - Recent research has examined various aspects of the government's use of artificial intelligence (AI), including its implications for accountability as well as the policy and management recommendations proposed to address some related concerns. However, two important gaps remain and need further empirical exploration. First, it is unclear why accountability in AI-based system use is viewed as such a critical issue. Second, it is uncertain to what extent existing policy and management recommendations from academia are reflected in government policies. This study aims to bridge these gaps by empirically investigating how the public sector addresses accountability in the use of AI-based systems. Based on an analysis of policy documents related to AI-based systems from 32 U.S. states, our findings show why accountability matters, who is being held accountable to whom, by what standards, and with what consequences from a practical perspective. Furthermore, we identify several research-practice gaps that merit further exploration.
+(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic), (sic)(sic)(sic)(sic)(sic).(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic)(sic)(sic)(sic)(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic), (sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).
+DA  - 2026/03/11/
+PY  - 2026
+DO  - 10.1111/padm.70051
+LA  - English
+SN  - 0033-3298
+AN  - WOS:001710347300001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;76</p>
+KW  - accountability
+KW  - AI governance
+KW  - artificial intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - generative AI
+KW  - transparency
+ER  - 
+
+TY  - JOUR
+TI  - Biased by Design? Case Managers' Multidimensional Preferences Toward the Design of Algorithmic Decision Support Systems
+AU  - Dietz, M
+AU  - Osiander, C
+AU  - Sirman-Winkler, M
+AU  - Tepe, M
+T2  - PUBLIC ADMINISTRATION REVIEW
+AB  - This study examines whether street-level bureaucrats' preferences toward algorithmic decision support (ADS) induce a unilateral shift of technology-related risks onto clients of the public employment service. Expanding on public value theory and research on moral agency in public service work, we argue that case managers' choices of ADS designs are shaped by a plurality of professional, service, and efficiency values. To test this argument, we conducted a conjoint experiment on a representative sample of German Federal Employment Agency case managers. Respondents compared pairs of hypothetical ADS systems that differed in their design features, reflecting varying degrees of the realization of public values. The empirical results indicate that case managers' choices do not result in biased design. Instead, case managers balance design features reflecting professional and service values while maintaining administrative efficiency. Case managers appreciate ADS support but firmly reject the mandatory use of such advice.
+DA  - 2026/03/08/
+PY  - 2026
+DO  - 10.1111/puar.70111
+LA  - English
+SN  - 0033-3352
+AN  - WOS:001708385800001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;55</p>
+KW  - algorithmic decision-making
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - automation bias
+KW  - case manager
+KW  - conjoint experiment
+KW  - DISCRETION
+KW  - online survey
+KW  - public value theory
+KW  - STREET-LEVEL
+ER  - 
+
+TY  - JOUR
+TI  - Prospects for Integrating Artificial Intelligence into the Administration of Higher Education in Greece
+AU  - Bousiou, O
+AU  - Paraskevas, M
+AU  - Kapoulas, V
+AU  - Liargovas, P
+T2  - ADMINISTRATIVE SCIENCES
+AB  - This study examines administrative employees' perceptions of integrating Artificial Intelligence (AI) into the administration of Greek public universities. Using a cross-sectional online questionnaire administered across three universities (N = 127), we map perceptions across five domains: (i) perceived efficiency/effectiveness contributions, (ii) perceived automation benefits, (iii) perceived adoption challenges, (iv) perceived ethics and data protection requirements, and (v) perceived skills development needs. Results indicate a generally supportive climate for AI use in university administration, but support is conditional: ethics and data protection are prioritized most strongly, whereas perceived efficiency/effectiveness gains are closer to neutral-to-slightly positive. Respondents endorse task-level automation more than broad organizational performance claims and emphasize training and human oversight as enabling conditions for responsible deployment. These findings suggest that a governance-first and capacity-first implementation pathway may be more aligned with staff priorities in the Greek public university context. The study provides an exploratory baseline for future evaluative research on AI-enabled administrative modernization.
+DA  - 2026/03/06/
+PY  - 2026
+DO  - 10.3390/admsci16030131
+VL  - 16
+IS  - 3
+LA  - English
+SN  - 2076-3387
+AN  - WOS:001724925900001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;60</p>
+KW  - AI
+KW  - Artificial Intelligence (AI)
+KW  - FRAMEWORK
+KW  - GOVERNMENT
+KW  - innovation
+KW  - LEADERSHIP
+KW  - management
+KW  - MANAGEMENT
+KW  - public management
+KW  - tertiary education
+KW  - UNIVERSITY
+ER  - 
+
+TY  - JOUR
+TI  - The rise of algorithmic governance and the dual revolution: Applications, challenges, and governance of artificial intelligence in public administration
+AU  - Wang, CN
+AU  - Yin, YF
+AU  - Hu, HQ
+T2  - TECHNOLOGY IN SOCIETY
+AB  - Artificial intelligence (AI) is penetrating the domain of public administration with unprecedented depth and breadth, acting as both a powerful tool for enhancing government efficiency and a profound challenge to traditional democratic values and governance structures. To comprehensively understand its application roles, core challenges, and future governance pathways, this paper conducts a systematic literature review to construct and provide robust empirical support and systematic theoretical elucidation for a "tool-paradigm dual revolution" analytical framework. Following the PRISMA guidelines, we performed a systematic literature search and multi-stage screening of the Web of Science database, ultimately including 694 core articles for thematic synthesis. Our analysis reveals that AI plays a dual role in public administration. As a "tool", it significantly enhances administrative efficiency in specific domains. However, its deep application is precipitating a "paradigm revolution" that systematically challenges core public values such as fairness, accountability, and justice by reshaping power relations and decision-making logic. Our framework reveals how the pursuit of tool-level efficiency endogenously and inevitably triggers paradigm-level power restructuring and value conflicts, particularly the problems of algorithmic bias and broken chains of accountability. The paper concludes that the introduction of AI in public administration is a profound governance transformation, the success of which depends not on the technology itself, but on the ability to construct a robust democratic accountability and ethical regulatory framework centered on "meaningful human control" and "data justice" to ensure that technological development consistently serves the public interest.
+DA  - 2026/06//undefined
+PY  - 2026
+DO  - 10.1016/j.techsoc.2026.103264
+VL  - 86
+LA  - English
+SN  - 0160-791X
+AN  - WOS:001695434700001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;149</p>
+KW  - AI SYSTEMS
+KW  - Algorithmic accountability
+KW  - Algorithmic governance
+KW  - Artificial intelligence
+KW  - Data justice
+KW  - MANAGEMENT
+KW  - Public administration
+KW  - Tool-paradigm revolution
+KW  - TRANSPARENCY
+ER  - 
+
+TY  - JOUR
+TI  - AI and robotics as drivers of China's urban innovation
+AU  - Rodríguez-Pose, A
+AU  - You, ZY
+T2  - SPATIAL ECONOMIC ANALYSIS
+AB  - Few studies have examined the economic consequences of deploying artificial intelligence (AI) and robotics in less-developed cities, where policies have often failed. To address this gap, we analyse a panel of 270 Chinese cities (2009-2019) using ordinary least squares (OLS), instrumental variable two-stage least squares (IV-2SLS) and quantile regression techniques. We find that AI and robotics significantly promote technological innovation in China, with especially pronounced implications for cities at or below the technological frontier. These technologies also enhance the returns to science and technology (S&T) investment. Its novelty lies in framing AI and robotics as policy substitutes and tools for narrowing innovation divides among Chinese cities.
+DA  - 2026/02/07/
+PY  - 2026
+DO  - 10.1080/17421772.2025.2611840
+LA  - English
+SN  - 1742-1772
+AN  - WOS:001682734200001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;57</p>
+KW  - AI
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - Chinese cities
+KW  - DYNAMICS
+KW  - EUROPE
+KW  - FIRM LEVEL
+KW  - FRAMEWORK
+KW  - GROWTH
+KW  - INVESTMENT
+KW  - O31
+KW  - O33
+KW  - R11
+KW  - R58
+KW  - RESEARCH-AND-DEVELOPMENT
+KW  - robotics
+KW  - SPILLOVERS
+KW  - SYSTEM REFORM
+KW  - technological innovation
+ER  - 
+
+TY  - JOUR
+TI  - Expanding Kelman's vision for digital transformation in public procurement
+AU  - Winiarska, M
+AU  - Kizielewicz, J
+T2  - INTERNATIONAL PUBLIC MANAGEMENT JOURNAL
+AB  - Public procurement management has experienced a significant digital transformation over recent decades. This study revisits Steven Kelman's influential 1990s vision advocating flexible, trust-based procurement. Also, it explores how Artificial Intelligence (AI) and Big Data implement Kelman's results-oriented framework. The review identifies three key changes: (1) evidence-based trust replacing procedural compliance through algorithmic transparency and real-time monitoring; (2) machine learning improving decentralized decision-making; and (3) efficiency shifting from cost minimization to dynamic optimization via predictive analytics. However, barriers such as algorithmic opacity, data security concerns, and organizational readiness remain. Findings highlight three critical paradoxes: AI enhances results focus while narrowing it to algorithmic metrics; blockchain transparency remains unrealized as machine learning produces "black box" decisions; and AI's "decision support" role systematically erodes official discretion. The study concludes that AI transforms rather than strengthens Kelman's humanistic values, requiring careful management of this value transformation and adaptive procurement models harmonizing AI with public values.
+DA  - 2026/01/08/
+PY  - 2026
+DO  - 10.1080/10967494.2025.2611788
+LA  - English
+SN  - 1096-7494
+AN  - WOS:001703329000001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;80</p>
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - CONTRACTS
+KW  - MANAGEMENT
+ER  - 
+
+TY  - BOOK
+TI  - AI implementation in administration
+AU  - Skotnicka-Zasadzien, B
+AU  - Wolniak, R
+AU  - Skotnicka-Zasadzien, B
+AU  - Wolniak, R
+T2  - ARTIFICIAL INTELLIGENCE IN PUBLIC ADMINISTRATION
+DA  - 2026///
+PY  - 2026
+DO  - 10.4324/9781003535454
+SP  - 93
+LA  - English
+SN  - 978-1-032-87931-4
+AN  - WOS:001552924200006
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;41</p>
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - FRAMEWORK
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence adoption in the service industry: investigating the role of perceived usefulness and ease of use
+AU  - Alkaabi, A
+AU  - Jabeen, F
+AU  - Dwivedi, A
+AU  - Jose, S
+T2  - INTERNATIONAL JOURNAL OF PRODUCTIVITY AND PERFORMANCE MANAGEMENT
+AB  - PurposeTo investigate the complexities and benefits of artificial intelligence (AI) to ensure its proper adoption in the service industry, especially among front-line employees. The study explores public sector employees' perceptions of the usefulness and ease of using AI-based devices in everyday tasks.Design/methodology/approachThis cross-sectional study surveyed 700 public sector employees in the United Arab Emirates (UAE) and employed structural equation modeling to test the proposed hypotheses. It used the value-based adoption and technology acceptance models as a framework to help public service organizations facilitate AI adoption by front-line employees. The research explored employees' concerns about performance, privacy, trust, biases and communication barriers while assessing the impact of ease of use, perceived usefulness, and leadership support on promoting effective AI integration.FindingsThere were positive, significant associations between perceived usefulness, ease of use, and adoption of AI in the public sector. However, perceived performance anxiety, privacy concerns and leadership support were insignificant. Prior experience with AI and age were important predictors of AI adoption. Intuitive communication is instrumental in adopting AI, with trust and social acceptance being important.Originality/valueThe research provides empirical evidence to help decision-makers develop ethical AI adoption strategies. The study will also contribute to the global discourse on the effective and responsible use of AI.
+DA  - 2026/04/01/
+PY  - 2026
+DO  - 10.1108/IJPPM-06-2024-0369
+VL  - 75
+IS  - 4
+SP  - 1049
+EP  - 1071
+LA  - English
+SN  - 1741-0401
+AN  - WOS:001632083000001
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;70</p>
+KW  - ACCEPTANCE
+KW  - Artificial intelligence (AI)
+KW  - FRAMEWORK
+KW  - Information technology (IT)
+KW  - LEADERSHIP
+KW  - Leadership support
+KW  - MODELS
+KW  - Perceived ease of use
+KW  - Perceived usefulness
+KW  - Public sector
+KW  - RISKS
+KW  - Service industry
+KW  - TECHNOLOGY
+KW  - TRUST
+KW  - United Arab Emirates (UAE)
+ER  - 
+
+TY  - JOUR
+TI  - AI for Persuasion? How Policy Endorsement From Large Language Models Increases Citizens' Compliance Willingness in China
+AU  - Xiang, M
+AU  - Xia, SZ
+T2  - POLICY STUDIES JOURNAL
+AB  - The voluntary compliance of ordinary citizens is pivotal for the seamless implementation of public policy and the achievement of desired policy outcomes. Government agencies often rely on expert endorsement in policy communication to bolster public support. However, recent scholarship indicates a decline in the perceived credibility of experts, particularly in China. With the rapid advancement of artificial intelligence (AI), this paper investigates whether large language models (LLMs) can notably endorse public policy and influence citizens' compliance willingness. Leveraging two controversial policies in China, we pre-registered and performed two survey experiments. The findings reveal that policy endorsement from LLMs, especially Chinese LLMs, can effectively enhance public support for controversial policies, whereas endorsement from experts shows no significant effect. Moreover, exploratory analyses reveal that the improvement in public evaluation of the scientific nature of policymaking may mediate this causal relationship. This paper sheds light on the potential implications of AI on policy communication and citizens' policy perceptions.
+DA  - 2025/11/04/
+PY  - 2025
+DO  - 10.1111/psj.70086
+LA  - English
+SN  - 0190-292X
+AN  - WOS:001607988000001
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;85</p>
+KW  - ACCEPTANCE
+KW  - artificial intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - AUTHORITARIAN RESPONSIVENESS
+KW  - China
+KW  - CREDIBILITY
+KW  - GOVERNANCE
+KW  - GOVERNMENT
+KW  - large language models
+KW  - LEGITIMACY
+KW  - NATIONALISM
+KW  - policy compliance
+KW  - policy endorsement
+KW  - PUBLIC-POLICY
+KW  - RISK COMMUNICATION
+ER  - 
+
+TY  - JOUR
+TI  - AI in Public Decision-Making: A Philosophical and Practical Framework for Assessing and Weighing Harm and Benefit
+AU  - Licht, KD
+AU  - Folland, A
+T2  - PUBLIC ADMINISTRATION
+AB  - Artificial intelligence (AI) is increasingly used in public decision-making; yet existing governance tools often lack clear definitions of harm and benefit, practical methods for weighing competing values, and guidance for resolving value conflicts. This paper presents a five-step framework that integrates moral philosophy, trustworthy AI principles, and procedural justice into a coherent decision process for public administrators. The framework operationalizes harm and benefit through multidimensional well-being measures, applies normative principles such as harm-benefit asymmetry, incorporates technical assessment criteria, and offers structured methods for resolving both derivative and fundamental value conflicts. A worked example, based on the Dutch childcare benefits scandal, illustrates its application under real-world constraints. Comparative analysis positions the framework alongside established tools, highlighting its added value in combining normative reasoning with procedural legitimacy. The paper also discusses implementation challenges, including cognitive biases, institutional inertia, and political trade-offs, and suggests empirical approaches for validation. By linking philosophical depth with practical usability, the framework supports transparent, context-sensitive governance of AI in the public sector.
+DA  - 2025/10/05/
+PY  - 2025
+DO  - 10.1111/padm.70029
+LA  - English
+SN  - 0033-3298
+AN  - WOS:001586494700001
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;2<br/>Total Times Cited:&nbsp;&nbsp;2<br/>Cited Reference Count:&nbsp;&nbsp;72</p>
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - NONDETERMINACY
+ER  - 
+
+TY  - JOUR
+TI  - Governance of Artificial Intelligence in the Public Sector: Analysis of Public Policies in Spain and Mexico
+AU  - Ruvalcaba-Gomez, EA
+AU  - Garcia-Benitez, VH
+T2  - REVIEW OF POLICY RESEARCH
+AB  - In recent years, governments have changed the way they solve public problems by implementing new technologies, systems, and digital platforms. Recently, Artificial Intelligence (AI) applications have been popularized, disrupting societies and organizations. Thus, national governments have started to implement AI, something that has been reflected in several strategies, projects, and public policies. The main purpose of this research is to compare the AI public policies of two countries, Spain and M & eacute;xico, from the theoretical perspective of comparative public policy. This research seeks to understand the relevance of government public policies, strategies, and government actions in the field of AI from the theoretical perspective of comparative public policy, as well as to highlight the elements and characteristics that make up the AI public policies for these countries. The results show that both countries share a political-social intention in the establishment of public policies and the development of AI. However, while Spain has consolidated projects and institutions that throwing public policy results, Mexico has not been able to consolidate public policies and institutions that take up the issue as a priority.
+(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic)(sic)(sic)(AI)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic),(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic)(sic).
+En los & uacute;ltimos a & ntilde;os, los gobiernos han transformado su forma de resolver problemas p & uacute;blicos mediante la implementaci & oacute;n de nuevas tecnolog & iacute;as, sistemas y plataformas digitales. Recientemente, las aplicaciones de la Inteligencia Artificial (IA) se han popularizado, transformando sociedades y organizaciones. Por ello, los gobiernos nacionales han comenzado a implementar la IA, lo que se ha reflejado en diversas estrategias, proyectos y pol & iacute;ticas p & uacute;blicas. El objetivo principal de esta investigaci & oacute;n es comparar las pol & iacute;ticas p & uacute;blicas de IA de dos pa & iacute;ses, Espa & ntilde;a y M & eacute;xico, desde la perspectiva te & oacute;rica de la pol & iacute;tica p & uacute;blica comparada. Esta investigaci & oacute;n busca comprender la relevancia de las pol & iacute;ticas, estrategias y acciones gubernamentales en el & aacute;mbito de la IA desde la perspectiva te & oacute;rica de la pol & iacute;tica p & uacute;blica comparada, as & iacute; como destacar los elementos y caracter & iacute;sticas que conforman las pol & iacute;ticas p & uacute;blicas de IA en estos pa & iacute;ses. Los resultados muestran que ambos pa & iacute;ses comparten una intenci & oacute;n pol & iacute;tico-social en el establecimiento de pol & iacute;ticas p & uacute;blicas y el desarrollo de la IA. Sin embargo, mientras que Espa & ntilde;a ha consolidado proyectos e instituciones que generan resultados en materia de pol & iacute;ticas p & uacute;blicas, M & eacute;xico no ha logrado consolidar pol & iacute;ticas e instituciones que prioricen el tema.
+DA  - 2026/03/27/
+PY  - 2026
+DO  - 10.1111/ropr.70057
+VL  - 43
+IS  - 3
+LA  - English
+SN  - 1541-132X
+AN  - WOS:001585329300001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;116</p>
+KW  - (sic)(sic)
+KW  - (sic)(sic)(sic)
+KW  - (sic)(sic)(sic)(sic)
+KW  - a
+KW  - An & aacute
+KW  - Artificial Intelligence
+KW  - blicas
+KW  - blico
+KW  - comparative analysis
+KW  - COVID-19
+KW  - Espa & ntilde
+KW  - Gobernanza
+KW  - governance
+KW  - Inteligencia Artificial
+KW  - lisis Comparativo
+KW  - M & eacute
+KW  - Mexico
+KW  - Pol & iacute
+KW  - public policy
+KW  - public sector
+KW  - Sector P & uacute
+KW  - Spain
+KW  - THEMES
+KW  - ticas P & uacute
+KW  - xico
+ER  - 
+
+TY  - JOUR
+TI  - AI Empowers Traditional Physical Education Teaching in Higher Vocational Education: Exploring New Paths for the Integration of Health Education
+AU  - Han, X
+AU  - Zhou, XG
+T2  - JOVE-JOURNAL OF VISUALIZED EXPERIMENTS
+AB  - This study evaluates an AI-guided atomization sensing system designed to integrate adaptive health education into vocational physical education. A quasi-experimental design was conducted with 356 participants allocated to either an intervention group (n = 178) or a control group (n = 178). The system used wearable atomization sensors (monitoring respiratory patterns, ambient temperature, and motion) connected to an AI engine that applied rule-based and machine-learning logic to adjust instructional content in real time-for example, reducing complexity or switching to audiovisual demonstrations when signs of fatigue were detected. Sessions were delivered in classroom settings twice per week for six weeks, with surveys administered immediately before and after the intervention. Five outcomes were assessed using validated instruments: knowledge retention, engagement, behavioral intention, self-efficacy, and technology acceptance. Statistical analyses included ANOVA, paired-sample t-tests, Pearson correlations, and chi(2) tests, with results reported as F(df1, df2), p, eta(2), and 95% confidence intervals where applicable. The intervention group achieved significantly greater improvements than the control group in knowledge retention (Delta = +21.7 vs. +10.6; F(1, 354) = 46.21, p < 0.001, eta(2), = 0.21), engagement (F(1, 354) = 39.87, p < 0.001, eta(2), = 0.18), behavioral intention (F(1, 354) = 42.55, p < 0.001, eta(2), = 0.19), self-efficacy (F(1, 354) = 27.63, p < 0.001, eta(2), = 0.13), and technology acceptance (F(1, 354) = 35.12, p < 0.001, eta(2), = 0.17). These findings demonstrate that combining real-time sensing with AI-guided decision support provides a reproducible, adaptive framework for enhancing health education outcomes in vocational PE settings.
+DA  - 2025/10//undefined
+PY  - 2025
+DO  - 10.3791/69071
+IS  - 224
+LA  - English
+SN  - 1940-087X
+AN  - WOS:001616654800001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;33</p>
+ER  - 
+
+TY  - JOUR
+TI  - Exploration and prioritization of crucial factors of artificial intelligence adoption in credit risk scoring: using the fuzzy analytical hierarchical process
+AU  - Malik, S
+AU  - Garg, M
+AU  - Thomas, A
+AU  - Cillo, V
+AU  - Del Giudice, M
+T2  - BUSINESS PROCESS MANAGEMENT JOURNAL
+AB  - PurposeThis paper aims to investigate and prioritize the critical factors that influence the adoption of artificial intelligence in credit risk assessments and scoring by banks.Design/methodology/approachA systematic literature review was carried out to identify the relevant studies. An exhaustive assessment of these studies enables us to identify criteria and sub-criteria affecting artificial intelligence adoption in banks' credit risk assessments and scoring. Further, a detailed survey was carried out to consolidate views from various segments, such as academics, bank officers and information technology (IT) managers. Then, a fuzzy analytic hierarchy process (fuzzy-AHP) prioritized critical success factors.FindingsThe study investigates six main barriers (human, organizational, technological, economic, regulatory and environmental) interlocked with 22 sub-barriers impacting the level of AI adoption in credit risk assessments in the banking sector. The findings indicate that organizational factors (0.227) are the most important, followed by environmental (0.189), regulatory (0.177), economic (0.171), technological (0.138) and human (0.098).Research limitations/implicationsThis study provides a structured understanding of the challenges faced by banks, aiding practitioners in formulating strategies to overcome these barriers. Policymakers and bank executives can leverage these findings to enhance AI implementation and foster innovation in credit evaluation.Originality/valueThis study fills a critical research gap by employing the fuzzy-AHP methodology to prioritize success factors for AI adoption in credit risk scoring, a novel approach in the banking context. The findings contribute to both academic discourse and practical applications, advancing the integration of AI in financial risk management.
+DA  - 2025/09/04/
+PY  - 2025
+DO  - 10.1108/BPMJ-09-2024-0886
+VL  - 31
+IS  - 5
+SP  - 1703
+EP  - 1735
+LA  - English
+SN  - 1463-7154
+AN  - WOS:001498767800001
+N1  - <p>Export Date: 18 April 2026; Cited By: 2</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;3<br/>Total Times Cited:&nbsp;&nbsp;3<br/>Cited Reference Count:&nbsp;&nbsp;153</p>
+KW  - AI
+KW  - Artificial intelligence
+KW  - BANKING
+KW  - Banking sector
+KW  - CHALLENGES
+KW  - Credit risk scoring
+KW  - CRITERIA
+KW  - DECISION-MAKING
+KW  - EMOTIONS
+KW  - Fuzzy-AHP
+KW  - INNOVATION
+KW  - MACHINE
+KW  - RATING ANALYSIS
+KW  - SELECTION
+ER  - 
+
+TY  - JOUR
+TI  - Are Artificial Intelligence and Circular Economy Activities 'Run-of-the-Mill' in Integrated Reporting?
+AU  - Nazir, S
+AU  - Doni, F
+AU  - Capocchi, A
+AU  - Sarfraz, A
+T2  - BUSINESS STRATEGY AND THE ENVIRONMENT
+AB  - This study aims to investigate the nexus of artificial intelligence (AI) and circular economy (CE) activities in integrated reporting (IR) practices. The study used data on the top 100 most sustainable corporations provided by Corporate Knights, which analyses roughly 7000 public firms with annual revenue of at least US$ $1 billion and the Dow Jones Sustainability Index (DJSI). Our research methodology consists of content and regression analysis. Research uncovered that both AI and CE initiatives aimed at reducing, recycling, remanufacturing and redesigning have connections to waste. Remanufacturing activities are linked to energy intensity, while all CE and AI variables, except for reuse, are associated with water usage. Additionally, we found that the company's revenue is linked to CE and AI efforts involving reduction, reuse, redesign and remanufacturing. The originality of this study is to provide a primary conceptual framework to disclose relevant AI and CE activities through IR by improving sustainable development. Our findings highlight the need for policymakers to develop or integrate standards that incorporate financial, social, environmental and AI aspects.
+DA  - 2025/09//undefined
+PY  - 2025
+DO  - 10.1002/bse.4351
+VL  - 34
+IS  - 6
+SP  - 7897
+EP  - 7924
+LA  - English
+SN  - 0964-4733
+AN  - WOS:001500869300001
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;2<br/>Cited Reference Count:&nbsp;&nbsp;127</p>
+KW  - artificial intelligence
+KW  - business operations
+KW  - capitals
+KW  - circular economy
+KW  - DESIGN
+KW  - disclosure
+KW  - DISCLOSURE
+KW  - framework
+KW  - FRAMEWORK
+KW  - GREEN
+KW  - INFORMATION
+KW  - integrated reporting
+KW  - LAND
+KW  - MANAGEMENT
+KW  - MODEL
+KW  - QUALITY
+KW  - sustainable development
+KW  - TECHNOLOGY
+ER  - 
+
+TY  - JOUR
+TI  - Mapping the Adoption of Disruptive Technologies in Public Administration: A Bibliometric Analysis and Review of Practical Applications
+AU  - Babsek, M
+AU  - Ravselj, D
+AU  - Umek, L
+AU  - Aristovnik, A
+T2  - SAGE OPEN
+AB  - Recent societal challenges have highlighted the urgent need for public administration (PA) to harness the potential of disruptive technologies (DT) such as artificial intelligence (AI), blockchain, the Internet of Things (IoT), virtual and augmented reality, 3D printing, robotics and drones. This paper aims to fill the research gap in comprehensive analyzes, especially with regard to the practical applications of AI in the context of DT in PA. The paper has two main objectives: first, to identify the role of DT, with particular attention to AI, in PA considering current research trends; second, to provide a comprehensive overview of the main practical applications of DT in PA worldwide. First, a bibliometric analysis of 5,927 documents in the Scopus database published between 2010 and 2023 is conducted. This is followed by a content analysis of prominent documents from institutions such as the World Bank, the OECD and the EU. The results show that DT, especially AI, are gaining importance in PA research and have concrete applications in various sectors. This study provides a refined conceptualization of DT in the context of PA with a focus on AI.
+DA  - 2025/04//undefined
+PY  - 2025
+DO  - 10.1177/21582440251335516
+VL  - 15
+IS  - 2
+LA  - English
+SN  - 2158-2440
+AN  - WOS:001489581500001
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;185</p>
+KW  - AI
+KW  - artificial intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - bibliometric analysis
+KW  - BIG DATA
+KW  - BLOCKCHAIN TECHNOLOGY
+KW  - content analysis
+KW  - DIGITAL TECHNOLOGIES
+KW  - disruptive technologies
+KW  - FRAMEWORK
+KW  - INFORMATION
+KW  - IOT
+KW  - public administration
+KW  - SMART GOVERNMENT
+KW  - VIRTUAL-REALITY
+ER  - 
+
+TY  - JOUR
+TI  - Apps and knowledge contributing to creating value for ehealth solutions
+AU  - Grijalvo, M
+AU  - Ordieres-Meré, J
+AU  - Uche-Soria, M
+AU  - Tabuenca, B
+AU  - Aladro-Benito, Y
+T2  - JOURNAL OF INNOVATION & KNOWLEDGE
+AB  - Mobile applications for multiple sclerosis (MS) hold growing potential for self-management and remote monitoring. However, research on how they generate value for patients and other stakeholders remains limited. Existing studies emphasize usability or adoption, while overlooking their role within broader healthcare ecosystems. This study investigates how MS-related apps generate value across stakeholders and explores adoption patterns among Spanish patients through an ecosystem-based perspective. A systematic review of MS-related apps available in Spain, a national survey of patients, and semi-structured interviews with clinicians and developers were conducted. This triangulated design enables a multi-actor analysis of app functionalities, adoption levels, and perceived value within the digital health ecosystem. Findings reveal that most apps offer basic functionalities, such as symptom tracking and medication reminders, but are underutilized by patients. Adoption is concentrated on a few platforms, while several apps show limited engagement. Barriers include usability challenges, a lack of integration with healthcare providers, and language limitations. Notably, patients expressed strong interest in features such as cognitive training and IoT-based monitoring, yet actual usage remains low. Interviews with stakeholders highlight structural misalignments and governance issues that hinder clinical adoption and coordinated value creation. This study underscores the need for coordinated, stakeholder-informed development strategies that bridge the gap between patient needs, app functionalities, and clinical workflows. While limited to Spanish-speaking users and self-reported data, the findings of this study offer strategic insights for ecosystem-wide adoption and engagement.
+DA  - 2026/03//undefined
+PY  - 2026
+DO  - 10.1016/j.jik.2025.100886
+VL  - 12
+LA  - English
+SN  - 2530-7614
+AN  - WOS:001623389900001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;75</p>
+KW  - Apps in multiple sclerosis
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - Digital ecosystems
+KW  - DIGITAL TRANSFORMATION
+KW  - ECOSYSTEMS
+KW  - eHealth
+KW  - FRAMEWORK
+KW  - HEALTH
+KW  - MULTIPLE-SCLEROSIS
+KW  - Patient engagement
+KW  - PEOPLE
+KW  - Value co-creation
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence for Financial Accountability and Governance in the Public Sector: Strategic Opportunities and Challenges
+AU  - Aldemir, C
+AU  - Uysal, TU
+T2  - ADMINISTRATIVE SCIENCES
+AB  - This study investigates the transformative capacity of artificial intelligence (AI) in improving financial accountability and governance in the public sector. The study aims to explore the strategic potential and constraints of AI integration, especially as fiscal systems become more complex and public expectations for transparency increase. This study employs a qualitative case study methodology to analyze three countries, which are Estonia, Singapore, and Finland. These countries are renowned for their innovative use of AI in public administration. The data collection tools included an extensive review of the literature, governmental publications, case studies, and public feedback. The study reveals that AI-driven solutions such as predictive analytics, fraud detection systems, and automated reporting significantly improve operational efficiency, transparency, and decision making. However, challenges such as algorithmic bias, data privacy issues, and the need for strong ethical guidelines still exist, and these could hinder the equitable use of AI. The study emphasizes the importance of aligning technological progress with democratic values and ethical governance by addressing these problems. The study also enhances the dialog around AI's role in public administration. It provides practical recommendations for policymakers who seek to use AI wisely to promote public trust, improve efficiency, and ensure accountability in governance. Future research should focus on enhancing ethical frameworks and investigating scalable solutions to overcome the social and technical challenges of AI integration.
+DA  - 2025/02//undefined
+PY  - 2025
+DO  - 10.3390/admsci15020058
+VL  - 15
+IS  - 2
+LA  - English
+SN  - 2076-3387
+AN  - WOS:001429856500001
+N1  - <p>Export Date: 18 April 2026; Cited By: 10</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;7<br/>Total Times Cited:&nbsp;&nbsp;11<br/>Cited Reference Count:&nbsp;&nbsp;75</p>
+KW  - artificial intelligence
+KW  - financial accountability
+KW  - governance
+KW  - public sector
+ER  - 
+
+TY  - JOUR
+TI  - Assessing the value of artificial intelligence (AI) in governmental public procurement
+AU  - Andersson, PE
+AU  - Arbin, K
+AU  - Rosenqvist, C
+T2  - JOURNAL OF PUBLIC PROCUREMENT
+AB  - PurposeThe main purpose of this study is to enhance knowledge regarding the early stages of planning for and adopting artificial intelligence (AI) in governmental public procurement. While there are numerous studies on AI and procurement in private companies, there is limited information on AI and public procurement.Design/methodology/approachThe empirical data consists of information obtained from 18 semi-structured interviews with procurement managers and individuals involved in the development of procurement at governmental agencies. Additionally, a workshop was conducted with the respondents to discuss and validate the study's findings.FindingsFindings indicate a generally low level of AI maturity in previous research and within the investigated governmental agencies. The perceived benefits of AI primarily revolve around improved operational capabilities, potential for certain process efficiencies and the ability to enhance monitoring through AI. Various challenges related to organizational, process, technological and data management were highlighted. Findings also indicate that perceived benefits and value created by AI can be viewed from a short-term perspective to a long-term perspective.Social implicationsThe study provides insights into societal values that can be achieved using AI in public procurement.Originality/valueThis study provides a new perspective on AI in public procurement by focusing on governmental agencies. It explores the perceived benefits, interests and challenges associated with AI implementation in public procurement. Furthermore, this study discusses the potential outcomes of incorporating AI in public procurement and the impact it may have on the values created by the public service, both short- and long term.
+DA  - 2025/02/11/
+PY  - 2025
+DO  - 10.1108/JOPP-05-2024-0057
+VL  - 25
+IS  - 1
+SP  - 120
+EP  - 139
+LA  - English
+SN  - 1535-0118
+AN  - WOS:001401804900001
+N1  - <p>Export Date: 18 April 2026; Cited By: 8</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;8<br/>Total Times Cited:&nbsp;&nbsp;10<br/>Cited Reference Count:&nbsp;&nbsp;41</p>
+KW  - Digital
+KW  - Information and communications technology
+KW  - Procurement
+KW  - Public sector
+KW  - Value
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence (AI) for good? Enabling organizational change towards sustainability
+AU  - Schwaeke, J
+AU  - Gerlich, C
+AU  - Nguyen, HL
+AU  - Kanbach, DK
+AU  - Gast, J
+T2  - REVIEW OF MANAGERIAL SCIENCE
+AB  - Artificial intelligence (AI) is increasingly being recognized as a critical tool when it comes to addressing the most pressing challenges facing modern industries, including the pursuit of sustainability. The use of AI is aiding businesses in navigating corporate sustainability challenges, but existing research lacks a comprehensive exploration of how corporations leverage AI to boost their sustainability. By exploiting an inductive concept-development approach and incorporating data from 24 companies, this study provides valuable insights into the role that AI plays in shaping organizational sustainability strategies, identifying operational enablement and technical capacity as key drivers of AI adoption for corporate sustainability. These drivers are incorporated into the technology, organization, and environment (TOE) framework alongside the strategic steps and capabilities necessary for organizations to effectively adopt and implement AI in the development of their sustainability strategies. Ultimately, this study proposes an integrative model for sustainability-oriented AI adoption that emphasizes the importance of aligning AI initiatives with organizations' sustainability objectives in order to maintain a competitive advantage and drive progress. Correspondingly, it underscores the need for robust data management, system integration, and continual performance monitoring to reduce resistance to AI adoption allowing for the potential of AI to be fully harnessed in pursuit of sustainability. Furthermore, this study offers practical guidance by exploring the direct and indirect use cases of AI in corporate sustainability. The study concludes by highlighting potential avenues for future research in this evolving field.
+DA  - 2025/10//undefined
+PY  - 2025
+DO  - 10.1007/s11846-025-00840-x
+VL  - 19
+IS  - 10
+SP  - 3013
+EP  - 3038
+LA  - English
+SN  - 1863-6683
+AN  - WOS:001401832700001
+N1  - <p>Export Date: 18 April 2026; Cited By: 44</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;33<br/>Total Times Cited:&nbsp;&nbsp;34<br/>Cited Reference Count:&nbsp;&nbsp;78</p>
+KW  - Artificial intelligence
+KW  - BUSINESS MODELS
+KW  - Corporate sustainability
+KW  - CORPORATE SUSTAINABILITY
+KW  - Environmental management
+KW  - FRAMEWORK
+KW  - GREEN PRODUCT INNOVATION
+KW  - Innovation management
+KW  - INTEGRATION
+KW  - MANAGEMENT
+KW  - O32
+KW  - Organizational capabilities
+KW  - PERFORMANCE
+ER  - 
+
+TY  - JOUR
+TI  - A consumer acceptance model in the artificial intelligence era
+AU  - Pramanik, P
+AU  - Jana, RK
+T2  - MANAGEMENT DECISION
+AB  - PurposeThis paper identifies consumer acceptance criteria of artificial intelligence (AI)-enabled products and services in the business. We first investigate the existing three models. They are the technology acceptance model (TAM), the unified theory of acceptance and use of technology (UTAUT) and the consumer acceptance of technology (CAT). We then discuss the applicability of these three models for AI-enabled products and services. Finally, we outline the shortcomings of the models and propose an AI-enabled product and service acceptance model (AIEPSAM). We also validate the proposed AIEPSAM model with empirical results using primary survey data.Design/methodology/approachTo understand the customer's point of view on AI applications in products and services, we identify some critical factors and present a conceptual framework of consumers' acceptance criteria based on existing literature, prior research and prominent technology management theories. Then, the study broadens the horizon beyond established principles associated with technology acceptance to accommodate AI-specific factors/variables like data privacy, explainability and apparent opacity of algorithms. In this paper, we propose an AIEPSAM and validate that model with primary survey data.FindingsWe argue that although TAM, UTAUT and CAT models are generally applicable to explain consumers' attitudes towards technology, these models alone are insufficient to encompass the entire spectrum of AI-related issues that must not be ignored. The proposed model, namely AIEPSAM, accommodates the limitations of the existing models and modifies the CAT model to make it suitable for the acceptance of AI technology.Originality/valueWe attempt to articulate the consumer acceptance criteria of AI-enabled products and services and discover useful insights, leading to the critical examination of TAM, UTAUT and CAT models and formulating AIEPSAM with validation through primary survey data. This study is not to criticize the TAM and other technology acceptance models but to incorporate AI-specific factors into those models. Through this study, we propose the required modifications in the existing technology acceptance models considering the AI-specific additional factors. The AIEPSAM will assist companies in building AI-enabled products and services and better understanding the technology emergence (TE) and technology opportunities (TO).
+DA  - 2025/11/18/
+PY  - 2025
+DO  - 10.1108/MD-03-2024-0574
+VL  - 63
+IS  - 9
+SP  - 3136
+EP  - 3163
+LA  - English
+SN  - 0025-1747
+AN  - WOS:001391968300001
+N1  - <p>Export Date: 18 April 2026; Cited By: 14</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;15<br/>Total Times Cited:&nbsp;&nbsp;17<br/>Cited Reference Count:&nbsp;&nbsp;133</p>
+KW  - Artificial intelligence readiness
+KW  - Consumer acceptance model
+KW  - INNOVATION
+KW  - Machine learning
+KW  - MARKETS
+KW  - PARADOXES
+KW  - STRATEGY
+KW  - TECHNOLOGY
+KW  - Technology acceptance model
+KW  - USER ACCEPTANCE
+ER  - 
+
+TY  - BOOK
+TI  - Artificial intelligence in Latin America's public policy cycles
+AU  - Gutiérrez, JD
+AU  - Muñoz-Cadena, S
+T2  - HANDBOOK OF PUBLIC POLICY IN LATIN AMERICA
+A3  - Secchi, L
+A3  - Cruz-Rubio, CN
+DA  - 2025///
+PY  - 2025
+DO  - 10.4337/9781035310197
+SP  - 405
+LA  - English
+SN  - 978-1-0353-1019-7
+AN  - WOS:001578553700026
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;75</p>
+KW  - ORGANIZATIONS
+ER  - 
+
+TY  - CONF
+TI  - From Antecedents to Outcomes: A Structured Literature Review on AI Implementation in Public Sector Organizations
+AU  - Henk, A
+AU  - Henk, O
+T2  - PROCEEDINGS OF THE 58TH HAWAII INTERNATIONAL CONFERENCE ON SYSTEM SCIENCES
+A2  - Bui, TX
+AB  - This paper provides a comprehensive review of the literature on the AI implementation in the public sector. Using the ADO framework, it analyzes the antecedents, decisions, and outcomes of an implementation of AI. In particular, the review identifies key drivers for the adoption of AI, such as technological advancements, policy directives, and the need for efficiency and transparency. Decision-making processes include the selection of the right policies, technologies, and work practices. Finally, the outcomes show an effect on the workforce, socioeconomic benefits, services offered, trust, and policy-formulations. As such, the paper contributes to a greater theoretical understanding of AI implementation in the public sector and highlights the current gaps in the literature. Practically, it offers insights and proposes a framework that will be useful for both policymakers and practitioners aiming to implement AI effectively in public sector organizations.
+C3  - Nord University
+DA  - 2025///
+PY  - 2025
+SP  - 1844
+EP  - 1853
+LA  - English
+SN  - 978-0-9981331-8-8
+AN  - WOS:001443246900221
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;57</p>
+KW  - artificial intelligence
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - FRAMEWORK
+KW  - implementation process
+KW  - literature review
+KW  - public sector
+ER  - 
+
+TY  - CONF
+TI  - Conceptual Modeling for Public AI Systems
+AU  - Ju, S
+AU  - Ko, S
+AU  - Lim, A
+T2  - ADVANCES IN CONCEPTUAL MODELING, ER 2024 WORKSHOPS
+A2  - Saeki, M
+A2  - Wong, L
+A2  - Araujo, J
+A2  - Ayora, C
+A2  - Bernasconi, A
+A2  - Buffa, M
+A2  - Castano, S
+A2  - Fettke, P
+A2  - Fill, HG
+A2  - Garcia, SA
+A2  - Goulao, M
+A2  - Griffo, C
+A2  - Jung, JT
+A2  - Kopke, J
+A2  - Marin, B
+A2  - Montanelli, S
+A2  - Rohrer, E
+A2  - Roman, JFR
+AB  - The Korean government has declared a transition from e-government to AI-based intelligent government through policy master plans, such as the 2nd E-Government Basic Plan (2021-2025) and the National AI Everyday Life Action Plan (2023). This is largely due to the rapid spread of generative AI, represented by ChatGPT, in everyday life, as a significant number of citizens expect AI transformation of public services. However, due to the early stage of the diffusion of generative AI technology, there are not many studies on how to implement AI systems in the public sector, and there is an urgent need to clarify the related concepts, considering that not only technical aspects, but also institutional aspects and social impact aspects should be considered together. Therefore, this study proposes a conceptual modelling of public AI systems considering the Korean context. For this purpose, we used the "conceptual framework development" method of Var-pio et al. (2020) to organise the attributes of 82 related literatures and concepts derived from the PRISMA guidelines, and conceptually derived a public AI system by connecting the relationships of each attribute. We distinguished four stages in the development of AI systems in the public sector - AI adoption, AI implementation, AI transformation, and AI evaluation - and defined the concept of a public AI system by linking the components of each stage, defining the attributes, and connecting the relationships between the factors. This can be used as a practical guide for the public sector, including the government, and will contribute to promoting the adoption of AI systems.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1007/978-3-031-75599-6_8
+VL  - 14932
+SP  - 107
+EP  - 123
+LA  - English
+SN  - 0302-9743
+AN  - WOS:001434789800009
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;113</p>
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - conceptual modeling
+KW  - EDUCATION
+KW  - generative AI
+KW  - intelligent government
+KW  - public AI system
+KW  - RISKS
+ER  - 
+
+TY  - BOOK
+TI  - The potentials and limitations of using artificial intelligence for policymaking
+AU  - Koenig, PD
+AU  - Wenzelburger, G
+T2  - HANDBOOK OF POLICY ADVICE
+A3  - Mukherjee, I
+A3  - Howlett, M
+DA  - 2025///
+PY  - 2025
+DO  - 10.4337/9781035318087
+SP  - 622
+LA  - English
+SN  - 978-1-0353-1808-7
+AN  - WOS:001660349600047
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;0<br/>Total Times Cited:&nbsp;&nbsp;0<br/>Cited Reference Count:&nbsp;&nbsp;69</p>
+KW  - ANALYTICAL CAPACITY
+KW  - BIG DATA
+KW  - GOVERNANCE
+KW  - LESSONS
+KW  - MODEL
+ER  - 
+
+TY  - JOUR
+TI  - The future of learning or the future of dividing? Exploring the impact of general artificial intelligence on higher education
+AU  - Wong, W
+AU  - Aristidou, A
+AU  - Scheuermann, K
+T2  - DATA & POLICY
+AB  - This article examines the impact of generative artificial intelligence (GAI) on higher education, emphasizing its effects in the broader educational contexts. As AI continues to reshape the landscape of teaching and learning, it is imperative for higher education institutions to adapt rapidly to equip graduates for the challenges of a progressively automated global workforce. However, a critical question emerges: will GAI lead to a more inclusive future of learning, or will it deepen existing divides and create a future where educational access and success are increasingly unequal? This study employs both theoretical and empirical approaches to explore the transformative potential of GAI. Drawing upon the literature on AI and education, we establish a framework that categorizes the essential knowledge and skills needed by graduates in the GAI era. This framework includes four key capability sets: AI ethics, AI literacy (focusing on human-replacement technologies), human-AI collaboration (emphasizing human augmentation), and human-distinctive capacities (highlighting unique human intelligence). Our empirical analysis involves scrutinizing GAI policy documents and the core curricula mandated for all graduates across leading Asian universities. Contrary to expectations of a uniform AI-driven educational transformation, our findings expose significant disparities in AI readiness and implementation among these institutions. These disparities, shaped by national and institutional specifics, are likely to exacerbate existing inequalities in educational outcomes, leading to divergent futures for individuals and universities alike in the age of GAI. Thus, this article not only maps the current landscape but also forecasts the widening educational gaps that GAI might engender.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1017/dap.2025.10011
+VL  - 7
+LA  - English
+SN  - 2632-3249
+AN  - WOS:001521502800002
+N1  - <p>Export Date: 18 April 2026; Cited By: 2</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;2<br/>Cited Reference Count:&nbsp;&nbsp;70</p>
+KW  - artificial intelligence
+KW  - EMPLOYMENT
+KW  - future of work
+KW  - generative AI
+KW  - higher education
+KW  - ISOMORPHISM
+KW  - MARKETISATION
+KW  - POLICY
+KW  - universities
+KW  - UNIVERSITY
+ER  - 
+
+TY  - JOUR
+TI  - Examining the critical success factors influencing the diffusion of AI in tax administration in Botswana
+AU  - Munjeyi, E
+AU  - Schutte, D
+T2  - COGENT SOCIAL SCIENCES
+AB  - The assimilation of AI in the domain of tax can (re)solve the recurring and pervasive challenges of tax fraud, tax evasion, tax avoidance, and all other forms of tax noncompliance. However, the literature on AI adoption in the domain of tax is still fragmented, meaning that little is known about the most momentous CSFs influencing AI adoption in taxation. Thus, this study makes a groundbreaking attempt by examining the key factors (CSFs) affecting AI assimilation in tax administration in Botswana. This study uses the TOE paradigm to establish significant CSFs for AI deployment in the context of the Botswana tax system. Using a qualitative research approach, this study found nine (9) constructs including compatibility, complexity, relative advantage, leadership vision, top management support, adequate resources, government, regulatory support, and time as key factors or primary drivers (CSFs) of AI adoption in tax administration in Botswana. The results of this study are valuable for AI system developers, tax practitioners (or experts), and policymakers in formulating (or designing) policies to facilitate the successful diffusion of AI in tax administration.
+DA  - 2024/12/31/
+PY  - 2024
+DO  - 10.1080/23311886.2024.2419537
+VL  - 10
+IS  - 1
+LA  - English
+SN  - 2331-1886
+AN  - WOS:001349137300001
+N1  - <p>Export Date: 18 April 2026; Cited By: 9</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;4<br/>Total Times Cited:&nbsp;&nbsp;5<br/>Cited Reference Count:&nbsp;&nbsp;112</p>
+KW  - ADOPTION
+KW  - AI adoption
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - Botswana
+KW  - CHALLENGES
+KW  - Critical factors
+KW  - digital tools
+KW  - FRAMEWORK
+KW  - GOVERNANCE
+KW  - History
+KW  - Philosophy
+KW  - Political Studies
+KW  - tax compliance
+KW  - tax function
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and big data-driven evaluation research and practices: A systematic literature review
+AU  - Bouyousfi, SE
+AU  - Ouedraogo, M
+T2  - EVALUATION
+AB  - The widespread adoption of digitalization and artificial intelligence, alongside the abundance of big data, has significantly transformed societies. Recently, there has been an increasing interest in leveraging big data and artificial intelligence to capture and analyze social transformative change in evaluation. However, there is no consensus on the ethical and appropriate use of these tools in evaluation. This article used a systematic literature review to provide an overview of using big data and artificial intelligence for evaluation purposes, identifying challenges faced. Unresolved issues encompass ethical, methodological, and ownership concerns. The study suggests ways to address these challenges and advocates for united efforts to mix big data and artificial intelligence with traditional approaches. To achieve this, it emphasizes the necessity of leveraging interconnected data platforms, mitigating ethical risks, and enhancing evaluators' competencies in computer and data science, which is essential for the integration of big data and artificial intelligence in the evaluation field.
+DA  - 2025/07//undefined
+PY  - 2025
+DO  - 10.1177/13563890241289937
+VL  - 31
+IS  - 3
+SP  - 303
+EP  - 330
+LA  - English
+SN  - 1356-3890
+AN  - WOS:001368459600001
+N1  - <p>Export Date: 18 April 2026; Cited By: 5</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;5<br/>Total Times Cited:&nbsp;&nbsp;6<br/>Cited Reference Count:&nbsp;&nbsp;128</p>
+KW  - AI
+KW  - artificial intelligence
+KW  - big data
+KW  - CHALLENGES
+KW  - digitalization
+KW  - ethics
+KW  - ETHICS
+KW  - evaluation
+KW  - FRAMEWORK
+KW  - TRANSPARENCY
+KW  - TRENDS
+ER  - 
+
+TY  - CONF
+TI  - The application of artificial intelligence in public administration for forecasting high crime risk transportation areas in urban environment
+AU  - Kouziokas, G.N.
+T2  - Transportation Research Procedia
+AB  - Public administration has adopted information and communication technology in order to construct new intelligent systems and design new risk prevention strategies in transportation management. The ultimate goal is to improve the quality of the transportation services and also to ensure public transportation safety. In this research, a combination of spatial clustering methods and artificial neural network models was used in order to predict the high crime risk transportation areas. Geographic information systems were used to perform spatial analysis so as to identify the regions with a high concentration of crime incidents. Artificial intelligence was used in this study in order to build artificial neural network predictive models. The neural network predictive models were evaluated by using the Mean Squared Error (MSE) in order to find the optimal forecasting model. The optimal forecasting model was used in order to predict the high crime risk transportation areas. The scaled conjugate gradient algorithm was utilized as the training algorithm for the construction of the feedforward neural network models, since it is considered as one of the fastest learning algorithms compared to several other algorithms such as backpropagation learning algorithms. © 2017 The Authors. Published by Elsevier B.V.
+C3  - Transp. Res. Procedia
+DA  - 2017///
+PY  - 2017
+DO  - 10.1016/j.trpro.2017.05.083
+VL  - 24
+SP  - 467
+EP  - 473
+LA  - English
+PB  - Elsevier B.V.
+SN  - 23521457 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85020222902?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 123; Correspondence Address: G.N. Kouziokas; University of Thessaly, School of Engineering, Department of Planning and Regional Development, Volos, Pedion Areos, 38334, Greece; email: gekouzio@prd.uth.gr</p>
+KW  - Artificial intelligence
+KW  - Artificial neural networks
+KW  - Crime prediction
+KW  - Geographic information systems
+KW  - Hotspot analysis
+KW  - Public transportation management
+KW  - Spatial clustering
+KW  - Transportation safety
+KW  - Urban environment
+ER  - 
+
+TY  - CONF
+TI  - Smart governance through bigdata: Digital transformation of public agencies
+AU  - Sarker, M.N.I.
+AU  - Wu, M.
+AU  - Hossin, M.A.
+T2  - 2018 International Conference on Artificial Intelligence and Big Data, ICAIBD 2018
+AB  - Bigdata is a potential instrument to transform traditional governance into smart governance. There are a long debate and discussion on the application of big data for the transformation of traditional public administration to modern and smart public administration in the academician, researchers, and policymakers. This study aims to explore the suitability and applicability of big data for smart governance of public agencies. A systematic review of literature and meta-analysis method is employed with various levels of scales and indicators. Literature survey shows that a number of models have been developed to explain smart governance but systematic research on the suitability and applicability of big data for smart governance of public agencies is still lacking. This article argues that the application of big data for smart governance in the public sector can increase the efficiency of the public agencies fastest public service delivery, enhancing transparency, reducing public hassle and helping to the become a smart agency. This paper further argues that implementation of big data for smart governance has a significant role in timely, error-free, appropriate and cost-effective service delivery to citizens which leads to the sustainable economic development of a country. The findings suggest that every public-sector agency should be brought under smart governance which should be a fully promoted under big data technologies for easy access, transparent and accountable, and hassle-free public agencies. © 2018 IEEE.
+C3  - Int. Conf. Artif. Intell. Big Data, ICAIBD
+DA  - 2018///
+PY  - 2018
+DO  - 10.1109/ICAIBD.2018.8396168
+SP  - 62
+EP  - 70
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 978-153866987-7 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85050240946?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 76; Conference name: 2018 International Conference on Artificial Intelligence and Big Data, ICAIBD 2018; Conference date: 26 May 2018 through 28 May 2018; Conference code: 137534</p>
+KW  - Artificial intelligence
+KW  - Big data
+KW  - Big data technologies
+KW  - Cost effectiveness
+KW  - Digital
+KW  - Digital transformation
+KW  - Governance
+KW  - Metadata
+KW  - Public administration
+KW  - Public sector agencies
+KW  - Public service deliveries
+KW  - Smart government
+KW  - Smart governments
+KW  - Sustainable economic development
+ER  - 
+
+TY  - JOUR
+TI  - The labour market for the port of the future. A case study for the port of Antwerp
+AU  - Esser, A.
+AU  - Sys, C.
+AU  - Vanelslander, T.
+AU  - Verhetsel, A.
+T2  - Case Studies on Transport Policy
+AB  - Major changes in the job market are currently observed, among others a consequence of the introduction of information and communication technology (ICT) in port areas. The question is how important the mismatch is between supply and demand for jobs, skills and competences, as a consequence among others of the above-mentioned changes. From literature, general trends in the job market are identified and their impact is translated to new trends in ports. The aim of the research is threefold: mapping the eventual mismatch in terms of employment, examining whether technological innovations (ICT and automation) have an impact on the future professions and specialisations and identifying the skills that need to be developed by education. The case is the maritime and non-maritime cluster in the port of Antwerp looking forward at a 2030 horizon. Next to conducting a literature review, the study analyses quantitative data on the characteristics of employment in the port of Antwerp provided by the social security administration. Moreover a qualitative analysis through interviews was done in close cooperation with the port community, including port companies, port associations and educational institutes. The main results are threefold. First, the appearance of a polarised job market, where due to ICT introduction and automation, a lot of middle-paid paperwork jobs disappear. Second, that jobs on the floor will be more and more assisted by robotics and data applications and analysis, including use of machine learning and artificial intelligence. Third, that management jobs will become more and more complex with multi-skilling becoming a key. Therefore training programmes must include new skills like ICT, but also soft skills like teamwork and communication. Special attention is needed to motivate and host females and non-natives in the port job market. © 2019
+DA  - 2020///
+PY  - 2020
+DO  - 10.1016/j.cstp.2019.10.007
+VL  - 8
+IS  - 2
+SP  - 349
+EP  - 360
+J2  - Case Stud. Transp. Policy
+LA  - English
+PB  - Elsevier Ltd
+SN  - 2213624X (ISSN)
+UR  - https://www.scopus.com/pages/publications/85075518781?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 32; Correspondence Address: T. Vanelslander; Department of Transport and Regional Economics, University of Antwerpen, Prinsstraat 13, B-2000, Belgium; email: thierry.vanelslander@uantwerpen.be</p>
+KW  - Competences
+KW  - Gender
+KW  - Information technology
+KW  - Innovation
+KW  - Job market
+KW  - Maritime cluster
+KW  - Port of Antwerp
+ER  - 
+
+TY  - JOUR
+TI  - “Big Brother” can watch us
+AU  - Power, D.J.
+T2  - Journal of Decision Systems
+AB  - Abstract: Privacy, surveillance, and government abuse of data are concerns of many people in our complex digital world. ‘Big Brother’ in the title of this article is a metaphorical warning about the consequences if government uses modern technologies to maintain power and control people. Issues related to the abuse of data and surveillance are not new in the academic literature and mass market media, the current threat is however greater. Technology has advanced to the point where George Orwell’s dystopian ‘Big Brother’ vision of a totalitarian state is possible. Because of technology advances, barriers associated with collecting and processing real-time data about many millions of individuals have been removed. This article explores how the capture and use of new data streams, and processing with AI and predictive analytics can support government control of its citizens. Some components of a system for thought control and real-time surveillance are already in use. These components like cameras, sensors, No SQL databases, predictive analytics, and artificial intelligence can be connected and improved. Decision support researchers must understand the issues and resist attempts to use information technologies to support current or future totalitarian governments. © 2016 Informa UK Limited, trading as Taylor & Francis Group.
+DA  - 2016///
+PY  - 2016
+DO  - 10.1080/12460125.2016.1187420
+VL  - 25
+SP  - 578
+EP  - 588
+J2  - J. Decis. Syst.
+LA  - English
+PB  - Taylor and Francis Ltd.
+SN  - 12460125 (ISSN)
+UR  - https://www.scopus.com/pages/publications/84976504130?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 53; Correspondence Address: D.J. Power; Department of Management, University of Northern Iowa, Cedar Falls, United States; email: Daniel.Power@uni.edu</p>
+KW  - Abstracting
+KW  - Academic literature
+KW  - Artificial intelligence
+KW  - Big Brother
+KW  - big data
+KW  - Big data
+KW  - Data streams
+KW  - Decision support systems
+KW  - Modern technologies
+KW  - Monitoring
+KW  - predictive analytics
+KW  - Predictive analytics
+KW  - Real-time surveillance
+KW  - social media
+KW  - Social media
+KW  - Space surveillance
+KW  - surveillance
+KW  - Technology advances
+KW  - thought control
+KW  - Thought control
+KW  - totalitarian government
+ER  - 
+
+TY  - JOUR
+TI  - The strategic role of logistics in the industry 4.0 era
+AU  - Tang, C.S.
+AU  - Veelenturf, L.P.
+T2  - Transportation Research Part E: Logistics and Transportation Review
+AB  - By leveraging new technologies (Additive Manufacturing, Advanced Robotics, Artificial Intelligence, Autonomous Vehicles, Blockchain, Drones, Internet of Things, etc.), many companies are developing cyber-physical systems that can change the competition landscape. In the midst of this exciting development, we examine the strategic role of logistics and transportation services for creating economic, environmental and social values. Also, we discuss some new research directions. © 2019 Elsevier Ltd
+DA  - 2019///
+PY  - 2019
+DO  - 10.1016/j.tre.2019.06.004
+VL  - 129
+SP  - 1
+EP  - 11
+J2  - Transp. Res. Part E Logist. Transp. Rev.
+LA  - English
+PB  - Elsevier Ltd
+SN  - 13665545 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85068081811?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 415; Correspondence Address: C.S. Tang; UCLA, United States; email: chris.tang@anderson.ucla.edu</p>
+KW  - 3D printing
+KW  - Additive manufacturing
+KW  - Additives
+KW  - artificial intelligence
+KW  - Artificial intelligence
+KW  - Autonomous Vehicles
+KW  - Block-chain
+KW  - Blockchain
+KW  - competition (economics)
+KW  - Cybe-physical systems
+KW  - Cyber-physical systems
+KW  - Drones
+KW  - Economic values
+KW  - Embedded systems
+KW  - Environmental values
+KW  - industrial technology
+KW  - Industry 4.0
+KW  - Logistics
+KW  - Logistics and transportations
+KW  - Logistics services
+KW  - manufacturing
+KW  - shipping
+KW  - Strategic role
+KW  - technology adoption
+KW  - Transportation
+KW  - transportation economics
+KW  - Transportation services
+ER  - 
+
+TY  - CONF
+TI  - A Comprehensive Analysis of Mixed Reality Visual Displays in Context of its Applicability in IoT
+AU  - Kaushik, S.
+AU  - Phogat, M.
+AU  - Sharma, A.K.
+AU  - Kumar, N.
+AU  - Vats, P.
+AU  - Biswas, S.S.
+T2  - 2022 International Mobile and Embedded Technology Conference, MECON 2022
+AB  - Recent technological advancements have enabled the development of a variety of apps and programmes which can be used to produce decision-making resources for resolving day-to-day problems. It is a fusion of the physical and virtual worlds that enables people to engage with technology and the surroundings in novel ways. To allow this new reality, computer vision, screen technology, interface technologies, and graphics processing capabilities have all progressed. Augmented Reality (AR), Mixed Reality (MR), and Virtual Reality (VR) are just a few of the computing ideas that have emerged to achieve these objectives. This study investigates a review of previous research studies that have been authored. This evaluation was conducted to investigate the architecture which has already been suggested. MR implementations require appropriate ways to handle dynamic phenomena such as fast changes in the external environment and object mobility. More research into setting up a new computer aided design approach capable of handling independent landscape creation and massive data representation, with a concentration on virtually actual simulation inside an important scenario, is necessary to improve the MR mobile applications.  © 2022 IEEE.
+C3  - Int. Mob. Embed. Technol. Conf., MECON
+DA  - 2022///
+PY  - 2022
+DO  - 10.1109/MECON53876.2022.9752420
+SP  - 101
+EP  - 107
+LA  - English
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 978-166542020-4 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85129216762?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 19; Conference name: 2022 International Mobile and Embedded Technology Conference, MECON 2022; Conference date: 10 March 2022 through 11 March 2022; Conference code: 178782</p>
+KW  - Artificial Intelligence
+KW  - Augmented reality
+KW  - Behavioral research
+KW  - Comprehensive analysis
+KW  - Computer aided design
+KW  - Decision making
+KW  - Decisions makings
+KW  - In contexts
+KW  - Internet of things
+KW  - IoT
+KW  - Mixed reality
+KW  - Mixed Reality
+KW  - Physical world
+KW  - Technological advancement
+KW  - Virtual network computing
+KW  - Virtual Network computing
+KW  - Virtual Reality
+KW  - Virtual worlds
+KW  - Visual display
+KW  - Visual recognition
+KW  - Visual Recognition
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence and the Public Sector—Applications and Challenges
+AU  - Wirtz, B.W.
+AU  - Weyerer, J.C.
+AU  - Geyer, C.
+T2  - International Journal of Public Administration
+AB  - Advances in artificial intelligence (AI) have attracted great attention from researchers and practitioners and have opened up a broad range of beneficial opportunities for AI usage in the public sector. Against this background, there is an emerging need for a holistic understanding of the range and impact of AI-based applications and associated challenges. However, previous research considers AI applications and challenges only in isolation and fragmentarily. Given the lack of a comprehensive overview of AI-based applications and challenges for the public sector, our conceptual approach analyzes and compiles relevant insights from scientific literature to provide an integrative overview of AI applications and related challenges. Our results suggest 10 AI application areas, describing their value creation and functioning as well as specific public use cases. In addition, we identify four major dimensions of AI challenges. We finally discuss our findings, deriving implications for theory and practice and providing suggestions for future research. © 2018, © 2018 Taylor & Francis Group, LLC.
+DA  - 2019///
+PY  - 2019
+DO  - 10.1080/01900692.2018.1498103
+VL  - 42
+IS  - 7
+SP  - 596
+EP  - 615
+J2  - Int. J. Public Adm.
+LA  - English
+PB  - Taylor and Francis Inc.
+SN  - 01900692 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85050557949?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 836; Correspondence Address: B.W. Wirtz; German University of Administrative Sciences Speyer, Chair for Information and Communication Management, Speyer, Freiherr-vom-Stein-Str. 2, 67346, Germany; email: Ls-wirtz@uni-speyer.de</p>
+KW  - AI applications
+KW  - AI challenges
+KW  - Artificial intelligence
+KW  - public sector
+ER  - 
+
+TY  - JOUR
+TI  - A Digital Economy to Develop Policy Related to Transport and Logistics. Predictive Lessons from Russia
+AU  - Popkova, E.G.
+AU  - Sergi, B.S.
+T2  - Land Use Policy
+AB  - This paper aims to explain how the digital economy might unfold new possibilities for optimizing the transport and logistics complex in Russia. This paper develops a new conceptual scenario model and a unique algorithm to show that investing in digital technologies is a critical move in Russia. Blockchain, Big Data, the Internet of Things, virtual reality, and artificial intelligence would be strengthened by ample access to finance, technology availability, government support, and consumers' preferences. Although this paper makes use of Russia's system data where the contribution of transport and logistics in the GDP growth could reach 15–20 % by 2020, our findings may have applicability beyond the Russian case and definitively matter in a broader context of Eastern Europe and Central Asia. © 2020 Elsevier Ltd
+DA  - 2020///
+PY  - 2020
+DO  - 10.1016/j.landusepol.2020.105083
+VL  - 99
+J2  - Land Use Policy
+LA  - English
+PB  - Elsevier Ltd
+SN  - 02648377 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85091197192?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 72</p>
+KW  - algorithm
+KW  - business
+KW  - Business
+KW  - Digital technologies
+KW  - Digitalization
+KW  - digitization
+KW  - economic growth
+KW  - economic policy
+KW  - Gross Domestic Product
+KW  - Industry 4.0
+KW  - modeling
+KW  - policy development
+KW  - Russian Federation
+KW  - Transport and logistics
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and business models in the sustainable development goals perspective: A systematic literature review
+AU  - Di Vaio, A.
+AU  - Palladino, R.
+AU  - Hassan, R.
+AU  - Escobar, O.
+T2  - Journal of Business Research
+AB  - This paper investigates the literary corpus on the role of Artificial Intelligence (AI) in the construction of sustainable business models (SBMs). It provides a quantitative overview of the academic literature that constitutes the field. The paper discusses the relationships between AI and rapid developments in machine learning and sustainable development (SD). Specifically, the aim is to understand whether this branch of computer science can influence production and consumption patterns to achieve sustainable resource management according to Sustainable Development Goals (SDGs) outlined in the UN 2030 Agenda. Moreover, the paper aims to highlight the role of Knowledge Management Systems (KMS) in the cultural drift toward the spread of AI for SBMs. Despite the importance of the topic, there is no comprehensive review of the AI and SBM literature in light of SDGs. Based on a database containing 73 publications in English with publication dates from 1990 to 2019, a bibliometric analysis is conducted. The findings show that the innovation challenge involves ethical, social, economic, and legal aspects. Thus, considering that the development potential of AI is linked to the UN 2030 Agenda for SD, especially to SDG#12, our results also outline the framework of the existing literature on AI and SDGs, especially SDG#12, including AI's association with the cultural drift (CD) in the SBMs. The paper highlights the key contributions, which are: i) a comprehensive review of the key underlying relationship between AI and SBMs, offering a holistic view as needed, ii) identifying a research gap regarding KMS through AI, and iii) the implications of AI concerning SDG#12. Academic and managerial implications are also discussed regarding KMS in the SBMs, where the AI can represent the vehicle to meet the SDGs allowing for the identification of the cultural change required by enterprises to achieve sustainable goals. Thus, business companies, academic research practitioners, and state policy should focus on the further development of the use of AI in SBMs. © 2020 Elsevier Inc.
+DA  - 2020///
+PY  - 2020
+DO  - 10.1016/j.jbusres.2020.08.019
+VL  - 121
+SP  - 283
+EP  - 314
+J2  - J. Bus. Res.
+LA  - English
+PB  - Elsevier Inc.
+SN  - 01482963 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85090582835?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 934</p>
+N1  - <p>Export Date: 18 April 2026; Cited By: 934; Correspondence Address: A. Di Vaio; Department of Law, University of Naples “Parthenope”, Naples, via G. Parisi, no. 13, 80132, Italy; email: susy.divaio@uniparthenope.it; CODEN: JBRED</p>
+KW  - Artificial Intelligence (AI)
+KW  - Cultural drift
+KW  - Knowledge Management System (KMS)
+KW  - Machine learning sustainability
+KW  - Sustainable business models
+ER  - 
+
+TY  - JOUR
+TI  - Quantitative insights from online qualitative data: An example from the health care sector
+AU  - Pitt, C.
+AU  - Mulvey, M.
+AU  - Kietzmann, J.
+T2  - Psychology and Marketing
+AB  - Among the deluge of online data generated by users in the form of text on social media sites, health care reviews are among the most common, and potentially, the most insightful. Patients review and comment on the experiences with procedures as varied as hysterectomies, colonoscopies, and chemotherapy. In their attempts to reduce the uncertainty associated with medical treatments, many patients nowadays also turn to social media, where they rely on the experiences articulated by other patients. In this study, IBM Watson is used to examine how knee replacement patients talk about their emotions and express sentiment through their comments online. Then, a latent class cluster modeling procedure is used to segment these patients into distinct groups, according to their emotions (anger, disgust, fear, happiness, sadness, and surprise), sentiment, and their overall satisfaction with knee replacement surgery. The findings show how qualitative online data can be transformed into quantitative insights regarding underlying market segments, which could then be targeted through different strategies by both marketers and health care practitioners. © 2018 Wiley Periodicals, Inc.
+DA  - 2018///
+PY  - 2018
+DO  - 10.1002/mar.21152
+VL  - 35
+IS  - 12
+SP  - 1010
+EP  - 1017
+J2  - Psychol. Mark.
+LA  - English
+PB  - Wiley-Liss Inc.
+SN  - 07426046 (ISSN)
+UR  - https://www.scopus.com/pages/publications/85055994129?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 22; Correspondence Address: C. Pitt; Division of Industrial Marketing, KTH Royal Institute of Technology, Stockholm, Sweden; email: christine.pitt@indek.kth.se</p>
+KW  - artificial intelligence
+KW  - credence goods
+KW  - health care
+KW  - latent class (LC) cluster modeling
+KW  - sentiment analysis
+ER  - 
+
+TY  - JOUR
+TI  - Policy making and artificial intelligence in Scotland
+AU  - Pautz, H.
+T2  - Contemporary Social Science
+DA  - 2023///
+PY  - 2023
+DO  - 10.1080/21582041.2023.2293822
+VL  - 18
+IS  - 5
+SP  - 618
+EP  - 636
+UR  - https://www.scopus.com/pages/publications/85179962607?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - JOUR
+TI  - Citizens’ intention to follow recommendations from a government-supported AI-enabled system
+AU  - Wang, Y.-F.
+AU  - Chen, Y.-C.
+AU  - Chien, S.-Y.
+T2  - Public Policy and Administration
+DA  - 2025///
+PY  - 2025
+DO  - 10.1177/09520767231176126
+VL  - 40
+IS  - 2
+SP  - 372
+EP  - 400
+UR  - https://www.scopus.com/pages/publications/105001064438?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 41</p>
+ER  - 
+
+TY  - JOUR
+TI  - The potential of an artificial intelligence (AI) application for the tax administration system’s modernization: the case of Indonesia
+AU  - Saragih, A.H.
+AU  - Reyhani, Q.
+AU  - Setyowati, M.S.
+AU  - Hendrawan, A.
+T2  - Artificial Intelligence and Law
+DA  - 2023///
+PY  - 2023
+DO  - 10.1007/s10506-022-09321-y
+VL  - 31
+IS  - 3
+SP  - 491
+EP  - 514
+UR  - https://www.scopus.com/pages/publications/85134533958?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 55</p>
+ER  - 
+
+TY  - JOUR
+TI  - Assessing the public policy-cycle framework in the age of artificial intelligence: From agenda-setting to policy evaluation
+AU  - Valle-Cruz, D.
+AU  - Criado, J.I.
+AU  - Sandoval-Almazán, R.
+AU  - Ruvalcaba-Gomez, E.A.
+T2  - Government Information Quarterly
+DA  - 2020///
+PY  - 2020
+DO  - 10.1016/j.giq.2020.101509
+VL  - 37
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/85088636189?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 176</p>
+ER  - 
+
+TY  - JOUR
+TI  - Big data and AI in environmental decision-making: Legal and ethical challenges
+AU  - Yassen, M.
+AU  - Noaman, M.S.
+AU  - Hassan, T.A.M.A.
+AU  - Qasim, N.H.
+AU  - Abbas, I.
+AU  - Khlaponin, Y.
+T2  - Environment and Social Psychology
+DA  - 2025///
+PY  - 2025
+DO  - 10.59429/esp.v10i9.3983
+VL  - 10
+IS  - 9
+UR  - https://www.scopus.com/pages/publications/105020034498?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Knowledge Mapping Analysis of Intelligent Ports: Research Facing Global Value Chain Challenges
+AU  - Liao, H.-T.
+AU  - Lo, T.-M.
+AU  - Pan, C.-L.
+T2  - Systems
+DA  - 2023///
+PY  - 2023
+DO  - 10.3390/systems11020088
+VL  - 11
+IS  - 2
+UR  - https://www.scopus.com/pages/publications/85149201126?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 23</p>
+ER  - 
+
+TY  - JOUR
+TI  - The Influence of Machine Learning on Enhancing Rational Decision-Making and Trust Levels in e-Government
+AU  - Salem, A.M.
+AU  - Eyupoglu, S.Z.
+AU  - Ma’aitah, M.K.
+T2  - Systems
+DA  - 2024///
+PY  - 2024
+DO  - 10.3390/systems12090373
+VL  - 12
+IS  - 9
+UR  - https://www.scopus.com/pages/publications/85205229424?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 11</p>
+ER  - 
+
+TY  - JOUR
+TI  - Public and private value creation using artificial intelligence: An empirical study of AI voice robot users in Chinese public sector
+AU  - Wang, C.
+AU  - Teo, T.S.H.
+AU  - Janssen, M.
+T2  - International Journal of Information Management
+DA  - 2021///
+PY  - 2021
+DO  - 10.1016/j.ijinfomgt.2021.102401
+VL  - 61
+UR  - https://www.scopus.com/pages/publications/85112007685?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 150</p>
+ER  - 
+
+TY  - JOUR
+TI  - Leveraging Generative AI for Public Service Innovation: A Path to Smart Government in Indonesia
+AU  - Alamsyah, A.
+AU  - Aryfiyanto, H.
+T2  - Digital Government: Research and Practice
+DA  - 2025///
+PY  - 2025
+DO  - 10.1145/3761820
+VL  - 6
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/105026653563?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Using artificial intelligence to identify administrative errors in unemployment insurance
+AU  - Young, M.M.
+AU  - Himmelreich, J.
+AU  - Honcharov, D.
+AU  - Soundarajan, S.
+T2  - Government Information Quarterly
+DA  - 2022///
+PY  - 2022
+DO  - 10.1016/j.giq.2022.101758
+VL  - 39
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/85137414032?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 13</p>
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing public service delivery efficiency: Exploring the impact of AI
+AU  - Kulal, A.
+AU  - Rahiman, H.U.
+AU  - Suvarna, H.
+AU  - Abhishek, N.
+AU  - Dinesh, S.
+T2  - Journal of Open Innovation: Technology, Market, and Complexity
+DA  - 2024///
+PY  - 2024
+DO  - 10.1016/j.joitmc.2024.100329
+VL  - 10
+IS  - 3
+UR  - https://www.scopus.com/pages/publications/85197518601?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 67</p>
+ER  - 
+
+TY  - CONF
+TI  - Artificial Intelligence: A Veritable Tool for Governance in Developing Countries
+AU  - Osakwe, J.
+AU  - Mutelo, S.
+AU  - Shilamba, M.
+T2  - 2021 3rd International Multidisciplinary Information Technology and Engineering Conference, IMITEC 2021
+DA  - 2021///
+PY  - 2021
+DO  - 10.1109/IMITEC52926.2021.9714584
+UR  - https://www.scopus.com/pages/publications/85126612881?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 5</p>
+ER  - 
+
+TY  - JOUR
+TI  - Who guards the guards with AI-driven robots? The ethicalness and cognitive neutralization of police violence following AI-robot advice
+AU  - Hohensinn, L.
+AU  - Willems, J.
+AU  - Soliman, M.
+AU  - Vanderelst, D.
+AU  - Stoll, J.
+T2  - Public Management Review
+DA  - 2024///
+PY  - 2024
+DO  - 10.1080/14719037.2023.2269203
+VL  - 26
+IS  - 8
+SP  - 2355
+EP  - 2379
+UR  - https://www.scopus.com/pages/publications/85174310394?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - JOUR
+TI  - The Future of AI Is in the States: The Case of Autonomous Vehicle Policies
+AU  - Mallinson, D.J.
+AU  - Azevedo, L.
+AU  - Best, E.
+AU  - Robles, P.
+AU  - Wang, J.
+T2  - Business and Politics
+DA  - 2024///
+PY  - 2024
+DO  - 10.1017/bap.2023.19
+VL  - 26
+IS  - 2
+SP  - 180
+EP  - 199
+UR  - https://www.scopus.com/pages/publications/85167680741?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 16</p>
+ER  - 
+
+TY  - JOUR
+TI  - The Source of Unexplored Opportunities or an Unpredictable Risk Factor? Could Artificial Intelligences Be Subject to the Same Laws as Human Beings?
+AU  - Szentgáli-Tóth, B.
+T2  - Public Governance, Administration and Finances Law Review
+DA  - 2021///
+PY  - 2021
+DO  - 10.53116/pgaflr.2021.2.8
+VL  - 6
+IS  - 2
+SP  - 101
+EP  - 119
+UR  - https://www.scopus.com/pages/publications/85217955741?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Exploring artificial intelligence adoption in public organizations: a comparative case study
+AU  - Neumann, O.
+AU  - Guirguis, K.
+AU  - Steiner, R.
+T2  - Public Management Review
+DA  - 2024///
+PY  - 2024
+DO  - 10.1080/14719037.2022.2048685
+VL  - 26
+IS  - 1
+SP  - 114
+EP  - 141
+UR  - https://www.scopus.com/pages/publications/85126817826?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 252</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI-augmented government transformation: Organisational transformation and the sociotechnical implications of artificial intelligence in public administrations
+AU  - Tangi, L.
+AU  - Rodriguez Müller, A.P.
+AU  - Janssen, M.
+T2  - Government Information Quarterly
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.giq.2025.102055
+VL  - 42
+IS  - 3
+UR  - https://www.scopus.com/pages/publications/105009024951?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 12</p>
+ER  - 
+
+TY  - JOUR
+TI  - Investigating risk elements and critical success factors for AI procurement projects in the public sector: a qualitative approach based on UAE public organisations
+AU  - Alshehhi, K.
+AU  - Cheaitou, A.
+AU  - Rashid, H.
+T2  - International Journal of System Assurance Engineering and Management
+DA  - 2025///
+PY  - 2025
+DO  - 10.1007/s13198-024-02653-9
+VL  - 16
+IS  - 2
+SP  - 446
+EP  - 467
+UR  - https://www.scopus.com/pages/publications/85213020731?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Development of artificial intelligence systems in terms of people-process-data-technology (2PDT)
+AU  - Monshizada, S.
+AU  - Sarbazhosseini, H.
+AU  - Mohammadian, M.
+T2  - Pacific Asia Journal of the Association for Information Systems
+DA  - 2023///
+PY  - 2023
+DO  - 10.17705/1pais.15402
+VL  - 15
+IS  - 4
+SP  - 29
+EP  - 34
+UR  - https://www.scopus.com/pages/publications/85183654962?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 2</p>
+ER  - 
+
+TY  - CONF
+TI  - SemAI: A Novel Approach for Achieving Enhanced Semantic Interoperability in Public Policies
+AU  - Manias, G.
+AU  - Mavrogiorgou, A.
+AU  - Kiourtis, A.
+AU  - Kyriazis, D.
+T2  - IFIP Advances in Information and Communication Technology
+DA  - 2021///
+PY  - 2021
+DO  - 10.1007/978-3-030-79150-6_54
+VL  - 627
+SP  - 687
+EP  - 699
+UR  - https://www.scopus.com/pages/publications/85111842129?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 8</p>
+ER  - 
+
+TY  - CONF
+TI  - Integration of Big Data, Dynamic Systems, and Artificial Intelligence in Local Government Decision Making: A Systematic Literature Review
+AU  - Nugroho, B.
+AU  - Wibowo, A.
+T2  - International Conference on Computer, Control, Informatics and its Applications, IC3INA
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/IC3INA68387.2025.11325648
+IS  - 2025
+SP  - 156
+EP  - 161
+UR  - https://www.scopus.com/pages/publications/105032868699?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - The impact of artificial intelligence on human resources processes in public administration
+AU  - Androniceanu, A.
+T2  - Administratie si Management Public
+DA  - 2025///
+PY  - 2025
+DO  - 10.24818/amp/2025.44-05
+VL  - 2025
+IS  - 44
+SP  - 75
+EP  - 93
+UR  - https://www.scopus.com/pages/publications/105007086640?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - JOUR
+TI  - Implementing AI in the public sector
+AU  - Mergel, I.
+AU  - Dickinson, H.
+AU  - Stenvall, J.
+AU  - Gasco, M.
+T2  - Public Management Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.1080/14719037.2023.2231950
+UR  - https://www.scopus.com/pages/publications/85164461395?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 98</p>
+ER  - 
+
+TY  - CONF
+TI  - Ethical AI governance in urban governance: normative, descriptive and prescriptive challenges and opportunities of autonomous vehicles
+AU  - Zhu, Z.Y.
+T2  - Transforming Government: People, Process and Policy
+DA  - 2025///
+PY  - 2025
+DO  - 10.1108/TG-06-2025-0191
+UR  - https://www.scopus.com/pages/publications/105018710871?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Pediatrics 4.0: the Transformative Impacts of the Latest Industrial Revolution on Pediatrics
+AU  - Onur, D.
+AU  - Özbakır, Ç.
+T2  - Health Care Analysis
+DA  - 2025///
+PY  - 2025
+DO  - 10.1007/s10728-025-00536-z
+UR  - https://www.scopus.com/pages/publications/105011190400?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Institutional readiness and resistance to AI-based accounting platforms: evidence from Indonesian local governments
+AU  - Maria, E.
+AU  - Halim, A.
+T2  - Transforming Government: People, Process and Policy
+DA  - 2025///
+PY  - 2025
+DO  - 10.1108/TG-06-2025-0176
+UR  - https://www.scopus.com/pages/publications/105020709925?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - CONF
+TI  - Critical Success Factors for AI-driven Smart Energy Services
+AU  - Gerlach, J.
+AU  - Lier, S.K.
+AU  - Hoppe, P.
+AU  - Breitner, M.H.
+T2  - 29th Annual Americas Conference on Information Systems, AMCIS 2023
+DA  - 2023///
+PY  - 2023
+UR  - https://www.scopus.com/pages/publications/85187367641?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 3</p>
+ER  - 
+
+TY  - JOUR
+TI  - Mutuality in AI-enabled new public service solutions
+AU  - Koskimies, E.
+AU  - Kinder, T.
+T2  - Public Management Review
+DA  - 2024///
+PY  - 2024
+DO  - 10.1080/14719037.2022.2078501
+VL  - 26
+IS  - 1
+SP  - 219
+EP  - 244
+UR  - https://www.scopus.com/pages/publications/85131551120?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 22</p>
+ER  - 
+
+TY  - JOUR
+TI  - Towards sustainable business in the automation era: Exploring its transformative impact from top management and employee perspective
+AU  - Gómez Gandía, J.A.
+AU  - Gavrila Gavrila, S.
+AU  - de Lucas Ancillo, A.
+AU  - del Val Núñez, M.T.
+T2  - Technological Forecasting and Social Change
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.techfore.2024.123908
+VL  - 210
+UR  - https://www.scopus.com/pages/publications/85209724680?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 25</p>
+ER  - 
+
+TY  - JOUR
+TI  - Making governance agile: Exploring the role of artificial intelligence in China’s local governance
+AU  - Li, Y.
+AU  - Fan, Y.
+AU  - Nie, L.
+T2  - Public Policy and Administration
+DA  - 2025///
+PY  - 2025
+DO  - 10.1177/09520767231188229
+VL  - 40
+IS  - 2
+SP  - 276
+EP  - 301
+UR  - https://www.scopus.com/pages/publications/105001059673?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 48</p>
+ER  - 
+
+TY  - JOUR
+TI  - Toward a person-environment fit framework for artificial intelligence implementation in the public sector
+AU  - Misra, S.
+AU  - Katz, B.
+AU  - Roberts, P.
+AU  - Carney, M.
+AU  - Valdivia, I.
+T2  - Government Information Quarterly
+DA  - 2024///
+PY  - 2024
+DO  - 10.1016/j.giq.2024.101962
+VL  - 41
+IS  - 3
+UR  - https://www.scopus.com/pages/publications/85199797451?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI as an organizational agent to nurture: effectively introducing chatbots in public entities
+AU  - Maragno, G.
+AU  - Tangi, L.
+AU  - Gastaldi, L.
+AU  - Benedetti, M.
+T2  - Public Management Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.1080/14719037.2022.2063935
+VL  - 25
+IS  - 11
+SP  - 2135
+EP  - 2165
+UR  - https://www.scopus.com/pages/publications/85130032751?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 50</p>
+ER  - 
+
+TY  - JOUR
+TI  - The construction of college students' sports health management service platform based on artificial intelligence
+AU  - Zhang, Y.
+T2  - International Journal of System Assurance Engineering and Management
+DA  - 2022///
+PY  - 2022
+DO  - 10.1007/s13198-021-01440-0
+VL  - 13
+SP  - 1102
+EP  - 1110
+UR  - https://www.scopus.com/pages/publications/85118679790?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 8</p>
+ER  - 
+
+TY  - JOUR
+TI  - Examining the impact of artificial intelligence capability on dynamic capabilities, organizational creativity and organization performance in public organizations
+AU  - Almheiri, H.M.
+AU  - Ahmad, S.Z.
+AU  - Khalid, K.
+AU  - Ngah, A.H.
+T2  - Journal of Systems and Information Technology
+DA  - 2025///
+PY  - 2025
+DO  - 10.1108/JSIT-10-2022-0239
+VL  - 27
+IS  - 1
+SP  - 1
+EP  - 20
+UR  - https://www.scopus.com/pages/publications/85213567121?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 12</p>
+ER  - 
+
+TY  - JOUR
+TI  - Bots against corruption: Exploring the benefits and limitations of AI-based anti-corruption technology
+AU  - Odilla, F.
+T2  - Crime, Law and Social Change
+DA  - 2023///
+PY  - 2023
+DO  - 10.1007/s10611-023-10091-0
+VL  - 80
+IS  - 4
+SP  - 353
+EP  - 396
+UR  - https://www.scopus.com/pages/publications/85150698350?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 46</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI-augmented HRM: Antecedents, assimilation and multilevel consequences
+AU  - Prikshat, V.
+AU  - Malik, A.
+AU  - Budhwar, P.
+T2  - Human Resource Management Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.hrmr.2021.100860
+VL  - 33
+IS  - 1
+UR  - https://www.scopus.com/pages/publications/85114996485?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 153</p>
+ER  - 
+
+TY  - JOUR
+TI  - Implications of the use of artificial intelligence in public governance: A systematic literature review and a research agenda
+AU  - Zuiderwijk, A.
+AU  - Chen, Y.-C.
+AU  - Salem, F.
+T2  - Government Information Quarterly
+DA  - 2021///
+PY  - 2021
+DO  - 10.1016/j.giq.2021.101577
+VL  - 38
+IS  - 3
+UR  - https://www.scopus.com/pages/publications/85103086959?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 558</p>
+ER  - 
+
+TY  - JOUR
+TI  - An attention-based view of AI assimilation in public sector organizations: The case of Saudi Arabia
+AU  - Alshahrani, A.
+AU  - Dennehy, D.
+AU  - Mäntymäki, M.
+T2  - Government Information Quarterly
+DA  - 2022///
+PY  - 2022
+DO  - 10.1016/j.giq.2021.101617
+VL  - 39
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/85110640697?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 83</p>
+ER  - 
+
+TY  - JOUR
+TI  - In AI we trust? Citizen perceptions of AI in government decision making
+AU  - Ingrams, A.
+AU  - Kaufmann, W.
+AU  - Jacobs, D.
+T2  - Policy and Internet
+DA  - 2022///
+PY  - 2022
+DO  - 10.1002/poi3.276
+VL  - 14
+IS  - 2
+SP  - 390
+EP  - 409
+UR  - https://www.scopus.com/pages/publications/85119849300?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 102</p>
+ER  - 
+
+TY  - JOUR
+TI  - No Thanks, Dear AI! Understanding the Effects of Disclosure and Deployment of Artificial Intelligence in Public Sector Recruitment
+AU  - Keppeler, F.
+T2  - Journal of Public Administration Research and Theory
+DA  - 2024///
+PY  - 2024
+DO  - 10.1093/jopart/muad009
+VL  - 34
+IS  - 1
+SP  - 39
+EP  - 52
+UR  - https://www.scopus.com/pages/publications/85174633365?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 33</p>
+ER  - 
+
+TY  - JOUR
+TI  - Surging currents: a systematic review of the literature on dynamic stakeholder engagements in higher education in the generative artificial intelligence era
+AU  - Yang, J.
+AU  - Qiu, H.
+AU  - Yu, W.
+T2  - Journal of Asian Public Policy
+DA  - 2025///
+PY  - 2025
+DO  - 10.1080/17516234.2024.2429046
+VL  - 18
+IS  - 2
+SP  - 282
+EP  - 310
+UR  - https://www.scopus.com/pages/publications/85210181959?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - JOUR
+TI  - Technological frames, CIOs, and Artificial Intelligence in public administration: A socio-cognitive exploratory study in Spanish local governments
+AU  - Criado, J.I.
+AU  - O.de Zarate-Alcarazo, L.
+T2  - Government Information Quarterly
+DA  - 2022///
+PY  - 2022
+DO  - 10.1016/j.giq.2022.101688
+VL  - 39
+IS  - 3
+UR  - https://www.scopus.com/pages/publications/85126864088?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 60</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence in the Public Sector - a Research Agenda
+AU  - Wirtz, B.W.
+AU  - Langer, P.F.
+AU  - Fenner, C.
+T2  - International Journal of Public Administration
+DA  - 2021///
+PY  - 2021
+DO  - 10.1080/01900692.2021.1947319
+VL  - 44
+IS  - 13
+SP  - 1103
+EP  - 1128
+UR  - https://www.scopus.com/pages/publications/85113216802?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 78</p>
+ER  - 
+
+TY  - JOUR
+TI  - Introduction to the Issue on Artificial Intelligence in the Public Sector: Risks and Benefits of AI for Governments
+AU  - Mellouli, S.
+AU  - Janssen, M.
+AU  - Ojo, A.
+T2  - Digital Government: Research and Practice
+DA  - 2024///
+PY  - 2024
+DO  - 10.1145/3636550
+VL  - 5
+IS  - 1
+UR  - https://www.scopus.com/pages/publications/85187795431?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 21</p>
+ER  - 
+
+TY  - JOUR
+TI  - Public data primacy: the changing landscape of public service delivery as big data gets bigger
+AU  - Overton, M.
+AU  - Larson, S.
+AU  - Carlson, L.J.
+AU  - Kleinschmit, S.
+T2  - Global Public Policy and Governance
+DA  - 2022///
+PY  - 2022
+DO  - 10.1007/s43508-022-00052-z
+VL  - 2
+IS  - 4
+SP  - 381
+EP  - 399
+UR  - https://www.scopus.com/pages/publications/85140825728?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 17</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence in Government: Taking Stock and Moving Forward
+AU  - Medaglia, R.
+AU  - Gil-Garcia, J.R.
+AU  - Pardo, T.A.
+T2  - Social Science Computer Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.1177/08944393211034087
+VL  - 41
+IS  - 1
+SP  - 123
+EP  - 140
+UR  - https://www.scopus.com/pages/publications/85111570243?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 122</p>
+ER  - 
+
+TY  - JOUR
+TI  - The State of Ethical AI in Practice: A Multiple Case Study of Estonian Public Service Organizations
+AU  - Hinton, C.
+T2  - International Journal of Technoethics
+DA  - 2023///
+PY  - 2023
+DO  - 10.4018/IJT.322017
+VL  - 14
+IS  - 1
+UR  - https://www.scopus.com/pages/publications/85171694622?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - JOUR
+TI  - Understanding the Determinants in the Different Government AI Adoption Stages: Evidence of Local Government Chatbots in China
+AU  - Wang, Y.
+AU  - Zhang, N.
+AU  - Zhao, X.
+T2  - Social Science Computer Review
+DA  - 2022///
+PY  - 2022
+DO  - 10.1177/0894439320980132
+VL  - 40
+IS  - 2
+SP  - 534
+EP  - 554
+UR  - https://www.scopus.com/pages/publications/85098493022?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 91</p>
+ER  - 
+
+TY  - JOUR
+TI  - Public AI canvas for AI-enabled public value: A design science approach
+AU  - Fatima, S.
+AU  - Desouza, K.C.
+AU  - Buck, C.
+AU  - Fielt, E.
+T2  - Government Information Quarterly
+DA  - 2022///
+PY  - 2022
+DO  - 10.1016/j.giq.2022.101722
+VL  - 39
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/85132505364?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 30</p>
+ER  - 
+
+TY  - JOUR
+TI  - Orchestrating artificial intelligence for urban sustainability
+AU  - Zhang, D.
+AU  - Pee, L.G.
+AU  - Pan, S.L.
+AU  - Liu, W.
+T2  - Government Information Quarterly
+DA  - 2022///
+PY  - 2022
+DO  - 10.1016/j.giq.2022.101720
+VL  - 39
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/85134597407?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 28</p>
+ER  - 
+
+TY  - CONF
+TI  - Artificial intelligence and machine learning for a better decision making in the public sector
+AU  - Satri, J.
+AU  - El Mokhi, C.
+AU  - Hachimi, H.
+T2  - 8th International Conference on Optimization and Applications, ICOA 2022 - Proceedings
+DA  - 2022///
+PY  - 2022
+DO  - 10.1109/ICOA55659.2022.9934325
+UR  - https://www.scopus.com/pages/publications/85213907203?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 11</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence in Indonesian Ports: Opportunities and Challenges
+AU  - Safuan, S.
+AU  - Syafira, A.
+T2  - Transactions on Maritime Science
+DA  - 2024///
+PY  - 2024
+DO  - 10.7225/toms.v13.n02.w07
+VL  - 13
+IS  - 2
+UR  - https://www.scopus.com/pages/publications/85208419407?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 7</p>
+ER  - 
+
+TY  - JOUR
+TI  - Overcoming the Challenges of Collaboratively Adopting Artificial Intelligence in the Public Sector
+AU  - Campion, A.
+AU  - Gasco-Hernandez, M.
+AU  - Jankin Mikhaylov, S.
+AU  - Esteve, M.
+T2  - Social Science Computer Review
+DA  - 2022///
+PY  - 2022
+DO  - 10.1177/0894439320979953
+VL  - 40
+IS  - 2
+SP  - 462
+EP  - 477
+UR  - https://www.scopus.com/pages/publications/85097923580?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 114</p>
+ER  - 
+
+TY  - JOUR
+TI  - Designing an AI compatible open government data ecosystem for public governance
+AU  - Tan, E.
+T2  - Information Polity
+DA  - 2023///
+PY  - 2023
+DO  - 10.3233/IP-220020
+VL  - 28
+IS  - 4
+SP  - 541
+EP  - 557
+UR  - https://www.scopus.com/pages/publications/85178636871?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 9</p>
+ER  - 
+
+TY  - JOUR
+TI  - Political communication in the age of artificial intelligence: an overview of deepfakes and their implications
+AU  - Battista, D.
+T2  - Society Register
+DA  - 2024///
+PY  - 2024
+DO  - 10.14746/sr.2024.8.2.01
+VL  - 8
+IS  - 2
+SP  - 7
+EP  - 24
+UR  - https://www.scopus.com/pages/publications/85199047644?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 25</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence and Public Values: Value Impacts and Governance in the Public Sector
+AU  - Chen, Y.-C.
+AU  - Ahn, M.J.
+AU  - Wang, Y.-F.
+T2  - Sustainability (Switzerland)
+DA  - 2023///
+PY  - 2023
+DO  - 10.3390/su15064796
+VL  - 15
+IS  - 6
+UR  - https://www.scopus.com/pages/publications/85164119254?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 70</p>
+ER  - 
+
+TY  - JOUR
+TI  - Fairness of Academic Performance Prediction for the Distribution of Support Measures for Students: Differences in Perceived Fairness of Distributive Justice Norms
+AU  - Lünich, M.
+AU  - Keller, B.
+AU  - Marcinkowski, F.
+T2  - Technology, Knowledge and Learning
+DA  - 2024///
+PY  - 2024
+DO  - 10.1007/s10758-023-09698-y
+VL  - 29
+IS  - 2
+SP  - 1079
+EP  - 1107
+UR  - https://www.scopus.com/pages/publications/85176325173?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 13</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI AND DECISION-MAKING: A SWOT ANALYSIS FOR FUTURE PERSPECTIVES IN PUBLIC ADMINISTRATION
+AU  - Kahraman, Ö.F.
+T2  - Theoretical and Empirical Researches in Urban Management
+DA  - 2025///
+PY  - 2025
+VL  - 20
+IS  - 2
+SP  - 81
+EP  - 103
+UR  - https://www.scopus.com/pages/publications/105006799787?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Local public services and the ethical deployment of artificial intelligence
+AU  - Kinder, T.
+AU  - Stenvall, J.
+AU  - Koskimies, E.
+AU  - Webb, H.
+AU  - Janenova, S.
+T2  - Government Information Quarterly
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.giq.2023.101865
+VL  - 40
+IS  - 4
+UR  - https://www.scopus.com/pages/publications/85170544619?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 32</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and public governance models in socioeconomic welfare: some insights from Slovenia
+AU  - Murko, E.
+AU  - Babšek, M.
+AU  - Aristovnik, A.
+T2  - Administratie si Management Public
+DA  - 2024///
+PY  - 2024
+DO  - 10.24818/amp/2024.43-03
+VL  - 2024
+IS  - 43
+SP  - 41
+EP  - 60
+UR  - https://www.scopus.com/pages/publications/85211350877?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 11</p>
+ER  - 
+
+TY  - JOUR
+TI  - Innovative Approaches to Transport Challenges in Port Cities Based on Literature Review
+AU  - Jankowska, A.
+T2  - TransNav
+DA  - 2025///
+PY  - 2025
+DO  - 10.12716/1001.19.02.16
+VL  - 19
+IS  - 2
+SP  - 469
+EP  - 476
+UR  - https://www.scopus.com/pages/publications/105015777496?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - THE INSIGHTS OF PUBLICATIONS IN THE FIELD OF ARTIFICIAL INTELLIGENCE (AI)-BASED RISK MANAGEMENT IN PUBLIC SECTOR: A BIBLIOMETRIC OVERVIEW
+AU  - Güney, C.
+AU  - Ala, T.
+T2  - EDPACS
+DA  - 2024///
+PY  - 2024
+DO  - 10.1080/07366981.2024.2312002
+VL  - 69
+IS  - 1
+SP  - 41
+EP  - 68
+UR  - https://www.scopus.com/pages/publications/85185322218?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 4</p>
+ER  - 
+
+TY  - JOUR
+TI  - Smart port: A bibliometric review and future research directions
+AU  - Li, K.X.
+AU  - Li, M.
+AU  - Zhu, Y.
+AU  - Yuen, K.F.
+AU  - Tong, H.
+AU  - Zhou, H.
+T2  - Transportation Research Part E: Logistics and Transportation Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.tre.2023.103098
+VL  - 174
+UR  - https://www.scopus.com/pages/publications/85152282515?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 74</p>
+ER  - 
+
+TY  - JOUR
+TI  - Identification and analysis of adoption barriers of disruptive technologies in the logistics industry
+AU  - Rathore, B.
+AU  - Gupta, R.
+AU  - Biswas, B.
+AU  - Srivastava, A.
+AU  - Gupta, S.
+T2  - International Journal of Logistics Management
+DA  - 2022///
+PY  - 2022
+DO  - 10.1108/IJLM-07-2021-0352
+VL  - 33
+IS  - 5
+SP  - 136
+EP  - 169
+UR  - https://www.scopus.com/pages/publications/85133315779?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 52</p>
+ER  - 
+
+TY  - JOUR
+TI  - Data intelligence and analytics: A bibliometric analysis of human–Artificial intelligence in public sector decision-making effectiveness
+AU  - Di Vaio, A.
+AU  - Hassan, R.
+AU  - Alavoine, C.
+T2  - Technological Forecasting and Social Change
+DA  - 2022///
+PY  - 2022
+DO  - 10.1016/j.techfore.2021.121201
+VL  - 174
+UR  - https://www.scopus.com/pages/publications/85114997041?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 176</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI-driven business model innovation: A systematic review and research agenda
+AU  - Jorzik, P.
+AU  - Klein, S.P.
+AU  - Kanbach, D.K.
+AU  - Kraus, S.
+T2  - Journal of Business Research
+DA  - 2024///
+PY  - 2024
+DO  - 10.1016/j.jbusres.2024.114764
+VL  - 182
+UR  - https://www.scopus.com/pages/publications/85195864908?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 94</p>
+ER  - 
+
+TY  - JOUR
+TI  - Proposition d’un framework intégratif IA-process pour la transformation digitale profonde de la supply chain
+AU  - Chehbi Gamoura, S.
+AU  - Lahrichi, Y.
+AU  - Damand, D.
+AU  - Mornay, S.
+T2  - Logistique et Management
+DA  - 2025///
+PY  - 2025
+DO  - 10.1080/12507970.2024.2444982
+VL  - 33
+IS  - 3
+SP  - 188
+EP  - 203
+UR  - https://www.scopus.com/pages/publications/85216586047?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Emerging Frontiers in AI and knowledge management: Visualising trends using bibliometric analysis
+AU  - Sorout, A.
+AU  - Singh, N.P.
+T2  - Business Information Review
+DA  - 2025///
+PY  - 2025
+DO  - 10.1177/02663821251387054
+UR  - https://www.scopus.com/pages/publications/105019406065?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Analysis of Research on Artificial Intelligence in Public Administration: Literature Review and Textual Analysis
+AU  - Lamovšek, N.
+T2  - Central European Public Administration Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.17573/cepar.2023.2.04
+VL  - 21
+IS  - 2
+SP  - 77
+EP  - 96
+UR  - https://www.scopus.com/pages/publications/85179932705?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 7</p>
+ER  - 
+
+TY  - JOUR
+TI  - Trends, risks and potential cooperations in the AI development market: expectations of the Hungarian investors and developers in an international context
+AU  - Feher, K.
+AU  - Veres, Z.
+T2  - International Journal of Sociology and Social Policy
+DA  - 2023///
+PY  - 2023
+DO  - 10.1108/IJSSP-08-2021-0205
+VL  - 43
+IS  - 1-2
+SP  - 107
+EP  - 125
+UR  - https://www.scopus.com/pages/publications/85127173432?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 9</p>
+ER  - 
+
+TY  - JOUR
+TI  - Role and applications of advanced digital technologies in achieving sustainability in multimodal logistics operations: A systematic literature review
+AU  - Fareed, A.G.
+AU  - De Felice, F.
+AU  - Forcina, A.
+AU  - Petrillo, A.
+T2  - Sustainable Futures
+DA  - 2024///
+PY  - 2024
+DO  - 10.1016/j.sftr.2024.100278
+VL  - 8
+UR  - https://www.scopus.com/pages/publications/85201481181?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 48</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI-driven public services and the privacy paradox: do citizens really care about their privacy?
+AU  - Willems, J.
+AU  - Schmid, M.J.
+AU  - Vanderelst, D.
+AU  - Vogel, D.
+AU  - Ebinger, F.
+T2  - Public Management Review
+DA  - 2023///
+PY  - 2023
+DO  - 10.1080/14719037.2022.2063934
+VL  - 25
+IS  - 11
+SP  - 2116
+EP  - 2134
+UR  - https://www.scopus.com/pages/publications/85129214191?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 87</p>
+ER  - 
+
+TY  - JOUR
+TI  - Living Labs for AI-Enabled Public Services: Functional Determinants, User Satisfaction, and Continued Use
+AU  - Kim, Y.
+AU  - Myeong, S.
+AU  - Ahn, M.J.
+T2  - Sustainability (Switzerland)
+DA  - 2023///
+PY  - 2023
+DO  - 10.3390/su15118672
+VL  - 15
+IS  - 11
+UR  - https://www.scopus.com/pages/publications/85161674593?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 27</p>
+ER  - 
+
+TY  - JOUR
+TI  - Applying artificial intelligence in healthcare: lessons from the COVID-19 pandemic
+AU  - Balasubramanian, S.
+AU  - Shukla, V.
+AU  - Islam, N.
+AU  - Upadhyay, A.
+AU  - Duong, L.
+T2  - International Journal of Production Research
+DA  - 2025///
+PY  - 2025
+DO  - 10.1080/00207543.2023.2263102
+VL  - 63
+IS  - 2
+SP  - 594
+EP  - 627
+UR  - https://www.scopus.com/pages/publications/85173453158?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 40</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence in the agri-food system: Rethinking sustainable business models in the COVID-19 scenario
+AU  - Di Vaio, A.
+AU  - Boccia, F.
+AU  - Landriani, L.
+AU  - Palladino, R.
+T2  - Sustainability (Switzerland)
+DA  - 2020///
+PY  - 2020
+DO  - 10.3390/SU12124851
+VL  - 12
+IS  - 12
+UR  - https://www.scopus.com/pages/publications/85087522323?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 261</p>
+ER  - 
+
+TY  - JOUR
+TI  - A REVIEW OF CAVEATS AND FUTURE CONSIDERATIONS OF RESEARCH ON RESPONSIBLE AI ACROSS DISCIPLINES
+AU  - Memarian, B.
+AU  - Doleck, T.
+T2  - Human Technology
+DA  - 2024///
+PY  - 2024
+DO  - 10.14254/1795-6889.2024.20-3.4
+VL  - 20
+IS  - 3
+SP  - 488
+EP  - 524
+UR  - https://www.scopus.com/pages/publications/85213504749?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 2</p>
+ER  - 
+
+TY  - CONF
+TI  - Comprehensive Evaluation Analysis of Smart Port Logistics Efficiency Based on SBM-DEA Model
+AU  - Zhou, X.
+AU  - Yan, Y.
+AU  - Li, Z.
+T2  - Advances in Transdisciplinary Engineering
+DA  - 2025///
+PY  - 2025
+DO  - 10.3233/ATDE250119
+VL  - 65
+SP  - 125
+EP  - 134
+UR  - https://www.scopus.com/pages/publications/105007778224?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Factors Influencing the Perceived Readiness of Government Organizations for Implementing Predictive Artificial Intelligence
+AU  - Sirait, E.
+AU  - Zuiderwijk, A.
+AU  - Janssen, M.
+T2  - International Journal of Electronic Government Research
+DA  - 2025///
+PY  - 2025
+DO  - 10.4018/IJEGR.391352
+VL  - 21
+IS  - 1
+UR  - https://www.scopus.com/pages/publications/105019776477?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence: Opportunities and Challenges for Public Administration
+AU  - David, G.
+T2  - Canadian Public Administration
+DA  - 2024///
+PY  - 2024
+DO  - 10.1111/capa.12580
+VL  - 67
+IS  - 3
+SP  - 388
+EP  - 406
+UR  - https://www.scopus.com/pages/publications/85204612580?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 6</p>
+ER  - 
+
+TY  - CONF
+TI  - From Adoption to Adaptation: Bridging Digital Transformation and AI Integration in Contemporary SMEs
+AU  - Hu, H.A.
+AU  - Tseng, H.-T.
+AU  - Mou, J.
+AU  - Kim, J.
+T2  - Proceedings of the International Conference on Electronic Business (ICEB)
+DA  - 2023///
+PY  - 2023
+VL  - 23
+SP  - 291
+EP  - 302
+UR  - https://www.scopus.com/pages/publications/85181403784?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 5</p>
+ER  - 
+
+TY  - JOUR
+TI  - Exploring the factors, affordances and constraints outlining the implementation of Artificial Intelligence in public sector organizations
+AU  - Maragno, G.
+AU  - Tangi, L.
+AU  - Gastaldi, L.
+AU  - Benedetti, M.
+T2  - International Journal of Information Management
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.ijinfomgt.2023.102686
+VL  - 73
+UR  - https://www.scopus.com/pages/publications/85166981934?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 89</p>
+ER  - 
+

@@ -1,0 +1,278 @@
+TY  - CHAP
+TI  - Innovation Policies and Big Data: Opportunities and Challenges
+AU  - Arrilucea, E
+AU  - Bilbao, MN
+AU  - Herrera, J
+AU  - Del Ser, J
+T2  - PERSPECTIVES FOR DIGITAL SOCIAL INNOVATION TO RESHAPE THE EUROPEAN WELFARE SYSTEMS
+A2  - Davide, D
+A2  - Gaggioli, A
+A2  - Misuraca, G
+AB  - Innovation policies are considered to be one of the main tools to turn innovation into wealth, well-being and competitiveness in territories worldwide. However, given the ever-growing data-centered ecosystem where such policies coexist nowadays there is a founded suspicion that traditional methods for policy analysis, design and evaluation begin to fail, particularly when faster and more effective answers to societal paradigms are requested in a context characterized by sharp technological changes and unprecedented economic, scientific, political and social scenario. This chapter addresses the question whether Big Data analytics can become a tool capable of overcoming the current obstacles and adapt the public policy cycle to the new reality as it seems to be happening in the case of the private sector. We also explore if Big Data analytics can be the definitive tool to develop best policy solutions in a subjective, uncertain and dynamic environment, underpinned by different interests, as well as the degree of maturity for its application. To this end this work explores and exposes the role played to date by data in the design of innovation policies, concluding with a reasoned insight on the practical issues and unsolved research challenges that should be surpassed before empowering innovation policy making processes with Big Data analytics.
+DA  - 2021///
+PY  - 2021
+DO  - 10.3233/STPC13
+VL  - 13
+SP  - 159
+EP  - 181
+LA  - English
+SN  - 1566-7677
+AN  - WOS:001066594200008
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;1<br/>Total Times Cited:&nbsp;&nbsp;1<br/>Cited Reference Count:&nbsp;&nbsp;140</p>
+KW  - Artificial Intelligence
+KW  - Big Data
+KW  - Data Analytics
+KW  - Data Science
+KW  - MANAGEMENT
+KW  - INFORMATION
+KW  - SYSTEMS
+KW  - ANALYTICS
+KW  - TECHNOLOGY
+KW  - SOCIAL MEDIA
+KW  - GOVERNANCE
+KW  - E-GOVERNMENT
+KW  - Innovation Policies
+KW  - REAL OPTIONS
+KW  - SCIENCES
+ER  - 
+
+TY  - JOUR
+TI  - Smart and sustainable logistics of Port cities: A framework for comprehending enabling factors, domains and goals
+AU  - D'Amico, G.
+AU  - Szopik-Depczyńska, K.
+AU  - Dembińska, I.
+AU  - Ioppolo, G.
+T2  - Sustainable Cities and Society
+AB  - Digital technologies integrated into port logistics are becoming increasingly decisive among port cities around the world. This growing importance is due to the need for policymakers, urban managers, port authorities, local administrators, shipping companies, couriers, and so on to develop increasingly digitalized and sustainable logistic processes. Therefore, in a global context characterized by intense datafication and globalization of trade, the data-based approach has become a necessary modus operandi to promote smart and sustainable logistics development. This forward-looking model of port logistics uses technologies such as IoT, sensors, cloud computing platforms, Big Data analytics, Artificial Intelligence (AI), GPS tracking systems, radars, drones, real-time monitoring stations, smart grids, and so on in order to collect, process, monitor and analyse data and information concerning the economic, environmental, social and technological sphere of port cities. In this sense, mobile and fixed platforms help logistics operators to optimize the management of flows (e.g., water, waste, emissions, raw materials, people, monetary investments, etc.) in an efficient and digitized manner. The study proposes a systematic literature review of the most recurring themes concerning smart and sustainable logistics initiatives within port cities in order to develop a multidimensional framework capable of holistically integrating the prevailing enabling factors (Ecosystem, Internal Organization, Data and Security, Policy and Regulation, Finance and Funding, and Digital and Technology), domains (Mobility, Environment, Economy, Telecommunications, Safety and Security, Government, and Community) and goals (Sustainable Development and Digitalization) that characterize smart and sustainable logistical development. To this end, the best practices of several pioneering port cities such as Rotterdam, Hamburg, Singapore, Los Angeles, Amsterdam, etc. implemented in partnerships with technology companies such as Cisco, IBM, Huawei and SAP were also analysed. Therefore, the results of this research show that smart and sustainable logistics initiatives in port cities: (a) have the potential to enhance the efficiency of the economic, environmental, social and technological flows; (b) increase the involvement and awareness of stakeholders such as couriers, shippers, shipping companies, citizens, port authorities, municipalities, security officers, gate and terminal personnel, and so on; and (c) provide a detailed overview of the enabling factors, domains and goals that must be activated by port cities to foster a smart and sustainable logistic transition. © 2021 Elsevier Ltd
+DA  - 2021///
+PY  - 2021
+DO  - 10.1016/j.scs.2021.102801
+VL  - 69
+J2  - Sustainable Cities Soc.
+LA  - English
+PB  - Elsevier Ltd
+SN  - 22106707 (ISSN)
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85104756448&doi=10.1016%2Fj.scs.2021.102801&partnerID=40&md5=02e42df1c2f5a84492a9a9e7de1659db
+DB  - Scopus
+N1  - <p>Export Date: 11 February 2026; Cited By: 139; Correspondence Address: G. D'Amico; University of Messina, Department of Economics, Messina, Via dei Verdi 75, 98122, Italy; email: gaspare.damico@unime.it</p>
+KW  - Data Analytics
+KW  - Smart city
+KW  - policy making
+KW  - Policy makers
+KW  - Sustainable development
+KW  - Monitoring
+KW  - Ships
+KW  - Waste management
+KW  - Economics
+KW  - Real time systems
+KW  - stakeholder
+KW  - Germany
+KW  - Netherlands
+KW  - Aircraft detection
+KW  - Digital technologies
+KW  - Environmental technology
+KW  - United States
+KW  - smart city
+KW  - logistics
+KW  - information and communication technology
+KW  - California
+KW  - Amsterdam [North Holland]
+KW  - digitization
+KW  - Drones
+KW  - freight transport
+KW  - Global context
+KW  - GPS
+KW  - Hamburg [Germany]
+KW  - Hamburg [Hamburg (STT)]
+KW  - Logistics process
+KW  - Los Angeles [California]
+KW  - North Holland
+KW  - port
+KW  - Port authorities
+KW  - Port city
+KW  - Port logistics
+KW  - port operation
+KW  - Ports logistics
+KW  - Rotterdam
+KW  - shipping
+KW  - Shipping companies
+KW  - Singapore [Singapore (NTN)]
+KW  - Singapore [Southeast Asia]
+KW  - Smart logistic
+KW  - Smart logistics
+KW  - South Holland
+KW  - Sustainable logistic
+KW  - Sustainable logistics
+KW  - transportation technology
+KW  - -include
+ER  - 
+
+TY  - CONF
+TI  - PolicyCLOUD: Analytics as a service facilitating efficient data-driven public policy management
+AU  - Kyriazis, D.
+AU  - Biran, O.
+AU  - Bouras, T.
+AU  - Brisch, K.
+AU  - Duzha, A.
+AU  - Del-Hoyo-Alonso, R.
+AU  - Kiourtis, A.
+AU  - Kranas, P.
+AU  - Maglogiannis, I.
+AU  - Manias, G.
+AU  - Meerkamp, M.
+AU  - Moutselos, K.
+AU  - Mavrogiorgou, A.
+AU  - Michael, P.
+AU  - Munné, R.
+AU  - Rocca, G.
+AU  - Nasias, K.
+AU  - Pariente Lobo, T.
+AU  - Rodrigálvarez, V.
+AU  - Sgouros, N.M.
+AU  - Theodosiou, K.
+AU  - Tsanakas, P.
+T2  - IFIP Advances in Information and Communication Technology
+A2  - Maglogiannis, I.
+A2  - Iliadis, L.
+A2  - Pimenidis, E.
+AB  - While several application domains are exploiting the added-value of analytics over various datasets to obtain actionable insights and drive decision making, the public policy management domain has not yet taken advantage of the full potential of the aforementioned analytics and data models. Diverse and heterogeneous datasets are being generated from various sources, which could be utilized across the complete policies lifecycle (i.e. modelling, creation, evaluation and optimization) to realize efficient policy management. To this end, in this paper we present an overall architecture of a cloud-based environment that facilitates data retrieval and analytics, as well as policy modelling, creation and optimization. The environment enables data collection from heterogeneous sources, linking and aggregation, complemented with data cleaning and interoperability techniques in order to make the data ready for use. An innovative approach for analytics as a service is introduced and linked with a policy development toolkit, which is an integrated web-based environment to fulfil the requirements of the public policy ecosystem stakeholders. © IFIP International Federation for Information Processing 2020.
+C3  - IFIP Advances in Information and Communication Technology
+DA  - 2020///
+PY  - 2020
+DO  - 10.1007/978-3-030-49161-1_13
+VL  - 583 IFIP
+SP  - 141
+EP  - 150
+LA  - English
+PB  - Springer
+SN  - 18684238 (ISSN); 9783032007766 (ISBN); 9783031962301 (ISBN); 9783031949234 (ISBN); 9783032095749 (ISBN); 9783031971143 (ISBN); 9783031962387 (ISBN); 9783031965210 (ISBN); 9780387291215 (ISBN); 9783319900223 (ISBN); 9783319162737 (ISBN)
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85086247626&doi=10.1007%2F978-3-030-49161-1_13&partnerID=40&md5=769971e1632a9823a9dad8b033adda90
+DB  - Scopus
+L1  - https://link.springer.com/content/pdf/10.1007%2F978-3-030-49161-1_13.pdf
+N1  - <p>Export Date: 11 February 2026; Cited By: 24; Correspondence Address: D. Kyriazis; University of Piraeus, Piraeus, Greece; email: dimos@unipi.gr; Conference name: 16th IFIP WG 12.5 International Conference on Artificial Intelligence Applications and Innovations, AIAI 2020; Conference location: Neos Marmaras; Conference date: 2020-06-05 through 2020-06-07</p>
+KW  - Artificial intelligence
+KW  - Cloud computing
+KW  - Data analytics as a service
+KW  - Data collection
+KW  - Data retrieval
+KW  - Decision making
+KW  - Digital storage
+KW  - Heterogeneous datasets
+KW  - Heterogeneous sources
+KW  - Innovative approaches
+KW  - Life cycle
+KW  - Policy development
+KW  - Policy management
+KW  - Policy modelling
+KW  - Public policies
+KW  - Public policy
+KW  - Web-based environment
+KW  - -include
+ER  - 
+
+TY  - JOUR
+TI  - An integrated artificial intelligence framework for public management
+AU  - Wirtz, B.W.
+AU  - Müller, W.M.
+T2  - Public Management Review
+AB  - Artificial intelligence (AI) extends the limits of current performance in data processing and analysis many times over. Since this states a great improvement in managing public data, this conceptual study discusses the use of AI in public management structures in connection with their risks and side effects. The exercise of state power and public influence through intelligent machines make ethical and political guidelines essential for their operation, constituting the cornerstones of the AI framework model developed here. The organizational structure and technical specification are additional aspects of the AI that determine design and functionality of the framework model in practical application. © 2018, © 2018 Informa UK Limited, trading as Taylor & Francis Group.
+DA  - 2019///
+PY  - 2019
+DO  - 10.1080/14719037.2018.1549268
+VL  - 21
+IS  - 7
+SP  - 1076
+EP  - 1100
+J2  - Public Manage. Rev.
+LA  - English
+PB  - Taylor and Francis Ltd. michael.wagreich@univie.ac.at
+SN  - 14719037 (ISSN)
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85058102381&doi=10.1080%2F14719037.2018.1549268&partnerID=40&md5=c034c39db5b655f0543a4eab3f3515e8
+DB  - Scopus
+N1  - <p>Export Date: 11 February 2026; Cited By: 202; Correspondence Address: B.W. Wirtz; Chair for Information and Communication Management, German University of Administrative Sciences Speyer, Speyer, Germany; email: ls-wirtz@uni-speyer.de</p>
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;139<br/>Total Times Cited:&nbsp;&nbsp;175<br/>Cited Reference Count:&nbsp;&nbsp;40</p>
+KW  - Artificial intelligence
+KW  - framework
+KW  - public administration
+KW  - conceptual study
+KW  - public business model
+KW  - EXPERT-SYSTEM
+KW  - -include
+ER  - 
+
+TY  - CONF
+TI  - Data-Driven Decision Support Systems in E-Governance: Leveraging AI for Policymaking
+AU  - Arora, A
+AU  - Vats, P
+AU  - Tomer, N
+AU  - Kaur, R
+AU  - Saini, AK
+AU  - Shekhawat, SS
+AU  - Roopak, M
+T2  - ARTIFICIAL INTELLIGENCE: THEORY AND APPLICATIONS, VOL 2, AITA 2023
+A2  - Sharma, H
+A2  - Chakravorty, A
+A2  - Hussain, S
+A2  - Kumari, R
+AB  - Data-driven decision support systems have been used more and more in e-governance as a result of the digital revolution. In order to improve the efficacy and efficiency of policymaking, this research article investigates the integration of artificial intelligence (AI) approaches into e-governance systems. Governments can access enormous volumes of data, and AI algorithms are used to analyze and extract insightful data that enables decision-making based on facts. The article emphasizes the advantages of using AI in the e-governance space while formulating policy. Decision support systems can analyze and understand complicated information by utilizing cutting-edge machine learning and data analytics approaches, revealing trends, patterns, and correlations that would be challenging for human analysts to manually find. As a result, decision-makers in government may make well-informed choices based on impartial research and data. The paper also examines the difficulties and factors to be considered when implementing AI in decision support systems for e-governance. With an emphasis on the significance of responsible AI governance frameworks, ethical issues, including algorithmic bias, transparency, and accountability are addressed. The article also explores the effects of incorporating AI into decision-making processes, including potential sociopolitical effects and the requirement for stakeholder participation and public confidence. The results of this study show how data-driven decision support systems may revolutionize e-governance policies when equipped with AI technology. Governments may enhance their decision-making processes and the outcomes of governance by using the power of big data and sophisticated analytics. This will lead to better public service delivery.
+C3  - GGS Indraprastha University
+DA  - 2024///
+PY  - 2024
+DO  - 10.1007/978-981-99-8479-4_17
+VL  - 844
+SP  - 229
+EP  - 243
+LA  - English
+SN  - 2367-3370
+AN  - WOS:001292963300017
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;3<br/>Total Times Cited:&nbsp;&nbsp;4<br/>Cited Reference Count:&nbsp;&nbsp;56</p>
+KW  - Artificial intelligence
+KW  - E-governance
+KW  - Decision support system
+KW  - Blockchain
+KW  - Data security
+KW  - Policymaking
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - HEALTH
+KW  - INTERNET
+KW  - -include
+ER  - 
+
+TY  - JOUR
+TI  - Big data-driven public health policy making: Potential for the healthcare industry
+AU  - Chao, K
+AU  - Sarker, MNI
+AU  - Ali, I
+AU  - Firdaus, RBR
+AU  - Azman, A
+AU  - Shaed, MM
+T2  - HELIYON
+AB  - The use of healthcare data analytics is anticipated to play a significant role in future public health policy formulation. Therefore, this study examines how big data analytics (BDA) may be methodically incorporated into various phases of the health policy cycle for fact-based and precise health policy decision-making. So, this study explores the potential of BDA for accurate and rapid policy-making processes in the healthcare industry. A systematic review of literature spanning 22 years (from January 2001 to January 2023) has been conducted using the PRISMA approach to develop a conceptual framework. The study introduces the emerging topic of BDA in healthcare policy, goes over the advantages, presents a framework, advances instances from the literature, reveals difficulties and provides recommendations. This study argues that BDA has the ability to transform the conventional policy-making process into data-driven process, which helps to make accurate health policy decision. In addition, this study contends that BDA is applicable to the different stages of health policy cycle, namely policy identification, agenda setting as well as policy formulation, implementation and evaluation. Currently, descriptive, predictive and prescriptive analytics are used for public health policy decisions on data obtained from several common health-related big data sources like electronic health reports, public health records, patient and clinical data, and government and social networking sites. To effectively utilize all of the data, it is necessary to overcome the computational, algorithmic and technological obstacles that define today's extremely heterogeneous data landscape, as well as a variety of legal, normative, governance and policy limitations. Big data can only fulfill its full potential if data are made available and shared. This enables public health institutions and policymakers to evaluate the impact and risk of policy changes at the population level.
+DA  - 2023/09//undefined
+PY  - 2023
+DO  - 10.1016/j.heliyon.2023.e19681
+VL  - 9
+IS  - 9
+LA  - English
+SN  - 2405-8440
+AN  - WOS:001076753500001
+L1  - https://www.cell.com/heliyon/pdf/S2405-8440(23)06889-5.pdf
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;21<br/>Total Times Cited:&nbsp;&nbsp;25<br/>Cited Reference Count:&nbsp;&nbsp;111</p>
+KW  - Big data analytics
+KW  - Public health policies
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - CHALLENGES
+KW  - DECISION-MAKING
+KW  - INNOVATION
+KW  - DATA ANALYTICS
+KW  - Data-driven policy
+KW  - DRUG DEVELOPMENT
+KW  - Health communication
+KW  - INFORMATION
+KW  - OPPORTUNITIES
+KW  - Policy process
+KW  - STRATEGY
+KW  - SYSTEM
+KW  - -include
+ER  - 
+

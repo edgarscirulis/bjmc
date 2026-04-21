@@ -1,0 +1,225 @@
+﻿TY  - JOUR
+AU  - Wirtz, Bernd W.
+AU  - Weyerer, Jan C.
+AU  - Kehl, Ines
+TI  - Governance of artificial intelligence: A risk and guideline-based integrative framework
+T2  - GOVERNMENT INFORMATION QUARTERLY
+M3  - Article
+AB  - This study addresses the growing challenge of governing artificial intelligence (AI) arising from the risks that it increasingly poses to the public sector and society. Based on an in-depth literature analysis, we first identify AI risks and guidelines and classify them into six categories, including technological, data, and analytical risks and guidelines, informational and communicational risks and guidelines, economic risks and guidelines, social risks and guidelines, ethical risks and guidelines, as well as legal and regulatory risks and guidelines. These risks and guidelines are then elaborated and transferred into a four-layered conceptual framework for AI governance. The framework interrelates AI risks and AI guidelines by means of a risk management and guidance process, resulting in an AI governance layer depicting the process for implementation of customised risk mitigation guidelines. The framework constitutes a comprehensive reference point for developing and implementing AI governance strategies and measures in the public sector.
+PU  - ELSEVIER INC
+PI  - SAN DIEGO
+PA  - 525 B STREET, STE 1900, SAN DIEGO, CA 92101-4495 USA
+SN  - 0740-624X
+SN  - 1872-9517
+DA  - 2022 OCT
+PY  - 2022
+VL  - 39
+IS  - 4
+C7  - 101685
+DO  - 10.1016/j.giq.2022.101685
+AN  - WOS:000888846500008
+C6  - SEP 2022
+Y2  - 2022-12-22
+ER  -
+
+TY  - JOUR
+AU  - Hassan, Shafiqul
+AU  - Dhali, Mohsin
+AU  - Zaman, Fazluz
+AU  - Tanveer, Muhammad
+TI  - Big data and predictive analytics in healthcare in Bangladesh: regulatory challenges
+T2  - HELIYON
+M3  - Article
+AB  - Big data analytics and artificial intelligence are revolutionizing the global healthcare industry. As the world accumulates unfathomable volumes of data and health technology grows more and more critical to the advancement of medicine, policymakers and regulators are faced with tough challenges around data security and data privacy. This paper reviews existing regulatory frameworks for artificial intelligence-based medical devices and health data privacy in Bangladesh. The study is legal research employing a comparative approach where data is collected from primary and secondary legal materials and filtered based on policies relating to medical data privacy and medical device regulation of Bangladesh. Such policies are then compared with benchmark policies of the European Union and the USA to test the adequacy of the present regulatory framework of Bangladesh and identify the gaps in the current regulation. The study highlights the gaps in policy and regulation in Bangladesh that are hampering the widespread adoption of big data analytics and artificial intelligence in the industry. Despite the vast benefits that big data would bring to Bangladesh's healthcare industry, it lacks the proper data governance and legal framework necessary to gain consumer trust and move forward. Policymakers and regulators must work collaboratively with clinicians, patients and industry to adopt a new regulatory framework that harnesses the potential of big data but ensures adequate privacy and security of personal data. The article opens valuable insight to regulators, academicians, researchers and legal practitioners regarding the present regulatory loopholes in Bangladesh involving exploiting the promise of big data in the medical field. The study concludes with the recommendation for future research into the area of privacy as it relates to artificial intelligence-based medical devices should consult the patients' perspective by employing quantitative analysis research methodology.
+PU  - ELSEVIER SCI LTD
+PI  - OXFORD
+PA  - THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, OXON, ENGLAND
+SN  - 2405-8440
+DA  - 2021 JUN
+PY  - 2021
+VL  - 7
+IS  - 6
+C7  - e07179
+DO  - 10.1016/j.heliyon.2021.e07179
+AN  - WOS:000674482300039
+C6  - JUN 2021
+Y2  - 2021-07-29
+ER  -
+
+TY  - JOUR
+AU  - Janssen, Marijn
+AU  - Brous, Paul
+AU  - Estevez, Elsa
+AU  - Barbosa, Luis S.
+AU  - Janowski, Tomasz
+TI  - Data governance: Organizing data for trustworthy Artificial Intelligence
+T2  - GOVERNMENT INFORMATION QUARTERLY
+M3  - Article
+AB  - The rise of Big, Open and Linked Data (BOLD) enables Big Data Algorithmic Systems (BDAS) which are often based on machine learning, neural networks and other forms of Artificial Intelligence (AI). As such systems are increasingly requested to make decisions that are consequential to individuals, communities and society at large, their failures cannot be tolerated, and they are subject to stringent regulatory and ethical requirements. However, they all rely on data which is not only big, open and linked but varied, dynamic and streamed at high speeds in real-time. Managing such data is challenging. To overcome such challenges and utilize opportunities for BDAS, organizations are increasingly developing advanced data governance capabilities. This paper reviews challenges and approaches to data governance for such systems, and proposes a framework for data governance for trustworthy BDAS. The framework promotes the stewardship of data, processes and algorithms, the controlled opening of data and algorithms to enable external scrutiny, trusted information sharing within and between organizations, risk-based governance, system-level controls, and data control through shared ownership and self-sovereign identities. The framework is based on 13 design principles and is proposed incrementally, for a single organization and multiple networked organizations.
+PU  - ELSEVIER INC
+PI  - SAN DIEGO
+PA  - 525 B STREET, STE 1900, SAN DIEGO, CA 92101-4495 USA
+SN  - 0740-624X
+SN  - 1872-9517
+DA  - 2020 JUL
+PY  - 2020
+VL  - 37
+IS  - 3
+C7  - 101493
+DO  - 10.1016/j.giq.2020.101493
+AN  - WOS:000563543200002
+Y2  - 2020-07-01
+ER  -
+
+TY  - JOUR
+AU  - Ho, Calvin W. L.
+AU  - Ali, Joseph
+AU  - Caals, Karel
+TI  - Ensuring trustworthy use of artificial intelligence and big data analytics in health insurance
+T2  - BULLETIN OF THE WORLD HEALTH ORGANIZATION
+M3  - Article
+AB  - Technological advances in big data (large amounts of highly varied data from many different sources that may be processed rapidly), data sciences and artificial intelligence can improve health-system functions and promote personalized care and public good. However, these technologies will not replace the fundamental components of the health system, such as ethical leadership and governance, or avoid the need for a robust ethical and regulatory environment. In this paper, we discuss what a robust ethical and regulatory environment might look like for big data analytics in health insurance, and describe examples of safeguards and participatory mechanisms that should be established. First, a clear and effective data governance framework is critical. Legal standards need to be enacted and insurers should be encouraged and given incentives to adopt a human-centred approach in the design and use of big data analytics and artificial intelligence. Second, a clear and accountable process is necessary to explain what information can be used and how it can be used. Third, people whose data may be used should be empowered through their active involvement in determining how their personal data may be managed and governed. Fourth, insurers and governance bodies, including regulators and policy-makers, need to work together to ensure that the big data analytics based on artificial intelligence that are developed are transparent and accurate. Unless an enabling ethical environment is in place, the use of such analytics will likely contribute to the proliferation of unconnected data systems, worsen existing inequalities, and erode trustworthiness and trust.
+PU  - WORLD HEALTH ORGANIZATION
+PI  - GENEVA 27
+PA  - MARKETING AND DISSEMINATION, CH-1211 GENEVA 27, SWITZERLAND
+SN  - 0042-9686
+SN  - 1564-0604
+DA  - 2020 APR
+PY  - 2020
+VL  - 98
+IS  - 4
+SP  - 263
+EP  - 269
+DO  - 10.2471/BLT.19.234732
+AN  - WOS:000523183600020
+Y2  - 2020-04-14
+ER  -
+
+TY  - JOUR
+AU  - Sun, Tara Qian
+AU  - Medaglia, Rony
+TI  - Mapping the challenges of Artificial Intelligence in the public sector: Evidence from public healthcare
+T2  - GOVERNMENT INFORMATION QUARTERLY
+M3  - Article
+AB  - The nascent adoption of Artificial Intelligence (AI) in the public sector is being assessed in contradictory ways. But while there is increasing speculation about both its dangers and its benefits, there is very little empirical research to substantiate them. This study aims at mapping the challenges in the adoption of AI in the public sector as perceived by key stakeholders. Drawing on the theoretical lens of framing, we analyse a case of adoption of the AI system IBM Watson in public healthcare in China, to map how three groups of stakeholders (government policy-makers, hospital managers/doctors, and Information Technology (IT) firm managers) perceive the challenges of AI adoption in the public sector. Findings show that different stakeholders have diverse, and sometimes contradictory, framings of the challenges. We contribute to research by providing an empirical basis to claims of AI challenges in the public sector, and to practice by providing four sets of guidelines for the governance of AI adoption in the public sector.
+PU  - ELSEVIER INC
+PI  - SAN DIEGO
+PA  - 525 B STREET, STE 1900, SAN DIEGO, CA 92101-4495 USA
+SN  - 0740-624X
+SN  - 1872-9517
+DA  - 2019 APR
+PY  - 2019
+VL  - 36
+IS  - 2
+SP  - 368
+EP  - 383
+DO  - 10.1016/j.giq.2018.09.008
+AN  - WOS:000467194300017
+Y2  - 2019-05-27
+ER  -
+
+TY  - JOUR
+AU  - Casares, Alexandre Perez
+TI  - The brain of the future and the viability of democratic governance: The role of artificial intelligence, cognitive machines, and viable systems
+T2  - FUTURES
+M3  - Article
+AB  - At a time when smartphones, smart-homes, smart-cities, wearables, factories, etc., are becoming increasingly omnipresent, shall we also expect technological progress in artificial intelligence (AI) to result in the emergence of smart-governments and nations? The field of AI, and more broadly the development of artificial cognitive machines, is making breathtaking advances. A significant increase in computing power is enabling the rapid adoption of a new paradigm of AI, whereby cognitive machines are no longer programmed line by line, instruction by instruction, but instead are now capable of learning autonomously, thereby continuously developing themselves. The new paradigm is unleashing extraordinary progress in a wide range of applications, from healthcare to transportation and even the justice system; at the same time, these new forms of intelligence are making decisions in complex ways that escape the limits of human comprehension.The technological transformation driven by artificial cognitive machines is already beginning to have far reaching consequences, some unintended, at a scale and pace which exceeds even that of the first and second industrial revolutions. This paper aims to discuss these implications, both with an ontological and epistemological perspective, to assess the potential challenges for the systemic viability of democratic societies: a fundamental change in the nature of economic wealth creation, which could raise significant social tensions, combined with the paradoxical reduction in the effectiveness of human communication. It then explores the potential role of artificial cognitive machines to address its own challenges, introducing the idea of a future brain for public governance, understanding brain as an emergent property resulting from the interaction of human agents and AI systems created to address the priorities of social organizations.
+PU  - ELSEVIER SCI LTD
+PI  - London
+PA  - 125 London Wall, London, ENGLAND
+SN  - 0016-3287
+SN  - 1873-6378
+DA  - 2018 OCT
+PY  - 2018
+VL  - 103
+SP  - 5
+EP  - 16
+DO  - 10.1016/j.futures.2018.05.002
+AN  - WOS:000447481900002
+Y2  - 2018-12-28
+ER  -
+
+TY  - JOUR
+AU  - Butterworth, Michael
+TI  - The ICO and artificial intelligence: The role of fairness in the GDPR framework
+T2  - COMPUTER LAW & SECURITY REVIEW
+M3  - Article
+AB  - The year 2017 has seen many EU and UK legislative initiatives and proposals to consider and address the impact of artificial intelligence on society, covering questions of liability, legal personality and other ethical and legal issues, including in the context of data processing, In March 2017, the Information Commissioner's Office (UK) updated its big data guidance to address the development of artificial intelligence and machine learning, and to provide (GDPR), which will apply from 25 May 2018.This paper situates the ICO's guidance in the context of wider legal and ethical considerations and provides a critique of the position adopted by the ICO. On the ICO's analysis, the key challenge for artificial intelligence processing personal data is in establishing that such processing is fair. This shift reflects the potential for artificial intelligence to have negative social consequences (whether intended or unintended) that are not otherwise addressed by the GDPR. The question of 'fairness' is an important one, to address the imbalance between big data organisations and individual data subjects, with a number of ethical and social impacts that need to be evaluated. (C) 2018 Michael Butterworth. Published by Elsevier Ltd. All rights reserved.
+PU  - ELSEVIER ADVANCED TECHNOLOGY
+PI  - OXFORD
+PA  - OXFORD FULFILLMENT CENTRE THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, OXON, ENGLAND
+SN  - 2212-473X
+SN  - 2212-4748
+DA  - 2018 APR
+PY  - 2018
+VL  - 34
+IS  - 2
+SP  - 257
+EP  - 268
+DO  - 10.1016/j.clsr.2018.01.004
+AN  - WOS:000430903700007
+Y2  - 2018-12-28
+ER  -
+
+TY  - JOUR
+AU  - Cerka, Paulius
+AU  - Grigiene, Jurgita
+AU  - Sirbikyte, Gintare
+TI  - Is it possible to grant legal personality to artificial intelligence software systems?
+T2  - COMPUTER LAW & SECURITY REVIEW
+M3  - Article
+AB  - The purpose of this paper is to determine whether Systems of Artificial Intelligence (SAI) can be deemed subjects of law. This aim is formulated according to the technical capabilities integrated in SAI and the SAT's ability to interact independently with other legal subjects. SAI features, such as direct connection with intellectual skills, the ability to understand, learn and make autonomous decisions may cause situations where autonomous systems based on Al will make decisions which will be in the best interests of individuals, even though conflicting with the user's own will.To consider the possibility of SAI being recognized as possessing legal personality, we analyse the concept and features of SAI and define its operating principles. We give hypothetical examples to demonstrate the necessity of SAls being recognized as such. The paper undertakes legal personality analysis of SAI performed: (i) using the philosophical and legal concepts of a subject (person); (ii) discussing artificial (unnatural subjects of law) as an alternative to the recognition of legal personality of SAI; (iii) using elements of legal personality set for natural and legal persons.The analysis leads to the conclusion that the scope of SAI rights and obligations will not necessarily be the same as the scope of rights and obligations of other subjects of law. Thus, SAI could only have rights and obligations that are strictly defined by legislators. This conclusion suggests that the result of this paper may be its use in further research defining the scope of SAI rights and obligations. (C) 2017 Paulius Cerka, Jurgita Grigiene, & Gintare Sirbikyte. Published by Elsevier Ltd. All rights reserved.
+PU  - ELSEVIER ADVANCED TECHNOLOGY
+PI  - OXFORD
+PA  - OXFORD FULFILLMENT CENTRE THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, OXON, ENGLAND
+SN  - 2212-473X
+SN  - 2212-4748
+DA  - 2017 OCT
+PY  - 2017
+VL  - 33
+IS  - 5
+SP  - 685
+EP  - 699
+DO  - 10.1016/j.clsr.2017.03.022
+AN  - WOS:000413175800010
+Y2  - 2017-11-19
+ER  -
+
+TY  - JOUR
+AU  - Li, Xiuquan
+AU  - Jiang, Hongling
+TI  - Artificial Intelligence Technology and Engineering Applications
+T2  - APPLIED COMPUTATIONAL ELECTROMAGNETICS SOCIETY JOURNAL
+M3  - Article
+AB  - There has been sixty-year development of the artificial intelligence (Al) and the maturation of Al techniques is now leading to extensive applications and industrialization. In this paper, authors review the connotation and evolution of Al techniques and engineering applications. A four-layer framework of the Al technology system is summarized in this paper to help readers understand Al family. Engineering applications of Al techniques have made remarkable progress in the recent years, for instance, applications in fault diagnosis, medical engineering, petroleum industry and aerospace industry. By introducing the state-of-the-art of Al technologies, it can help the researchers in both engineering and science fields get ideas on how to apply Al techniques to solve application-related problems in their own research areas.
+PU  - RIVER PUBLISHERS
+PI  - GISTRUP
+PA  - ALSBJERGVEJ 10, GISTRUP, 9260, DENMARK
+SN  - 1054-4887
+SN  - 1943-5711
+DA  - 2017 MAY
+PY  - 2017
+VL  - 32
+IS  - 5
+SP  - 381
+EP  - 388
+AN  - WOS:000401737000002
+Y2  - 2017-05-01
+ER  -
+
+TY  - JOUR
+AU  - Thierer, Adam D.
+AU  - Castillo, Andrea
+AU  - Russell, Raymond
+TI  - Artificial Intelligence and Public Policy
+T2  - SSRN Electronic Journal
+M3  - Article
+PU  - Elsevier BV
+SN  - 1556-5068
+DA  - 2017 
+PY  - 2017
+DO  - 10.2139/ssrn.3021135
+AN  - RC:139326923_S24
+Y2  - 2025-07-10
+ER  -
+

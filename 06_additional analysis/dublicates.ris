@@ -1,0 +1,362 @@
+TY  - JOUR
+TI  - Governance of artificial intelligence: A risk and guideline-based integrative framework
+AU  - Wirtz, Bernd W.
+AU  - Weyerer, Jan C.
+AU  - Kehl, Ines
+T2  - GOVERNMENT INFORMATION QUARTERLY
+AB  - This study addresses the growing challenge of governing artificial intelligence (AI) arising from the risks that it increasingly poses to the public sector and society. Based on an in-depth literature analysis, we first identify AI risks and guidelines and classify them into six categories, including technological, data, and analytical risks and guidelines, informational and communicational risks and guidelines, economic risks and guidelines, social risks and guidelines, ethical risks and guidelines, as well as legal and regulatory risks and guidelines. These risks and guidelines are then elaborated and transferred into a four-layered conceptual framework for AI governance. The framework interrelates AI risks and AI guidelines by means of a risk management and guidance process, resulting in an AI governance layer depicting the process for implementation of customised risk mitigation guidelines. The framework constitutes a comprehensive reference point for developing and implementing AI governance strategies and measures in the public sector.
+DA  - 2022/10//undefined
+PY  - 2022
+DO  - 10.1016/j.giq.2022.101685
+VL  - 39
+IS  - 4
+SN  - 0740-624X
+AN  - WOS:000888846500008
+Y2  - 2022/12/22/
+ER  - 
+
+TY  - JOUR
+TI  - Data governance: Organizing data for trustworthy Artificial Intelligence
+AU  - Janssen, Marijn
+AU  - Brous, Paul
+AU  - Estevez, Elsa
+AU  - Barbosa, Luis S.
+AU  - Janowski, Tomasz
+T2  - GOVERNMENT INFORMATION QUARTERLY
+AB  - The rise of Big, Open and Linked Data (BOLD) enables Big Data Algorithmic Systems (BDAS) which are often based on machine learning, neural networks and other forms of Artificial Intelligence (AI). As such systems are increasingly requested to make decisions that are consequential to individuals, communities and society at large, their failures cannot be tolerated, and they are subject to stringent regulatory and ethical requirements. However, they all rely on data which is not only big, open and linked but varied, dynamic and streamed at high speeds in real-time. Managing such data is challenging. To overcome such challenges and utilize opportunities for BDAS, organizations are increasingly developing advanced data governance capabilities. This paper reviews challenges and approaches to data governance for such systems, and proposes a framework for data governance for trustworthy BDAS. The framework promotes the stewardship of data, processes and algorithms, the controlled opening of data and algorithms to enable external scrutiny, trusted information sharing within and between organizations, risk-based governance, system-level controls, and data control through shared ownership and self-sovereign identities. The framework is based on 13 design principles and is proposed incrementally, for a single organization and multiple networked organizations.
+DA  - 2020/07//undefined
+PY  - 2020
+DO  - 10.1016/j.giq.2020.101493
+VL  - 37
+IS  - 3
+SN  - 0740-624X
+AN  - WOS:000563543200002
+Y2  - 2020/07/01/
+ER  - 
+
+TY  - JOUR
+TI  - Mapping the challenges of Artificial Intelligence in the public sector: Evidence from public healthcare
+AU  - Sun, Tara Qian
+AU  - Medaglia, Rony
+T2  - GOVERNMENT INFORMATION QUARTERLY
+AB  - The nascent adoption of Artificial Intelligence (AI) in the public sector is being assessed in contradictory ways. But while there is increasing speculation about both its dangers and its benefits, there is very little empirical research to substantiate them. This study aims at mapping the challenges in the adoption of AI in the public sector as perceived by key stakeholders. Drawing on the theoretical lens of framing, we analyse a case of adoption of the AI system IBM Watson in public healthcare in China, to map how three groups of stakeholders (government policy-makers, hospital managers/doctors, and Information Technology (IT) firm managers) perceive the challenges of AI adoption in the public sector. Findings show that different stakeholders have diverse, and sometimes contradictory, framings of the challenges. We contribute to research by providing an empirical basis to claims of AI challenges in the public sector, and to practice by providing four sets of guidelines for the governance of AI adoption in the public sector.
+DA  - 2019/04//undefined
+PY  - 2019
+DO  - 10.1016/j.giq.2018.09.008
+VL  - 36
+IS  - 2
+SP  - 368
+EP  - 383
+SN  - 0740-624X
+AN  - WOS:000467194300017
+Y2  - 2019/05/27/
+ER  - 
+
+TY  - JOUR
+TI  - The brain of the future and the viability of democratic governance: The role of artificial intelligence, cognitive machines, and viable systems
+AU  - Casares, Alexandre Perez
+T2  - FUTURES
+AB  - At a time when smartphones, smart-homes, smart-cities, wearables, factories, etc., are becoming increasingly omnipresent, shall we also expect technological progress in artificial intelligence (AI) to result in the emergence of smart-governments and nations? The field of AI, and more broadly the development of artificial cognitive machines, is making breathtaking advances. A significant increase in computing power is enabling the rapid adoption of a new paradigm of AI, whereby cognitive machines are no longer programmed line by line, instruction by instruction, but instead are now capable of learning autonomously, thereby continuously developing themselves. The new paradigm is unleashing extraordinary progress in a wide range of applications, from healthcare to transportation and even the justice system; at the same time, these new forms of intelligence are making decisions in complex ways that escape the limits of human comprehension.The technological transformation driven by artificial cognitive machines is already beginning to have far reaching consequences, some unintended, at a scale and pace which exceeds even that of the first and second industrial revolutions. This paper aims to discuss these implications, both with an ontological and epistemological perspective, to assess the potential challenges for the systemic viability of democratic societies: a fundamental change in the nature of economic wealth creation, which could raise significant social tensions, combined with the paradoxical reduction in the effectiveness of human communication. It then explores the potential role of artificial cognitive machines to address its own challenges, introducing the idea of a future brain for public governance, understanding brain as an emergent property resulting from the interaction of human agents and AI systems created to address the priorities of social organizations.
+DA  - 2018/10//undefined
+PY  - 2018
+DO  - 10.1016/j.futures.2018.05.002
+VL  - 103
+SP  - 5
+EP  - 16
+SN  - 0016-3287
+AN  - WOS:000447481900002
+Y2  - 2018/12/28/
+ER  - 
+
+TY  - JOUR
+TI  - The ICO and artificial intelligence: The role of fairness in the GDPR framework
+AU  - Butterworth, Michael
+T2  - COMPUTER LAW & SECURITY REVIEW
+AB  - The year 2017 has seen many EU and UK legislative initiatives and proposals to consider and address the impact of artificial intelligence on society, covering questions of liability, legal personality and other ethical and legal issues, including in the context of data processing, In March 2017, the Information Commissioner's Office (UK) updated its big data guidance to address the development of artificial intelligence and machine learning, and to provide (GDPR), which will apply from 25 May 2018.This paper situates the ICO's guidance in the context of wider legal and ethical considerations and provides a critique of the position adopted by the ICO. On the ICO's analysis, the key challenge for artificial intelligence processing personal data is in establishing that such processing is fair. This shift reflects the potential for artificial intelligence to have negative social consequences (whether intended or unintended) that are not otherwise addressed by the GDPR. The question of 'fairness' is an important one, to address the imbalance between big data organisations and individual data subjects, with a number of ethical and social impacts that need to be evaluated. (C) 2018 Michael Butterworth. Published by Elsevier Ltd. All rights reserved.
+DA  - 2018/04//undefined
+PY  - 2018
+DO  - 10.1016/j.clsr.2018.01.004
+VL  - 34
+IS  - 2
+SP  - 257
+EP  - 268
+SN  - 2212-473X
+AN  - WOS:000430903700007
+Y2  - 2018/12/28/
+ER  - 
+
+TY  - JOUR
+TI  - Is it possible to grant legal personality to artificial intelligence software systems?
+AU  - Cerka, Paulius
+AU  - Grigiene, Jurgita
+AU  - Sirbikyte, Gintare
+T2  - COMPUTER LAW & SECURITY REVIEW
+AB  - The purpose of this paper is to determine whether Systems of Artificial Intelligence (SAI) can be deemed subjects of law. This aim is formulated according to the technical capabilities integrated in SAI and the SAT's ability to interact independently with other legal subjects. SAI features, such as direct connection with intellectual skills, the ability to understand, learn and make autonomous decisions may cause situations where autonomous systems based on Al will make decisions which will be in the best interests of individuals, even though conflicting with the user's own will.To consider the possibility of SAI being recognized as possessing legal personality, we analyse the concept and features of SAI and define its operating principles. We give hypothetical examples to demonstrate the necessity of SAls being recognized as such. The paper undertakes legal personality analysis of SAI performed: (i) using the philosophical and legal concepts of a subject (person); (ii) discussing artificial (unnatural subjects of law) as an alternative to the recognition of legal personality of SAI; (iii) using elements of legal personality set for natural and legal persons.The analysis leads to the conclusion that the scope of SAI rights and obligations will not necessarily be the same as the scope of rights and obligations of other subjects of law. Thus, SAI could only have rights and obligations that are strictly defined by legislators. This conclusion suggests that the result of this paper may be its use in further research defining the scope of SAI rights and obligations. (C) 2017 Paulius Cerka, Jurgita Grigiene, & Gintare Sirbikyte. Published by Elsevier Ltd. All rights reserved.
+DA  - 2017/10//undefined
+PY  - 2017
+DO  - 10.1016/j.clsr.2017.03.022
+VL  - 33
+IS  - 5
+SP  - 685
+EP  - 699
+SN  - 2212-473X
+AN  - WOS:000413175800010
+Y2  - 2017/11/19/
+ER  - 
+
+TY  - JOUR
+TI  - AI in Public Decision-Making: A Philosophical and Practical Framework for Assessing and Weighing Harm and Benefit
+AU  - Licht, KD
+AU  - Folland, A
+T2  - PUBLIC ADMINISTRATION
+AB  - Artificial intelligence (AI) is increasingly used in public decision-making; yet existing governance tools often lack clear definitions of harm and benefit, practical methods for weighing competing values, and guidance for resolving value conflicts. This paper presents a five-step framework that integrates moral philosophy, trustworthy AI principles, and procedural justice into a coherent decision process for public administrators. The framework operationalizes harm and benefit through multidimensional well-being measures, applies normative principles such as harm-benefit asymmetry, incorporates technical assessment criteria, and offers structured methods for resolving both derivative and fundamental value conflicts. A worked example, based on the Dutch childcare benefits scandal, illustrates its application under real-world constraints. Comparative analysis positions the framework alongside established tools, highlighting its added value in combining normative reasoning with procedural legitimacy. The paper also discusses implementation challenges, including cognitive biases, institutional inertia, and political trade-offs, and suggests empirical approaches for validation. By linking philosophical depth with practical usability, the framework supports transparent, context-sensitive governance of AI in the public sector.
+DA  - 2025/10/05/
+PY  - 2025
+DO  - 10.1111/padm.70029
+LA  - English
+SN  - 0033-3298
+AN  - WOS:001586494700001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;2<br/>Total Times Cited:&nbsp;&nbsp;2<br/>Cited Reference Count:&nbsp;&nbsp;72</p>
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - NONDETERMINACY
+ER  - 
+
+TY  - JOUR
+TI  - Assessing the value of artificial intelligence (AI) in governmental public procurement
+AU  - Andersson, PE
+AU  - Arbin, K
+AU  - Rosenqvist, C
+T2  - JOURNAL OF PUBLIC PROCUREMENT
+AB  - PurposeThe main purpose of this study is to enhance knowledge regarding the early stages of planning for and adopting artificial intelligence (AI) in governmental public procurement. While there are numerous studies on AI and procurement in private companies, there is limited information on AI and public procurement.Design/methodology/approachThe empirical data consists of information obtained from 18 semi-structured interviews with procurement managers and individuals involved in the development of procurement at governmental agencies. Additionally, a workshop was conducted with the respondents to discuss and validate the study's findings.FindingsFindings indicate a generally low level of AI maturity in previous research and within the investigated governmental agencies. The perceived benefits of AI primarily revolve around improved operational capabilities, potential for certain process efficiencies and the ability to enhance monitoring through AI. Various challenges related to organizational, process, technological and data management were highlighted. Findings also indicate that perceived benefits and value created by AI can be viewed from a short-term perspective to a long-term perspective.Social implicationsThe study provides insights into societal values that can be achieved using AI in public procurement.Originality/valueThis study provides a new perspective on AI in public procurement by focusing on governmental agencies. It explores the perceived benefits, interests and challenges associated with AI implementation in public procurement. Furthermore, this study discusses the potential outcomes of incorporating AI in public procurement and the impact it may have on the values created by the public service, both short- and long term.
+DA  - 2025/02/11/
+PY  - 2025
+DO  - 10.1108/JOPP-05-2024-0057
+VL  - 25
+IS  - 1
+SP  - 120
+EP  - 139
+LA  - English
+SN  - 1535-0118
+AN  - WOS:001401804900001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;8<br/>Total Times Cited:&nbsp;&nbsp;10<br/>Cited Reference Count:&nbsp;&nbsp;41</p>
+KW  - Digital
+KW  - Information and communications technology
+KW  - Procurement
+KW  - Public sector
+KW  - Value
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and big data-driven evaluation research and practices: A systematic literature review
+AU  - Bouyousfi, SE
+AU  - Ouedraogo, M
+T2  - EVALUATION
+AB  - The widespread adoption of digitalization and artificial intelligence, alongside the abundance of big data, has significantly transformed societies. Recently, there has been an increasing interest in leveraging big data and artificial intelligence to capture and analyze social transformative change in evaluation. However, there is no consensus on the ethical and appropriate use of these tools in evaluation. This article used a systematic literature review to provide an overview of using big data and artificial intelligence for evaluation purposes, identifying challenges faced. Unresolved issues encompass ethical, methodological, and ownership concerns. The study suggests ways to address these challenges and advocates for united efforts to mix big data and artificial intelligence with traditional approaches. To achieve this, it emphasizes the necessity of leveraging interconnected data platforms, mitigating ethical risks, and enhancing evaluators' competencies in computer and data science, which is essential for the integration of big data and artificial intelligence in the evaluation field.
+DA  - 2025/07//undefined
+PY  - 2025
+DO  - 10.1177/13563890241289937
+VL  - 31
+IS  - 3
+SP  - 303
+EP  - 330
+LA  - English
+SN  - 1356-3890
+AN  - WOS:001368459600001
+N1  - <p>Times Cited in Web of Science Core Collection:&nbsp;&nbsp;5<br/>Total Times Cited:&nbsp;&nbsp;6<br/>Cited Reference Count:&nbsp;&nbsp;128</p>
+KW  - AI
+KW  - artificial intelligence
+KW  - big data
+KW  - CHALLENGES
+KW  - digitalization
+KW  - ethics
+KW  - ETHICS
+KW  - evaluation
+KW  - FRAMEWORK
+KW  - TRANSPARENCY
+KW  - TRENDS
+ER  - 
+
+TY  - JOUR
+TI  - The future of learning or the future of dividing? Exploring the impact of general artificial intelligence on higher education
+AU  - Wong, W.
+AU  - Aristidou, A.
+AU  - Scheuermann, K.
+T2  - Data and Policy
+DA  - 2025///
+PY  - 2025
+DO  - 10.1017/dap.2025.10011
+VL  - 7
+UR  - https://www.scopus.com/pages/publications/105009065265?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 2</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence for Financial Accountability and Governance in the Public Sector: Strategic Opportunities and Challenges
+AU  - Aldemir, C.
+AU  - Uçma Uysal, T.
+T2  - Administrative Sciences
+DA  - 2025///
+PY  - 2025
+DO  - 10.3390/admsci15020058
+VL  - 15
+IS  - 2
+UR  - https://www.scopus.com/pages/publications/85219150971?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 10</p>
+ER  - 
+
+TY  - JOUR
+TI  - Are Artificial Intelligence and Circular Economy Activities ‘Run-of-the-Mill’ in Integrated Reporting?
+AU  - Nazir, S.
+AU  - Doni, F.
+AU  - Capocchi, A.
+AU  - Sarfraz, A.
+T2  - Business Strategy and the Environment
+DA  - 2025///
+PY  - 2025
+DO  - 10.1002/bse.4351
+VL  - 34
+IS  - 6
+SP  - 7897
+EP  - 7924
+UR  - https://www.scopus.com/pages/publications/105007198076?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Examining the critical success factors influencing the diffusion of AI in tax administration in Botswana
+AU  - Munjeyi, E.
+AU  - Schutte, D.
+T2  - Cogent Social Sciences
+DA  - 2024///
+PY  - 2024
+DO  - 10.1080/23311886.2024.2419537
+VL  - 10
+IS  - 1
+UR  - https://www.scopus.com/pages/publications/85209581449?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 9</p>
+ER  - 
+
+TY  - JOUR
+TI  - AI for Persuasion? How Policy Endorsement From Large Language Models Increases Citizens' Compliance Willingness in China
+AU  - Xiang, M.
+AU  - Xia, S.
+T2  - Policy Studies Journal
+DA  - 2025///
+PY  - 2025
+DO  - 10.1111/psj.70086
+UR  - https://www.scopus.com/pages/publications/105020868821?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - Exploration and prioritization of crucial factors of artificial intelligence adoption in credit risk scoring: using the fuzzy analytical hierarchical process
+AU  - Malik, S.
+AU  - Garg, M.
+AU  - Thomas, A.
+AU  - Cillo, V.
+AU  - Del Giudice, M.
+T2  - Business Process Management Journal
+DA  - 2025///
+PY  - 2025
+DO  - 10.1108/BPMJ-09-2024-0886
+VL  - 31
+IS  - 5
+SP  - 1703
+EP  - 1735
+UR  - https://www.scopus.com/pages/publications/105007039852?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 2</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence (AI) for good? Enabling organizational change towards sustainability
+AU  - Schwaeke, J.
+AU  - Gerlich, C.
+AU  - Nguyen, H.L.
+AU  - Kanbach, D.K.
+AU  - Gast, J.
+T2  - Review of Managerial Science
+DA  - 2025///
+PY  - 2025
+DO  - 10.1007/s11846-025-00840-x
+VL  - 19
+IS  - 10
+SP  - 3013
+EP  - 3038
+UR  - https://www.scopus.com/pages/publications/85217212230?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 44</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence and business models in the sustainable development goals perspective: A systematic literature review
+AU  - Di Vaio, A.
+AU  - Palladino, R.
+AU  - Hassan, R.
+AU  - Escobar, O.
+T2  - Journal of Business Research
+DA  - 2020///
+PY  - 2020
+DO  - 10.1016/j.jbusres.2020.08.019
+VL  - 121
+SP  - 283
+EP  - 314
+UR  - https://www.scopus.com/pages/publications/85090582835?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 934</p>
+ER  - 
+
+TY  - JOUR
+TI  - Mapping the Adoption of Disruptive Technologies in Public Administration: A Bibliometric Analysis and Review of Practical Applications
+AU  - Babšek, M.
+AU  - Ravšelj, D.
+AU  - Umek, L.
+AU  - Aristovnik, A.
+T2  - SAGE Open
+DA  - 2025///
+PY  - 2025
+DO  - 10.1177/21582440251335516
+VL  - 15
+IS  - 2
+UR  - https://www.scopus.com/pages/publications/105005455424?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 1</p>
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence adoption in the service industry: investigating the role of perceived usefulness and ease of use
+AU  - Alkaabi, A.
+AU  - Jabeen, F.
+AU  - Dwivedi, A.
+AU  - Jose, S.
+T2  - International Journal of Productivity and Performance Management
+DA  - 2025///
+PY  - 2025
+DO  - 10.1108/IJPPM-06-2024-0369
+SP  - 1
+EP  - 23
+UR  - https://www.scopus.com/pages/publications/105025449345?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 0</p>
+ER  - 
+
+TY  - JOUR
+TI  - A consumer acceptance model in the artificial intelligence era
+AU  - Pramanik, P.
+AU  - Jana, R.K.
+T2  - Management Decision
+DA  - 2025///
+PY  - 2025
+DO  - 10.1108/MD-03-2024-0574
+VL  - 63
+IS  - 9
+UR  - https://www.scopus.com/pages/publications/85214368513?origin=resultslist
+DB  - Scopus
+N1  - <p>Export Date: 18 April 2026; Cited By: 14</p>
+ER  - 
+
